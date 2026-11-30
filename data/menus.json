@@ -1,102 +1,11 @@
 {
-  "generatedAt": "2026-11-29T17:32:40.855Z",
+  "generatedAt": "2026-11-30T22:13:23.786Z",
   "locations": {
     "earhart": {
       "name": "Earhart",
       "displayName": "Earhart",
       "category": "dining",
       "days": [
-        {
-          "date": "2026-11-29",
-          "dayOfWeek": "Sunday",
-          "meals": [
-            {
-              "name": "Dinner",
-              "type": "Dinner",
-              "status": "Open",
-              "order": 2,
-              "stations": [
-                {
-                  "name": "Granite Grill",
-                  "items": [
-                    "9334dfa3-40ab-4738-82a2-7f11de3e066d",
-                    "4ece7a9d-e39f-4418-bc77-503ad541626b",
-                    "5c06aa2a-9fd2-43f3-bca4-d95e8a2978cb",
-                    "030ac99f-1d7a-4e2e-8a88-50941a828db6",
-                    "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01"
-                  ]
-                },
-                {
-                  "name": "Heartland Classics",
-                  "items": [
-                    "86babe51-73ef-41ce-86a3-4aa36faa3a73",
-                    "11fa521a-5691-40cb-bd64-1a80808e3de6",
-                    "8fd9f569-9059-4d59-ba58-fc14762a262b",
-                    "3549cf95-1698-49df-98a8-8fce25289c17",
-                    "36c564ab-649b-48e7-afd4-db4f506f964a",
-                    "49712305-dc59-4a2d-9982-f37a07466c69",
-                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
-                    "14be4eb7-0acb-47f0-9ed0-04e37c174815"
-                  ]
-                },
-                {
-                  "name": "The Gallery",
-                  "items": [
-                    "c63604da-63c7-4ba1-9449-93f51a4ede6f",
-                    "8250ca53-98cb-4ba9-9699-c760e1375c3d",
-                    "ab98a972-ac86-42d6-8a5a-02b00ade4549",
-                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
-                    "923de590-b346-44f9-962d-dbec39f26ab5"
-                  ]
-                },
-                {
-                  "name": "Totally Italian",
-                  "items": [
-                    "39612e49-9315-41c9-8f30-ebfd4908c628"
-                  ]
-                },
-                {
-                  "name": "The Pastry Shop",
-                  "items": [
-                    "2a5d0029-3aa0-4c94-9e4f-52b2fbf2b01b",
-                    "4e24d6ec-0a1a-4763-a918-fa135a736a9b",
-                    "c9c25543-d867-4b25-9664-44c9e495feac"
-                  ]
-                },
-                {
-                  "name": "Salad Stop",
-                  "items": [
-                    "fe840b88-8888-4e79-ab2e-814dd9e7a45f",
-                    "cec2dfa6-4f39-4a7e-b143-e77da17a1e8f",
-                    "712c26a1-c09c-47b6-ad60-f7de83e986c3",
-                    "5e54c87b-9a54-4073-be2d-125e7408cc3f"
-                  ]
-                },
-                {
-                  "name": "Souper Deli",
-                  "items": [
-                    "255941ec-72a3-45cb-bfed-cb2d0e4119d9"
-                  ]
-                },
-                {
-                  "name": "By Request",
-                  "items": [
-                    "72449982-e58b-4d1f-a472-511a0ac6865a",
-                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
-                    "1359a560-f891-4657-8bde-23d1ce3995d4",
-                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
-                    "376f78d1-56ce-44ce-963a-c6710560c654",
-                    "15ca873d-ce96-40af-ae25-547aec74789b",
-                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
-                    "94f931a2-9812-452f-8843-d179e66190e4",
-                    "9da15eea-f096-434c-8cd1-3e6b3c1a4cd4",
-                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
         {
           "date": "2026-11-30",
           "dayOfWeek": "Monday",
@@ -120,11 +29,11 @@
                 {
                   "name": "The Pastry Shop",
                   "items": [
+                    "cec2dfa6-4f39-4a7e-b143-e77da17a1e8f",
                     "4a236051-6e53-40a9-8fcc-d092398ccfd8",
                     "cb72c75b-72a4-447a-8a5a-ded4a7c9aac1",
                     "5c4c102c-c82b-4676-bc9e-a8c33929c12e",
                     "662aadf1-953c-4f7f-84e1-d433c6d7fb2a",
-                    "a3ddc489-ee4c-446f-97fa-145fa907d377",
                     "5e54c87b-9a54-4073-be2d-125e7408cc3f",
                     "33d5e455-c1bc-488a-be9e-191648d667cd",
                     "65649d5f-104a-4f88-ad8e-1ca0b92df94f",
@@ -224,9 +133,9 @@
                 {
                   "name": "Salad Stop",
                   "items": [
+                    "cec2dfa6-4f39-4a7e-b143-e77da17a1e8f",
                     "fe840b88-8888-4e79-ab2e-814dd9e7a45f",
                     "662aadf1-953c-4f7f-84e1-d433c6d7fb2a",
-                    "a3ddc489-ee4c-446f-97fa-145fa907d377",
                     "5e54c87b-9a54-4073-be2d-125e7408cc3f"
                   ]
                 },
@@ -1732,6 +1641,1495 @@
               ]
             }
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "dayOfWeek": "Monday",
+          "meals": [
+            {
+              "name": "Breakfast",
+              "type": "Breakfast",
+              "status": "Open",
+              "order": 0,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "6c883ba0-e283-4086-ab01-e181a6615435",
+                    "d310345d-05b3-4152-9edd-de6123e4e2d5",
+                    "c175e6a0-5ce1-44b9-92bf-0df9b8efba68",
+                    "78dbc504-255a-4060-839b-fe17ce8e005b",
+                    "233d82b6-7691-4ee9-823b-4e58bb02731b",
+                    "ffe53c8f-387e-44ef-8474-8ae0021c7edd",
+                    "53c93b77-2eaa-4c19-8e30-5c4885a3bc01"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "dc0c0251-58c5-48f7-b078-3443b0e93ee9",
+                    "cb72c75b-72a4-447a-8a5a-ded4a7c9aac1",
+                    "5c4c102c-c82b-4676-bc9e-a8c33929c12e",
+                    "8f487137-3ad5-443e-9101-7f2ab5d01653",
+                    "a3ddc489-ee4c-446f-97fa-145fa907d377",
+                    "35f8ace1-5a55-4be2-9a57-7166721db4b5",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f",
+                    "33d5e455-c1bc-488a-be9e-191648d667cd",
+                    "d2610609-333a-4b5f-9080-dbc40805991a",
+                    "36c2e392-d4f9-44e3-ac6e-09ff62ecbc83",
+                    "2f79f0ae-686f-47a5-b7c5-15a1d430cc1d",
+                    "1bf25d09-e2dc-4437-818d-c5b55f5c56e8",
+                    "e2580868-4a79-4eaf-be27-0e18f7c5588b",
+                    "47335b2c-9e91-4368-8541-1801cd4e929f",
+                    "991aa015-3197-46d7-af1b-6413a030070c",
+                    "37f56aa1-a123-4a27-88dc-90e96a8b9ea5",
+                    "91018895-f02e-4f9d-9107-0acf8b0dea4a",
+                    "ad4cd8db-5445-414d-8960-f0acc58f9030",
+                    "a92c1b04-bc3c-42a0-80f8-58dc8a0fa90c"
+                  ]
+                },
+                {
+                  "name": "Oatmeal Bar",
+                  "items": [
+                    "6ea795d3-67d5-4a39-9e81-d2ee5e9e64aa",
+                    "750cc1ef-6d71-4151-8598-fbe7d59d46bb",
+                    "932229ff-00fa-4705-b3ac-ff9a73f99850",
+                    "8e547c58-ec5f-4da4-b586-b95c7fbddfef",
+                    "7e996c16-3fa7-4a44-9ac4-79bbd2d3a441",
+                    "dff03581-cfc1-46c1-ad86-3bc121bc0c0b",
+                    "c1c6f701-1d84-49e3-9aa2-4012a345f436",
+                    "f084c83e-9700-4194-ba87-1c9ddf1a08bd",
+                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba",
+                    "f9e263f1-07a5-4b93-8a7e-d9681120e628"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "18c82f07-181e-4383-b06f-0095997a7faa",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "fa5ba527-3a4a-4478-96bb-0225d44a4435",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "8a887719-a700-41fe-af71-88b38c6dc70c"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "b82a53af-81b4-4ea0-a5b2-c0eec2a6c1bb",
+                    "9da15eea-f096-434c-8cd1-3e6b3c1a4cd4",
+                    "55e312d4-80f1-4349-84f5-57d521347c56",
+                    "7c07b178-1591-461c-bfac-abf7b3fda59e",
+                    "d61e5ee7-532a-443a-b81b-c12b7ff5c840"
+                  ]
+                },
+                {
+                  "name": "Heartland Classics",
+                  "items": [
+                    "e598b5a8-621f-44fa-be37-3392227d4e77",
+                    "81f84191-161e-4ddb-9579-d2298311278d",
+                    "4574ccf1-e4c9-4284-9ee8-df7d2fede4bb",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "63775381-9675-4dec-93fa-17d0c4cdc849",
+                    "a25bead0-ff89-497d-a55b-4358fa7f15dd",
+                    "ce018a90-d328-449a-a84b-170df34ca77d",
+                    "f3ba8e68-4f5d-41f8-a3fc-7eac4aa681b2"
+                  ]
+                },
+                {
+                  "name": "Aviator Snacks",
+                  "items": [
+                    "d61e5ee7-532a-443a-b81b-c12b7ff5c840"
+                  ]
+                },
+                {
+                  "name": "The Gallery",
+                  "items": [
+                    "b06f9d7b-1645-49ec-852d-a4e4911c75a2",
+                    "42b630fd-51b0-499e-a413-a7d55dc91b34",
+                    "ee307a2c-6f3d-47c1-a828-ad5085d60150",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "923de590-b346-44f9-962d-dbec39f26ab5"
+                  ]
+                },
+                {
+                  "name": "Totally Italian",
+                  "items": [
+                    "39612e49-9315-41c9-8f30-ebfd4908c628",
+                    "526393e5-3278-4b88-9536-b4e52b41c1ed"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "2a5d0029-3aa0-4c94-9e4f-52b2fbf2b01b",
+                    "0bc2a72a-4b3d-41fa-8e43-5ec5f58536d7",
+                    "03760e01-45dc-4290-95ab-d6d4d84ada4a"
+                  ]
+                },
+                {
+                  "name": "Salad Stop",
+                  "items": [
+                    "fe840b88-8888-4e79-ab2e-814dd9e7a45f",
+                    "8f487137-3ad5-443e-9101-7f2ab5d01653",
+                    "a3ddc489-ee4c-446f-97fa-145fa907d377",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f"
+                  ]
+                },
+                {
+                  "name": "Souper Deli",
+                  "items": [
+                    "255941ec-72a3-45cb-bfed-cb2d0e4119d9"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "1359a560-f891-4657-8bde-23d1ce3995d4",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "9da15eea-f096-434c-8cd1-3e6b3c1a4cd4",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 2,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "2a711a54-3323-4806-a597-5d14c03f0813",
+                    "1ad30358-cae7-4eff-ac70-cae6c162eae1",
+                    "8499a4e2-d666-4016-9fc5-d9cc57c533d3",
+                    "8e6e499d-38a6-4f2c-8ee1-940443ed9e15",
+                    "a7203992-e119-4d01-a4a8-8e944a53582e",
+                    "4a0caa56-f47c-4454-a6d1-076142acfc98",
+                    "88f2a2a7-89c7-456d-a089-788362c1c29a",
+                    "0d1ef485-2d86-41fc-9cc5-5633f23c9019",
+                    "0f74df55-f2c4-465b-81d7-c772651769eb",
+                    "34cf76c2-ff01-4d24-914a-7587859cbfb2",
+                    "8d1aadc5-51b2-4cc8-b8d0-c35ab191f69d",
+                    "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01"
+                  ]
+                },
+                {
+                  "name": "Heartland Classics",
+                  "items": [
+                    "e598b5a8-621f-44fa-be37-3392227d4e77",
+                    "81f84191-161e-4ddb-9579-d2298311278d",
+                    "4574ccf1-e4c9-4284-9ee8-df7d2fede4bb",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "63775381-9675-4dec-93fa-17d0c4cdc849",
+                    "a25bead0-ff89-497d-a55b-4358fa7f15dd",
+                    "ce018a90-d328-449a-a84b-170df34ca77d",
+                    "f3ba8e68-4f5d-41f8-a3fc-7eac4aa681b2"
+                  ]
+                },
+                {
+                  "name": "Aviator Snacks",
+                  "items": [
+                    "21bd7146-2cb4-4cbb-a74d-29123063a61b",
+                    "cd737c62-b163-473f-aa1c-148c085fcd17",
+                    "08f9ff1f-3894-4a9a-8adb-36d2894c46df",
+                    "b7d4f432-7951-44b4-a936-8ad41d8b609c"
+                  ]
+                },
+                {
+                  "name": "The Gallery",
+                  "items": [
+                    "c63604da-63c7-4ba1-9449-93f51a4ede6f",
+                    "42b630fd-51b0-499e-a413-a7d55dc91b34",
+                    "ee307a2c-6f3d-47c1-a828-ad5085d60150",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "923de590-b346-44f9-962d-dbec39f26ab5"
+                  ]
+                },
+                {
+                  "name": "Totally Italian",
+                  "items": [
+                    "39612e49-9315-41c9-8f30-ebfd4908c628",
+                    "526393e5-3278-4b88-9536-b4e52b41c1ed"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "2a5d0029-3aa0-4c94-9e4f-52b2fbf2b01b",
+                    "0bc2a72a-4b3d-41fa-8e43-5ec5f58536d7",
+                    "03760e01-45dc-4290-95ab-d6d4d84ada4a"
+                  ]
+                },
+                {
+                  "name": "Salad Stop",
+                  "items": [
+                    "fe840b88-8888-4e79-ab2e-814dd9e7a45f",
+                    "8f487137-3ad5-443e-9101-7f2ab5d01653",
+                    "a3ddc489-ee4c-446f-97fa-145fa907d377",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f"
+                  ]
+                },
+                {
+                  "name": "Souper Deli",
+                  "items": [
+                    "255941ec-72a3-45cb-bfed-cb2d0e4119d9"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "1359a560-f891-4657-8bde-23d1ce3995d4",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "9da15eea-f096-434c-8cd1-3e6b3c1a4cd4",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "dayOfWeek": "Tuesday",
+          "meals": [
+            {
+              "name": "Breakfast",
+              "type": "Breakfast",
+              "status": "Open",
+              "order": 0,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "6c883ba0-e283-4086-ab01-e181a6615435",
+                    "9e32c702-f013-4d75-b767-2d411a5c3f32",
+                    "59bf1033-2f1d-4a12-abc4-f1b2f7077fe9",
+                    "d8447f28-4d9f-4971-8db1-27bcd7a97ca0",
+                    "53c93b77-2eaa-4c19-8e30-5c4885a3bc01"
+                  ]
+                },
+                {
+                  "name": "The Gallery",
+                  "items": [
+                    "89c94919-e2dd-47a0-82e9-15aa8f3bacef",
+                    "968e662c-2c76-434b-91f6-46b21ee52930",
+                    "8c53e1d4-0d10-401c-b7db-9e77c4996142",
+                    "f47cd9d2-81e4-4aaf-bc1e-0783abd16ad4"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "279d40f1-a8cd-4f2b-825c-a70fe3f8237d",
+                    "cb72c75b-72a4-447a-8a5a-ded4a7c9aac1",
+                    "5c4c102c-c82b-4676-bc9e-a8c33929c12e",
+                    "6c4fcb26-84d8-4036-ad33-44d754781daf",
+                    "42965e57-f502-400f-875a-5bfed6fe3195",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f",
+                    "33d5e455-c1bc-488a-be9e-191648d667cd",
+                    "65649d5f-104a-4f88-ad8e-1ca0b92df94f",
+                    "d2610609-333a-4b5f-9080-dbc40805991a",
+                    "36c2e392-d4f9-44e3-ac6e-09ff62ecbc83",
+                    "2f79f0ae-686f-47a5-b7c5-15a1d430cc1d",
+                    "1bf25d09-e2dc-4437-818d-c5b55f5c56e8",
+                    "e2580868-4a79-4eaf-be27-0e18f7c5588b",
+                    "47335b2c-9e91-4368-8541-1801cd4e929f",
+                    "991aa015-3197-46d7-af1b-6413a030070c",
+                    "37f56aa1-a123-4a27-88dc-90e96a8b9ea5",
+                    "91018895-f02e-4f9d-9107-0acf8b0dea4a",
+                    "ad4cd8db-5445-414d-8960-f0acc58f9030",
+                    "a92c1b04-bc3c-42a0-80f8-58dc8a0fa90c"
+                  ]
+                },
+                {
+                  "name": "Oatmeal Bar",
+                  "items": [
+                    "453c6a1e-202d-42e6-9959-75ac20dc61be",
+                    "22c1b291-1d34-4e57-8ae0-6682045647a5",
+                    "0e67d1db-94df-4a5d-8d5b-b4feced606b3",
+                    "bcdae061-3f7f-47c6-9483-b29bf4ef0379",
+                    "401f6585-3d37-4252-a435-db5d56c00f3b",
+                    "4f1368c6-cb62-4305-8767-fa2811fb683e",
+                    "f084c83e-9700-4194-ba87-1c9ddf1a08bd",
+                    "f9e263f1-07a5-4b93-8a7e-d9681120e628",
+                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "18c82f07-181e-4383-b06f-0095997a7faa",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "fa5ba527-3a4a-4478-96bb-0225d44a4435",
+                    "8a887719-a700-41fe-af71-88b38c6dc70c"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "c5f469e7-4350-4f52-9ede-2aa58c6f04ff",
+                    "2cc64a9e-d980-4f4c-a730-3e21d71435ba",
+                    "89d780a7-32dc-4068-9741-e4c8cb0ec1c7"
+                  ]
+                },
+                {
+                  "name": "Heartland Classics",
+                  "items": [
+                    "111bf101-d390-488d-ae78-75d18749d346",
+                    "9e25d795-02f8-4bf4-ac15-77f4aa620658",
+                    "140ab3cc-84bb-481b-8de1-89c4f0e3aa0b",
+                    "38ce3f45-44a6-4487-bc7f-f88d8f080e7c",
+                    "c7a374b7-8e93-4272-a244-c7c8cc4840c3"
+                  ]
+                },
+                {
+                  "name": "Aviator Snacks",
+                  "items": [
+                    "21bd7146-2cb4-4cbb-a74d-29123063a61b",
+                    "cd737c62-b163-473f-aa1c-148c085fcd17",
+                    "08f9ff1f-3894-4a9a-8adb-36d2894c46df",
+                    "b7d4f432-7951-44b4-a936-8ad41d8b609c"
+                  ]
+                },
+                {
+                  "name": "The Gallery",
+                  "items": [
+                    "cfa94cc7-0a05-4de5-a55a-68edb95a20d3",
+                    "8250ca53-98cb-4ba9-9699-c760e1375c3d",
+                    "ab98a972-ac86-42d6-8a5a-02b00ade4549",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "923de590-b346-44f9-962d-dbec39f26ab5"
+                  ]
+                },
+                {
+                  "name": "Totally Italian",
+                  "items": [
+                    "39612e49-9315-41c9-8f30-ebfd4908c628",
+                    "526393e5-3278-4b88-9536-b4e52b41c1ed"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "776eada7-0971-4b96-9903-9b745d4a9375",
+                    "407d260d-bda3-4500-9020-33fd1df95690",
+                    "c2fb543f-c0fb-4d50-86b7-db65518d7df3"
+                  ]
+                },
+                {
+                  "name": "Salad Stop",
+                  "items": [
+                    "fe840b88-8888-4e79-ab2e-814dd9e7a45f",
+                    "6c4fcb26-84d8-4036-ad33-44d754781daf",
+                    "42965e57-f502-400f-875a-5bfed6fe3195",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f"
+                  ]
+                },
+                {
+                  "name": "Souper Deli",
+                  "items": [
+                    "255941ec-72a3-45cb-bfed-cb2d0e4119d9"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "1359a560-f891-4657-8bde-23d1ce3995d4",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "9da15eea-f096-434c-8cd1-3e6b3c1a4cd4",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 2,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "c5f469e7-4350-4f52-9ede-2aa58c6f04ff",
+                    "2cc64a9e-d980-4f4c-a730-3e21d71435ba",
+                    "89d780a7-32dc-4068-9741-e4c8cb0ec1c7"
+                  ]
+                },
+                {
+                  "name": "Heartland Classics",
+                  "items": [
+                    "c1478cfc-9b3d-494b-8d8f-a7b2f5f3f06c",
+                    "4c4ddf01-e17b-41c4-a64f-2bf893851425",
+                    "49f05fd3-b13e-44a8-b03d-4c702ae0c55b",
+                    "4ce13eeb-8015-4b94-bb0d-811fbc414378",
+                    "9b378804-72da-4786-ad09-95e2a7f63e88",
+                    "d2610609-333a-4b5f-9080-dbc40805991a"
+                  ]
+                },
+                {
+                  "name": "Aviator Snacks",
+                  "items": [
+                    "21bd7146-2cb4-4cbb-a74d-29123063a61b",
+                    "cd737c62-b163-473f-aa1c-148c085fcd17",
+                    "08f9ff1f-3894-4a9a-8adb-36d2894c46df",
+                    "b7d4f432-7951-44b4-a936-8ad41d8b609c"
+                  ]
+                },
+                {
+                  "name": "The Gallery",
+                  "items": [
+                    "cfa94cc7-0a05-4de5-a55a-68edb95a20d3",
+                    "8250ca53-98cb-4ba9-9699-c760e1375c3d",
+                    "ab98a972-ac86-42d6-8a5a-02b00ade4549",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "923de590-b346-44f9-962d-dbec39f26ab5"
+                  ]
+                },
+                {
+                  "name": "Totally Italian",
+                  "items": [
+                    "39612e49-9315-41c9-8f30-ebfd4908c628",
+                    "526393e5-3278-4b88-9536-b4e52b41c1ed"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "776eada7-0971-4b96-9903-9b745d4a9375",
+                    "407d260d-bda3-4500-9020-33fd1df95690",
+                    "c2fb543f-c0fb-4d50-86b7-db65518d7df3"
+                  ]
+                },
+                {
+                  "name": "Salad Stop",
+                  "items": [
+                    "fe840b88-8888-4e79-ab2e-814dd9e7a45f",
+                    "6c4fcb26-84d8-4036-ad33-44d754781daf",
+                    "42965e57-f502-400f-875a-5bfed6fe3195",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f"
+                  ]
+                },
+                {
+                  "name": "Souper Deli",
+                  "items": [
+                    "255941ec-72a3-45cb-bfed-cb2d0e4119d9"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "1359a560-f891-4657-8bde-23d1ce3995d4",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "9da15eea-f096-434c-8cd1-3e6b3c1a4cd4",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "dayOfWeek": "Wednesday",
+          "meals": [
+            {
+              "name": "Breakfast",
+              "type": "Breakfast",
+              "status": "Open",
+              "order": 0,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "6c883ba0-e283-4086-ab01-e181a6615435",
+                    "cd625148-8807-4bb1-974a-bf6f11e27886",
+                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba",
+                    "f9e263f1-07a5-4b93-8a7e-d9681120e628",
+                    "ff8a7720-fb7b-4fbe-a3c0-bf3d8f4bcaee",
+                    "da7c0800-53eb-405b-9cc1-b6d4e1adafff",
+                    "53c93b77-2eaa-4c19-8e30-5c4885a3bc01"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "c4a4cf84-c3f8-42e5-8fec-3f54d9680278",
+                    "cb72c75b-72a4-447a-8a5a-ded4a7c9aac1",
+                    "5c4c102c-c82b-4676-bc9e-a8c33929c12e",
+                    "78c71078-ecb0-423f-a221-b344b4e3be4f",
+                    "cec2dfa6-4f39-4a7e-b143-e77da17a1e8f",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f",
+                    "33d5e455-c1bc-488a-be9e-191648d667cd",
+                    "65649d5f-104a-4f88-ad8e-1ca0b92df94f",
+                    "d2610609-333a-4b5f-9080-dbc40805991a",
+                    "36c2e392-d4f9-44e3-ac6e-09ff62ecbc83",
+                    "2f79f0ae-686f-47a5-b7c5-15a1d430cc1d",
+                    "1bf25d09-e2dc-4437-818d-c5b55f5c56e8",
+                    "e2580868-4a79-4eaf-be27-0e18f7c5588b",
+                    "47335b2c-9e91-4368-8541-1801cd4e929f",
+                    "991aa015-3197-46d7-af1b-6413a030070c",
+                    "37f56aa1-a123-4a27-88dc-90e96a8b9ea5",
+                    "91018895-f02e-4f9d-9107-0acf8b0dea4a",
+                    "ad4cd8db-5445-414d-8960-f0acc58f9030",
+                    "a92c1b04-bc3c-42a0-80f8-58dc8a0fa90c"
+                  ]
+                },
+                {
+                  "name": "Oatmeal Bar",
+                  "items": [
+                    "6ea795d3-67d5-4a39-9e81-d2ee5e9e64aa",
+                    "750cc1ef-6d71-4151-8598-fbe7d59d46bb",
+                    "932229ff-00fa-4705-b3ac-ff9a73f99850",
+                    "8e547c58-ec5f-4da4-b586-b95c7fbddfef",
+                    "7e996c16-3fa7-4a44-9ac4-79bbd2d3a441",
+                    "dff03581-cfc1-46c1-ad86-3bc121bc0c0b",
+                    "c1c6f701-1d84-49e3-9aa2-4012a345f436",
+                    "f084c83e-9700-4194-ba87-1c9ddf1a08bd",
+                    "f9e263f1-07a5-4b93-8a7e-d9681120e628",
+                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "18c82f07-181e-4383-b06f-0095997a7faa",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "fa5ba527-3a4a-4478-96bb-0225d44a4435",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "8a887719-a700-41fe-af71-88b38c6dc70c"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "a0b40368-46b8-470b-a274-8968d63bf720",
+                    "aeb68478-1f09-4a66-ad86-5a9cfefc5d22"
+                  ]
+                },
+                {
+                  "name": "Heartland Classics",
+                  "items": [
+                    "3d9d8247-e5f6-44b1-9f2f-62b166483fd2",
+                    "7b47e641-0f7b-48b6-9525-7bbdbbc3529c",
+                    "6f1ce413-72c6-401d-bebd-c86ed8bd5d3c",
+                    "f5b439d7-ef95-4fa1-b4bb-3c2f09a7eb80",
+                    "38ef1d4a-491d-4a9f-b671-4510ebcc3b6b",
+                    "fb3adbe3-f136-4fd0-8a07-c36537920d69",
+                    "65b5bd9b-359b-4420-8c4f-4126fcaf5b34"
+                  ]
+                },
+                {
+                  "name": "Aviator Snacks",
+                  "items": [
+                    "21bd7146-2cb4-4cbb-a74d-29123063a61b",
+                    "cd737c62-b163-473f-aa1c-148c085fcd17",
+                    "08f9ff1f-3894-4a9a-8adb-36d2894c46df",
+                    "b7d4f432-7951-44b4-a936-8ad41d8b609c"
+                  ]
+                },
+                {
+                  "name": "The Gallery",
+                  "items": [
+                    "5592c7f3-e72e-47b7-9257-004d0073fec6",
+                    "42b630fd-51b0-499e-a413-a7d55dc91b34",
+                    "ee307a2c-6f3d-47c1-a828-ad5085d60150",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "923de590-b346-44f9-962d-dbec39f26ab5"
+                  ]
+                },
+                {
+                  "name": "Totally Italian",
+                  "items": [
+                    "39612e49-9315-41c9-8f30-ebfd4908c628",
+                    "526393e5-3278-4b88-9536-b4e52b41c1ed"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "f8175066-12d7-482d-8580-73c44b54ba08",
+                    "363f0849-a115-440e-b06e-774e884e6cba",
+                    "5b5ee5e2-318b-41cf-b839-bde7d0b58b29"
+                  ]
+                },
+                {
+                  "name": "Salad Stop",
+                  "items": [
+                    "fe840b88-8888-4e79-ab2e-814dd9e7a45f",
+                    "78c71078-ecb0-423f-a221-b344b4e3be4f",
+                    "cec2dfa6-4f39-4a7e-b143-e77da17a1e8f",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f"
+                  ]
+                },
+                {
+                  "name": "Souper Deli",
+                  "items": [
+                    "255941ec-72a3-45cb-bfed-cb2d0e4119d9"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "1359a560-f891-4657-8bde-23d1ce3995d4",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "9da15eea-f096-434c-8cd1-3e6b3c1a4cd4",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 2,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "90eccae2-0898-46df-bd9d-68e1bc689d53",
+                    "c4e2cb5e-7e0a-42cf-ba3c-7ac2e98a954d"
+                  ]
+                },
+                {
+                  "name": "Heartland Classics",
+                  "items": [
+                    "3d9d8247-e5f6-44b1-9f2f-62b166483fd2",
+                    "7b47e641-0f7b-48b6-9525-7bbdbbc3529c",
+                    "6f1ce413-72c6-401d-bebd-c86ed8bd5d3c",
+                    "f5b439d7-ef95-4fa1-b4bb-3c2f09a7eb80",
+                    "38ef1d4a-491d-4a9f-b671-4510ebcc3b6b",
+                    "fb3adbe3-f136-4fd0-8a07-c36537920d69",
+                    "65b5bd9b-359b-4420-8c4f-4126fcaf5b34"
+                  ]
+                },
+                {
+                  "name": "Aviator Snacks",
+                  "items": [
+                    "21bd7146-2cb4-4cbb-a74d-29123063a61b",
+                    "cd737c62-b163-473f-aa1c-148c085fcd17",
+                    "08f9ff1f-3894-4a9a-8adb-36d2894c46df",
+                    "b7d4f432-7951-44b4-a936-8ad41d8b609c"
+                  ]
+                },
+                {
+                  "name": "The Gallery",
+                  "items": [
+                    "5592c7f3-e72e-47b7-9257-004d0073fec6",
+                    "42b630fd-51b0-499e-a413-a7d55dc91b34",
+                    "ee307a2c-6f3d-47c1-a828-ad5085d60150",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "923de590-b346-44f9-962d-dbec39f26ab5"
+                  ]
+                },
+                {
+                  "name": "Totally Italian",
+                  "items": [
+                    "39612e49-9315-41c9-8f30-ebfd4908c628",
+                    "526393e5-3278-4b88-9536-b4e52b41c1ed"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "f8175066-12d7-482d-8580-73c44b54ba08",
+                    "363f0849-a115-440e-b06e-774e884e6cba",
+                    "5b5ee5e2-318b-41cf-b839-bde7d0b58b29"
+                  ]
+                },
+                {
+                  "name": "Salad Stop",
+                  "items": [
+                    "fe840b88-8888-4e79-ab2e-814dd9e7a45f",
+                    "78c71078-ecb0-423f-a221-b344b4e3be4f",
+                    "cec2dfa6-4f39-4a7e-b143-e77da17a1e8f",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f"
+                  ]
+                },
+                {
+                  "name": "Souper Deli",
+                  "items": [
+                    "255941ec-72a3-45cb-bfed-cb2d0e4119d9"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "1359a560-f891-4657-8bde-23d1ce3995d4",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "9da15eea-f096-434c-8cd1-3e6b3c1a4cd4",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "dayOfWeek": "Thursday",
+          "meals": [
+            {
+              "name": "Breakfast",
+              "type": "Breakfast",
+              "status": "Open",
+              "order": 0,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "6c883ba0-e283-4086-ab01-e181a6615435",
+                    "49589c3c-4068-4057-af54-f771d2ffab56",
+                    "86332472-08be-41fd-bf50-2759c25e7f93",
+                    "233d82b6-7691-4ee9-823b-4e58bb02731b",
+                    "ffe53c8f-387e-44ef-8474-8ae0021c7edd",
+                    "53c93b77-2eaa-4c19-8e30-5c4885a3bc01"
+                  ]
+                },
+                {
+                  "name": "The Gallery",
+                  "items": [
+                    "6fb853de-3219-493b-952b-2626b842273d"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "05782ddc-cb96-4259-8e3a-a379be36735b",
+                    "cb72c75b-72a4-447a-8a5a-ded4a7c9aac1",
+                    "5c4c102c-c82b-4676-bc9e-a8c33929c12e",
+                    "662aadf1-953c-4f7f-84e1-d433c6d7fb2a",
+                    "a8ff0f0b-8638-4f95-8973-376439dc4612",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f",
+                    "33d5e455-c1bc-488a-be9e-191648d667cd",
+                    "35f8ace1-5a55-4be2-9a57-7166721db4b5",
+                    "d2610609-333a-4b5f-9080-dbc40805991a",
+                    "36c2e392-d4f9-44e3-ac6e-09ff62ecbc83",
+                    "2f79f0ae-686f-47a5-b7c5-15a1d430cc1d",
+                    "1bf25d09-e2dc-4437-818d-c5b55f5c56e8",
+                    "e2580868-4a79-4eaf-be27-0e18f7c5588b",
+                    "47335b2c-9e91-4368-8541-1801cd4e929f",
+                    "991aa015-3197-46d7-af1b-6413a030070c",
+                    "37f56aa1-a123-4a27-88dc-90e96a8b9ea5",
+                    "91018895-f02e-4f9d-9107-0acf8b0dea4a",
+                    "ad4cd8db-5445-414d-8960-f0acc58f9030",
+                    "a92c1b04-bc3c-42a0-80f8-58dc8a0fa90c"
+                  ]
+                },
+                {
+                  "name": "Oatmeal Bar",
+                  "items": [
+                    "9319676c-b719-4657-81d2-6355d070b5c5",
+                    "8c53e1d4-0d10-401c-b7db-9e77c4996142",
+                    "968e662c-2c76-434b-91f6-46b21ee52930",
+                    "bcdae061-3f7f-47c6-9483-b29bf4ef0379",
+                    "d2610609-333a-4b5f-9080-dbc40805991a",
+                    "a8483451-f8bb-484e-9412-e3027e1573c7",
+                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba",
+                    "f084c83e-9700-4194-ba87-1c9ddf1a08bd",
+                    "f9e263f1-07a5-4b93-8a7e-d9681120e628",
+                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "18c82f07-181e-4383-b06f-0095997a7faa",
+                    "fa5ba527-3a4a-4478-96bb-0225d44a4435",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "8a887719-a700-41fe-af71-88b38c6dc70c"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "ea76adaf-1daa-4b93-9cf3-36d1422699a8",
+                    "d02b2362-4e18-465f-a765-ba0c046c1b4a",
+                    "c8df3c4f-8065-44d7-9c77-7ee9ad6e698c",
+                    "bf428317-5f91-4a22-97af-537ce0b790af",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a"
+                  ]
+                },
+                {
+                  "name": "Heartland Classics",
+                  "items": [
+                    "a9305d91-36dc-4126-a72e-e020e5a07eeb",
+                    "5020be85-be5a-4377-b32d-2f008d58cfcc",
+                    "e64dabe9-e91e-4ad8-8ca8-88fd814bf781",
+                    "15b91261-ded2-471a-a4cb-11ed537b2fa4",
+                    "38ce3f45-44a6-4487-bc7f-f88d8f080e7c",
+                    "015cb9e3-a2df-462e-953f-8ade70ee56a4",
+                    "d2610609-333a-4b5f-9080-dbc40805991a"
+                  ]
+                },
+                {
+                  "name": "Aviator Snacks",
+                  "items": [
+                    "21bd7146-2cb4-4cbb-a74d-29123063a61b",
+                    "cd737c62-b163-473f-aa1c-148c085fcd17",
+                    "08f9ff1f-3894-4a9a-8adb-36d2894c46df",
+                    "b7d4f432-7951-44b4-a936-8ad41d8b609c"
+                  ]
+                },
+                {
+                  "name": "The Gallery",
+                  "items": [
+                    "4bd0a23d-7dde-4970-a6d1-f8a75db6e670",
+                    "8250ca53-98cb-4ba9-9699-c760e1375c3d",
+                    "ab98a972-ac86-42d6-8a5a-02b00ade4549",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "923de590-b346-44f9-962d-dbec39f26ab5"
+                  ]
+                },
+                {
+                  "name": "Totally Italian",
+                  "items": [
+                    "39612e49-9315-41c9-8f30-ebfd4908c628",
+                    "526393e5-3278-4b88-9536-b4e52b41c1ed"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "f15544aa-2830-4a76-b5f5-8ee0b55bf20a",
+                    "252a2092-bc2f-478b-8958-04b943915bac",
+                    "b8d9aa05-ace6-4aa2-824c-c9379e7c1024",
+                    "229894f1-2216-47de-b6d6-9e2cff33a221",
+                    "ccbd0dcd-e56d-4c99-957b-669b9c874461",
+                    "4d0dc64a-5545-4adf-84f5-29ba77eac267",
+                    "6edbfa36-48d0-4f0a-bc2f-3e07f1217f0d",
+                    "40f1591d-4f40-48e5-9aea-5c4ada5890c9",
+                    "2bff76f6-5ab8-4e67-b066-35fb102c861b",
+                    "557011ae-14cc-40ec-bb3b-1db2bad79732",
+                    "e8f8234d-9e03-4ed2-a91d-ffe1aac4c395",
+                    "83b717a2-781a-40e6-b0ee-e87a2f7baabe"
+                  ]
+                },
+                {
+                  "name": "Salad Stop",
+                  "items": [
+                    "fe840b88-8888-4e79-ab2e-814dd9e7a45f",
+                    "662aadf1-953c-4f7f-84e1-d433c6d7fb2a",
+                    "a8ff0f0b-8638-4f95-8973-376439dc4612",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f"
+                  ]
+                },
+                {
+                  "name": "Souper Deli",
+                  "items": [
+                    "255941ec-72a3-45cb-bfed-cb2d0e4119d9"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "1359a560-f891-4657-8bde-23d1ce3995d4",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "9da15eea-f096-434c-8cd1-3e6b3c1a4cd4",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 2,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "ea76adaf-1daa-4b93-9cf3-36d1422699a8",
+                    "d02b2362-4e18-465f-a765-ba0c046c1b4a",
+                    "c8df3c4f-8065-44d7-9c77-7ee9ad6e698c",
+                    "bf428317-5f91-4a22-97af-537ce0b790af",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a"
+                  ]
+                },
+                {
+                  "name": "Heartland Classics",
+                  "items": [
+                    "0d9d92ce-139c-4001-b6cd-d681abcde8a9",
+                    "dd53ce1d-f2b9-4698-8dc2-f6a5d96b87d1",
+                    "5020be85-be5a-4377-b32d-2f008d58cfcc",
+                    "7b1c81e7-edf0-4d38-9825-51b04dca5ed1",
+                    "dd9f6dd6-ba33-4381-841d-af01d912588e",
+                    "015cb9e3-a2df-462e-953f-8ade70ee56a4",
+                    "d2610609-333a-4b5f-9080-dbc40805991a"
+                  ]
+                },
+                {
+                  "name": "Aviator Snacks",
+                  "items": [
+                    "21bd7146-2cb4-4cbb-a74d-29123063a61b",
+                    "cd737c62-b163-473f-aa1c-148c085fcd17",
+                    "08f9ff1f-3894-4a9a-8adb-36d2894c46df",
+                    "b7d4f432-7951-44b4-a936-8ad41d8b609c"
+                  ]
+                },
+                {
+                  "name": "The Gallery",
+                  "items": [
+                    "4bd0a23d-7dde-4970-a6d1-f8a75db6e670",
+                    "8250ca53-98cb-4ba9-9699-c760e1375c3d",
+                    "ab98a972-ac86-42d6-8a5a-02b00ade4549",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "923de590-b346-44f9-962d-dbec39f26ab5"
+                  ]
+                },
+                {
+                  "name": "Totally Italian",
+                  "items": [
+                    "39612e49-9315-41c9-8f30-ebfd4908c628",
+                    "526393e5-3278-4b88-9536-b4e52b41c1ed"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "f15544aa-2830-4a76-b5f5-8ee0b55bf20a",
+                    "252a2092-bc2f-478b-8958-04b943915bac",
+                    "b8d9aa05-ace6-4aa2-824c-c9379e7c1024",
+                    "229894f1-2216-47de-b6d6-9e2cff33a221",
+                    "ccbd0dcd-e56d-4c99-957b-669b9c874461",
+                    "4d0dc64a-5545-4adf-84f5-29ba77eac267",
+                    "6edbfa36-48d0-4f0a-bc2f-3e07f1217f0d",
+                    "40f1591d-4f40-48e5-9aea-5c4ada5890c9",
+                    "2bff76f6-5ab8-4e67-b066-35fb102c861b",
+                    "557011ae-14cc-40ec-bb3b-1db2bad79732",
+                    "e8f8234d-9e03-4ed2-a91d-ffe1aac4c395",
+                    "83b717a2-781a-40e6-b0ee-e87a2f7baabe"
+                  ]
+                },
+                {
+                  "name": "Salad Stop",
+                  "items": [
+                    "fe840b88-8888-4e79-ab2e-814dd9e7a45f",
+                    "662aadf1-953c-4f7f-84e1-d433c6d7fb2a",
+                    "a8ff0f0b-8638-4f95-8973-376439dc4612",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f"
+                  ]
+                },
+                {
+                  "name": "Souper Deli",
+                  "items": [
+                    "255941ec-72a3-45cb-bfed-cb2d0e4119d9"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "1359a560-f891-4657-8bde-23d1ce3995d4",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "9da15eea-f096-434c-8cd1-3e6b3c1a4cd4",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "dayOfWeek": "Friday",
+          "meals": [
+            {
+              "name": "Breakfast",
+              "type": "Breakfast",
+              "status": "Open",
+              "order": 0,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "6c883ba0-e283-4086-ab01-e181a6615435",
+                    "4c971f2e-fca7-4933-a3dd-ab6bfdb0b3fd",
+                    "c63a2a32-09d2-4d60-a8fc-4005e1a738d5",
+                    "6d2445b9-1c11-4341-9cff-267fc6f71d9f",
+                    "53c93b77-2eaa-4c19-8e30-5c4885a3bc01"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "2fce1f61-7ee9-460a-9b80-3c5a98c5c2f5",
+                    "cb72c75b-72a4-447a-8a5a-ded4a7c9aac1",
+                    "5c4c102c-c82b-4676-bc9e-a8c33929c12e",
+                    "fe41876c-a980-45ef-b1d4-986f404934d0",
+                    "08b0138f-48d9-42ac-9aae-f349a3df14f1",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f",
+                    "33d5e455-c1bc-488a-be9e-191648d667cd",
+                    "35f8ace1-5a55-4be2-9a57-7166721db4b5",
+                    "d2610609-333a-4b5f-9080-dbc40805991a",
+                    "36c2e392-d4f9-44e3-ac6e-09ff62ecbc83",
+                    "2f79f0ae-686f-47a5-b7c5-15a1d430cc1d",
+                    "1bf25d09-e2dc-4437-818d-c5b55f5c56e8",
+                    "e2580868-4a79-4eaf-be27-0e18f7c5588b",
+                    "47335b2c-9e91-4368-8541-1801cd4e929f",
+                    "991aa015-3197-46d7-af1b-6413a030070c",
+                    "37f56aa1-a123-4a27-88dc-90e96a8b9ea5",
+                    "91018895-f02e-4f9d-9107-0acf8b0dea4a",
+                    "ad4cd8db-5445-414d-8960-f0acc58f9030",
+                    "a92c1b04-bc3c-42a0-80f8-58dc8a0fa90c"
+                  ]
+                },
+                {
+                  "name": "Oatmeal Bar",
+                  "items": [
+                    "6ea795d3-67d5-4a39-9e81-d2ee5e9e64aa",
+                    "750cc1ef-6d71-4151-8598-fbe7d59d46bb",
+                    "932229ff-00fa-4705-b3ac-ff9a73f99850",
+                    "8e547c58-ec5f-4da4-b586-b95c7fbddfef",
+                    "7e996c16-3fa7-4a44-9ac4-79bbd2d3a441",
+                    "dff03581-cfc1-46c1-ad86-3bc121bc0c0b",
+                    "c1c6f701-1d84-49e3-9aa2-4012a345f436",
+                    "f084c83e-9700-4194-ba87-1c9ddf1a08bd",
+                    "f9e263f1-07a5-4b93-8a7e-d9681120e628",
+                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "18c82f07-181e-4383-b06f-0095997a7faa",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "fa5ba527-3a4a-4478-96bb-0225d44a4435",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "8a887719-a700-41fe-af71-88b38c6dc70c"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "9efea919-9070-4970-8baa-bc4e49a957fa",
+                    "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01"
+                  ]
+                },
+                {
+                  "name": "Heartland Classics",
+                  "items": [
+                    "416d7ed5-e0c7-4e28-968f-7693f9fe2e97"
+                  ]
+                },
+                {
+                  "name": "Aviator Snacks",
+                  "items": [
+                    "6a6dac45-ac17-44a6-9069-bd1c157986b2",
+                    "cd737c62-b163-473f-aa1c-148c085fcd17",
+                    "b7d4f432-7951-44b4-a936-8ad41d8b609c"
+                  ]
+                },
+                {
+                  "name": "The Gallery",
+                  "items": [
+                    "4c8ef65f-9a49-4c53-a661-e67fac1cefc1",
+                    "8250ca53-98cb-4ba9-9699-c760e1375c3d",
+                    "ab98a972-ac86-42d6-8a5a-02b00ade4549",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "923de590-b346-44f9-962d-dbec39f26ab5"
+                  ]
+                },
+                {
+                  "name": "Totally Italian",
+                  "items": [
+                    "39612e49-9315-41c9-8f30-ebfd4908c628",
+                    "526393e5-3278-4b88-9536-b4e52b41c1ed"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "4e84155e-0df5-402b-81ac-5f9a14dc2bd9",
+                    "52e8c45e-342d-4a94-9379-c5d16b2359a3",
+                    "c25b5997-14f3-45ae-87a4-187e733b0101",
+                    "4b1a6830-08f1-4edf-8066-85da00447bcd"
+                  ]
+                },
+                {
+                  "name": "Salad Stop",
+                  "items": [
+                    "fe840b88-8888-4e79-ab2e-814dd9e7a45f",
+                    "fe41876c-a980-45ef-b1d4-986f404934d0",
+                    "08b0138f-48d9-42ac-9aae-f349a3df14f1",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f"
+                  ]
+                },
+                {
+                  "name": "Souper Deli",
+                  "items": [
+                    "255941ec-72a3-45cb-bfed-cb2d0e4119d9"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "1359a560-f891-4657-8bde-23d1ce3995d4",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "9da15eea-f096-434c-8cd1-3e6b3c1a4cd4",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 2,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "9efea919-9070-4970-8baa-bc4e49a957fa",
+                    "c13a4a05-24b5-4766-8a6a-ac1db9f0e835"
+                  ]
+                },
+                {
+                  "name": "Heartland Classics",
+                  "items": [
+                    "416d7ed5-e0c7-4e28-968f-7693f9fe2e97"
+                  ]
+                },
+                {
+                  "name": "Aviator Snacks",
+                  "items": [
+                    "6a6dac45-ac17-44a6-9069-bd1c157986b2",
+                    "cd737c62-b163-473f-aa1c-148c085fcd17",
+                    "b7d4f432-7951-44b4-a936-8ad41d8b609c"
+                  ]
+                },
+                {
+                  "name": "The Gallery",
+                  "items": [
+                    "4c8ef65f-9a49-4c53-a661-e67fac1cefc1",
+                    "8250ca53-98cb-4ba9-9699-c760e1375c3d",
+                    "ab98a972-ac86-42d6-8a5a-02b00ade4549",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "923de590-b346-44f9-962d-dbec39f26ab5"
+                  ]
+                },
+                {
+                  "name": "Totally Italian",
+                  "items": [
+                    "39612e49-9315-41c9-8f30-ebfd4908c628",
+                    "526393e5-3278-4b88-9536-b4e52b41c1ed"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "4e84155e-0df5-402b-81ac-5f9a14dc2bd9",
+                    "52e8c45e-342d-4a94-9379-c5d16b2359a3",
+                    "c25b5997-14f3-45ae-87a4-187e733b0101",
+                    "4b1a6830-08f1-4edf-8066-85da00447bcd"
+                  ]
+                },
+                {
+                  "name": "Salad Stop",
+                  "items": [
+                    "fe840b88-8888-4e79-ab2e-814dd9e7a45f",
+                    "fe41876c-a980-45ef-b1d4-986f404934d0",
+                    "08b0138f-48d9-42ac-9aae-f349a3df14f1",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f"
+                  ]
+                },
+                {
+                  "name": "Souper Deli",
+                  "items": [
+                    "255941ec-72a3-45cb-bfed-cb2d0e4119d9"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "1359a560-f891-4657-8bde-23d1ce3995d4",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "9da15eea-f096-434c-8cd1-3e6b3c1a4cd4",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "dayOfWeek": "Saturday",
+          "meals": [
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "4cd4e545-78be-4640-9d23-790d82ce943b",
+                    "cc614b40-c72a-4679-83e0-296c780f969d",
+                    "88f2a2a7-89c7-456d-a089-788362c1c29a",
+                    "34cf76c2-ff01-4d24-914a-7587859cbfb2",
+                    "55e312d4-80f1-4349-84f5-57d521347c56",
+                    "880a0426-707b-468d-bb22-4eb1707fc512",
+                    "4699ad71-e71f-41b2-9a44-d23747657b60"
+                  ]
+                },
+                {
+                  "name": "Heartland Classics",
+                  "items": [
+                    "5e242da2-5f90-45bb-b1d3-f414779c3c62",
+                    "eb9fd98b-1cb2-43cd-8542-0e8c7128a7d4"
+                  ]
+                },
+                {
+                  "name": "The Gallery",
+                  "items": [
+                    "4c8ef65f-9a49-4c53-a661-e67fac1cefc1",
+                    "8250ca53-98cb-4ba9-9699-c760e1375c3d",
+                    "ab98a972-ac86-42d6-8a5a-02b00ade4549",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "923de590-b346-44f9-962d-dbec39f26ab5"
+                  ]
+                },
+                {
+                  "name": "Totally Italian",
+                  "items": [
+                    "39612e49-9315-41c9-8f30-ebfd4908c628"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "455f3064-f09a-4109-9b88-02847e9dc708",
+                    "93d374f6-28c2-4a41-a561-3ad73281d2bd",
+                    "c3628734-0b1f-4c57-b1ee-2eeb37622b54",
+                    "14d61a26-82e5-4019-a5bb-781ddac28513"
+                  ]
+                },
+                {
+                  "name": "Salad Stop",
+                  "items": [
+                    "fe840b88-8888-4e79-ab2e-814dd9e7a45f",
+                    "750cc1ef-6d71-4151-8598-fbe7d59d46bb",
+                    "be8a481f-41d4-47ed-8fa6-00d1678a4b3c",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f"
+                  ]
+                },
+                {
+                  "name": "Souper Deli",
+                  "items": [
+                    "255941ec-72a3-45cb-bfed-cb2d0e4119d9"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "1359a560-f891-4657-8bde-23d1ce3995d4",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "9da15eea-f096-434c-8cd1-3e6b3c1a4cd4",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 2,
+              "stations": [
+                {
+                  "name": "Granite Grill",
+                  "items": [
+                    "1e31dce7-b725-442d-9be5-fbd409eaf50d",
+                    "0285358d-fc26-435b-9e52-cd5bb4a8f32a",
+                    "703be57e-1f6a-48ba-a549-150a4024716c",
+                    "f15cff3f-17da-4c19-8460-85f4e92d27b3",
+                    "88f2a2a7-89c7-456d-a089-788362c1c29a",
+                    "462d8cbf-ecac-4743-96bd-d82189bdb9ae",
+                    "cc614b40-c72a-4679-83e0-296c780f969d",
+                    "34cf76c2-ff01-4d24-914a-7587859cbfb2",
+                    "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01"
+                  ]
+                },
+                {
+                  "name": "Heartland Classics",
+                  "items": [
+                    "5e242da2-5f90-45bb-b1d3-f414779c3c62",
+                    "eb9fd98b-1cb2-43cd-8542-0e8c7128a7d4"
+                  ]
+                },
+                {
+                  "name": "The Gallery",
+                  "items": [
+                    "4c8ef65f-9a49-4c53-a661-e67fac1cefc1",
+                    "8250ca53-98cb-4ba9-9699-c760e1375c3d",
+                    "ab98a972-ac86-42d6-8a5a-02b00ade4549",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "923de590-b346-44f9-962d-dbec39f26ab5"
+                  ]
+                },
+                {
+                  "name": "Totally Italian",
+                  "items": [
+                    "39612e49-9315-41c9-8f30-ebfd4908c628"
+                  ]
+                },
+                {
+                  "name": "The Pastry Shop",
+                  "items": [
+                    "455f3064-f09a-4109-9b88-02847e9dc708",
+                    "93d374f6-28c2-4a41-a561-3ad73281d2bd",
+                    "c3628734-0b1f-4c57-b1ee-2eeb37622b54",
+                    "14d61a26-82e5-4019-a5bb-781ddac28513"
+                  ]
+                },
+                {
+                  "name": "Salad Stop",
+                  "items": [
+                    "fe840b88-8888-4e79-ab2e-814dd9e7a45f",
+                    "750cc1ef-6d71-4151-8598-fbe7d59d46bb",
+                    "be8a481f-41d4-47ed-8fa6-00d1678a4b3c",
+                    "5e54c87b-9a54-4073-be2d-125e7408cc3f"
+                  ]
+                },
+                {
+                  "name": "Souper Deli",
+                  "items": [
+                    "255941ec-72a3-45cb-bfed-cb2d0e4119d9"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "1359a560-f891-4657-8bde-23d1ce3995d4",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "9da15eea-f096-434c-8cd1-3e6b3c1a4cd4",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60"
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1740,114 +3138,6 @@
       "displayName": "Ford",
       "category": "dining",
       "days": [
-        {
-          "date": "2026-11-29",
-          "dayOfWeek": "Sunday",
-          "meals": [
-            {
-              "name": "Dinner",
-              "type": "Dinner",
-              "status": "Open",
-              "order": 2,
-              "stations": [
-                {
-                  "name": "BoilerQ",
-                  "items": [
-                    "3d0084a9-545a-4745-b4ac-6754042b7ff6",
-                    "5befb4c1-9fe2-4d58-aead-4721a7df022b",
-                    "0285358d-fc26-435b-9e52-cd5bb4a8f32a",
-                    "7aeb9ae6-8fc2-4324-8f13-99345c484e8b",
-                    "d8447f28-4d9f-4971-8db1-27bcd7a97ca0",
-                    "d0d7da1b-e05b-4fee-a607-d8a552307f94",
-                    "e4b82473-5b1e-40ca-a863-17abcce2ad76",
-                    "afce9692-680a-4767-9d81-c2ccb0279c0d",
-                    "a25bead0-ff89-497d-a55b-4358fa7f15dd",
-                    "848827de-af97-4998-8a79-393001048489"
-                  ]
-                },
-                {
-                  "name": "Potāto, Potäto",
-                  "items": [
-                    "6ec5db3e-a2c8-42e4-80f4-637fd332a99b",
-                    "36b476b8-32ac-4496-9ba4-897b4086c2a7",
-                    "4078f04f-b218-4ef4-97f2-36427dde17a9",
-                    "8e2c3941-24b9-41f7-b6ea-fb151a33a8e2",
-                    "793905a8-edce-43b2-be5e-79d545b3c5ee",
-                    "ff0b5fe2-f41a-4c3f-87f7-6cc9469523c9",
-                    "db3ec71d-8894-41a0-97ca-4106a971ad6f",
-                    "005fa9e5-75b4-4e5b-8483-d4958fbc9ac5",
-                    "59d637b2-76a8-4428-9973-3068fd2b59dd"
-                  ]
-                },
-                {
-                  "name": "International Market",
-                  "items": [
-                    "4db1200d-e222-41be-860f-98e375b9fe19",
-                    "cd661c93-b4c8-4f74-9c46-57f34400b43f",
-                    "cbb3d1ad-e2d0-4b9d-a9a5-5d6bf865a7f1",
-                    "d246062d-4356-45f0-8bc6-5e7e6e478bf8",
-                    "df79537e-5130-4e1b-97b3-03010f71627d"
-                  ]
-                },
-                {
-                  "name": "Parmesan Tomato",
-                  "items": [
-                    "b3e46f74-be18-404c-ae2c-faaad695a0f0",
-                    "768ff5e1-f3e3-4845-a89c-75df2d6a67d2",
-                    "5681c96b-68da-48f5-a88d-d9e534a5a404"
-                  ]
-                },
-                {
-                  "name": "Salami and Swiss",
-                  "items": [
-                    "34422c2a-dd40-44e5-8394-804b0e3a64bf",
-                    "90ffad5c-2f18-4adc-86b3-6a953d0885fb",
-                    "ad31c1c6-a21f-43e3-93a9-5ef68406c4c1",
-                    "6aa9c5d3-2c39-45e3-bee7-051d8fcdb7fc"
-                  ]
-                },
-                {
-                  "name": "Sugar Hill",
-                  "items": [
-                    "01c96af9-4c7f-46cd-9d18-52d0ac180d53",
-                    "08b0e608-89e7-475a-b206-384a66025b92",
-                    "93d374f6-28c2-4a41-a561-3ad73281d2bd",
-                    "d65c50e3-ea81-4212-8bc3-97c6eb1dcd29"
-                  ]
-                },
-                {
-                  "name": "Simple Servings",
-                  "items": [
-                    "4078f04f-b218-4ef4-97f2-36427dde17a9",
-                    "793905a8-edce-43b2-be5e-79d545b3c5ee",
-                    "8e2c3941-24b9-41f7-b6ea-fb151a33a8e2"
-                  ]
-                },
-                {
-                  "name": "Salads",
-                  "items": [
-                    "6f395b9f-820c-430d-920f-8bb004905080"
-                  ]
-                },
-                {
-                  "name": "By Request",
-                  "items": [
-                    "94f931a2-9812-452f-8843-d179e66190e4",
-                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
-                    "72449982-e58b-4d1f-a472-511a0ac6865a",
-                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
-                    "4b533d25-da25-48d6-8053-1803c83b47a8",
-                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
-                    "376f78d1-56ce-44ce-963a-c6710560c654",
-                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
-                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
-                    "15ca873d-ce96-40af-ae25-547aec74789b"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
         {
           "date": "2026-11-30",
           "dayOfWeek": "Monday",
@@ -1877,9 +3167,9 @@
                     "86012f74-9046-4051-b1fa-b9b6b8e0e269",
                     "4c80adff-aa1d-4b6d-a02b-b8014789affa",
                     "f084c83e-9700-4194-ba87-1c9ddf1a08bd",
-                    "dfc72659-edc6-4e31-a9b2-cfabbafe46f1",
                     "42965e57-f502-400f-875a-5bfed6fe3195",
-                    "6ea795d3-67d5-4a39-9e81-d2ee5e9e64aa"
+                    "6ea795d3-67d5-4a39-9e81-d2ee5e9e64aa",
+                    "c1c2f3b0-00ec-49ce-9701-a11ba878083f"
                   ]
                 },
                 {
@@ -1958,9 +3248,9 @@
                     "34422c2a-dd40-44e5-8394-804b0e3a64bf",
                     "20f52c6f-9bca-4b33-b2ce-ff91bacee9a0",
                     "538f6f1b-e266-42da-bb57-4e96da5d6353",
-                    "dfc72659-edc6-4e31-a9b2-cfabbafe46f1",
                     "42965e57-f502-400f-875a-5bfed6fe3195",
-                    "0c65ef86-1674-4e5c-b262-7da962c9f406"
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406",
+                    "dc3bc941-6b94-4dda-a786-a0e91e76ace5"
                   ]
                 },
                 {
@@ -1971,7 +3261,6 @@
                     "c1fd7e66-d0b8-4c27-aaa8-178d811717fe",
                     "1932ea90-fa2c-4793-84ce-278e92023a56",
                     "42965e57-f502-400f-875a-5bfed6fe3195",
-                    "9b980cda-4ff7-4f83-a3a6-7f084f44c3c8",
                     "01207df4-9021-4764-a9da-ff8f73da1f9a",
                     "107a855e-962b-4c1a-b57e-3afdbd8b361e"
                   ]
@@ -2030,6 +3319,7 @@
                     "5b92f2bf-4f94-4dc5-bf62-8e2175b61c23",
                     "8ae3c8ee-97f5-4a79-a024-11ac3bb3301b",
                     "cc4fb58c-3b5f-4438-b665-53ba083530a8",
+                    "5dcf50a4-cac2-4969-8ea9-5a4a079be685",
                     "d2610609-333a-4b5f-9080-dbc40805991a",
                     "ede229ff-5348-4da9-b1b5-977d068c9e8c",
                     "f8685d0e-b313-4152-903e-23b3da170231"
@@ -2059,9 +3349,9 @@
                     "34422c2a-dd40-44e5-8394-804b0e3a64bf",
                     "20f52c6f-9bca-4b33-b2ce-ff91bacee9a0",
                     "538f6f1b-e266-42da-bb57-4e96da5d6353",
-                    "dfc72659-edc6-4e31-a9b2-cfabbafe46f1",
                     "42965e57-f502-400f-875a-5bfed6fe3195",
-                    "0c65ef86-1674-4e5c-b262-7da962c9f406"
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406",
+                    "49e59de0-f53d-4ff2-9435-6d4fcc038f53"
                   ]
                 },
                 {
@@ -3747,6 +5037,1411 @@
               ]
             }
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "dayOfWeek": "Tuesday",
+          "meals": [
+            {
+              "name": "Breakfast",
+              "type": "Breakfast",
+              "status": "Open",
+              "order": 0,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "6c883ba0-e283-4086-ab01-e181a6615435",
+                    "53c93b77-2eaa-4c19-8e30-5c4885a3bc01",
+                    "0bc9d39f-5e44-47df-820b-64f0c23c551d",
+                    "ff8a7720-fb7b-4fbe-a3c0-bf3d8f4bcaee",
+                    "ce7afeb2-773d-4c70-b1f1-2413d383399e",
+                    "a92c1b04-bc3c-42a0-80f8-58dc8a0fa90c",
+                    "ae4e7baf-d53e-49f9-8ea3-b0fe156b02be",
+                    "f1071456-ba01-4075-bff6-b4ce95c5fa30"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "86012f74-9046-4051-b1fa-b9b6b8e0e269",
+                    "4c80adff-aa1d-4b6d-a02b-b8014789affa",
+                    "f084c83e-9700-4194-ba87-1c9ddf1a08bd",
+                    "8f487137-3ad5-443e-9101-7f2ab5d01653",
+                    "78c71078-ecb0-423f-a221-b344b4e3be4f",
+                    "6ea795d3-67d5-4a39-9e81-d2ee5e9e64aa"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "4cc22903-08de-4d9d-a0dc-66250334857c"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "8a887719-a700-41fe-af71-88b38c6dc70c",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "bb569db7-5971-42ca-bbeb-1f00d0f81751",
+                    "35c4ff8b-dbde-4313-bf07-eb85cce3fae6",
+                    "5befb4c1-9fe2-4d58-aead-4721a7df022b",
+                    "e6014015-e383-4943-b0a1-e405b153cbe9",
+                    "d0d7da1b-e05b-4fee-a607-d8a552307f94"
+                  ]
+                },
+                {
+                  "name": "Potāto, Potäto",
+                  "items": [
+                    "4ea98f5f-85aa-40f1-a763-30b2ee91c2ae",
+                    "3b2926d6-5335-4d18-96d9-fa857b2d69f7",
+                    "cf7f6476-98d2-4a56-b649-1588be5b67c7",
+                    "78bce05d-5ab7-4bc0-a936-1b15999ed5d4",
+                    "dd9f6dd6-ba33-4381-841d-af01d912588e",
+                    "146e58b6-5bc7-4073-b0b2-0f32bec157fa"
+                  ]
+                },
+                {
+                  "name": "International Market",
+                  "items": [
+                    "da724490-b87a-4064-bc36-369e5cb62256",
+                    "ea507d2d-caac-4b12-a709-7f7cce60c977",
+                    "6b15aae4-176d-4927-9f96-11e9a43e4480"
+                  ]
+                },
+                {
+                  "name": "Parmesan Tomato",
+                  "items": [
+                    "24677b05-a12d-4e63-b3f6-64584c305a80",
+                    "d6177fa7-23b3-4c1a-8280-30de1ca17491",
+                    "5681c96b-68da-48f5-a88d-d9e534a5a404"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "34422c2a-dd40-44e5-8394-804b0e3a64bf",
+                    "79723909-c4cf-4c76-aa95-cef81c8d12f1",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353",
+                    "8f487137-3ad5-443e-9101-7f2ab5d01653",
+                    "78c71078-ecb0-423f-a221-b344b4e3be4f",
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "01c96af9-4c7f-46cd-9d18-52d0ac180d53",
+                    "08b0e608-89e7-475a-b206-384a66025b92",
+                    "922db248-82f6-4f03-946a-51e9b8c9f003",
+                    "dfc72659-edc6-4e31-a9b2-cfabbafe46f1",
+                    "7c39a169-a20d-45c5-8eb8-fd8027e53bd1"
+                  ]
+                },
+                {
+                  "name": "Simple Servings",
+                  "items": [
+                    "3b2926d6-5335-4d18-96d9-fa857b2d69f7",
+                    "4ea98f5f-85aa-40f1-a763-30b2ee91c2ae",
+                    "dd9f6dd6-ba33-4381-841d-af01d912588e"
+                  ]
+                },
+                {
+                  "name": "Salads",
+                  "items": [
+                    "6f395b9f-820c-430d-920f-8bb004905080",
+                    "01a17994-06c2-4c94-b709-715898d37e88"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "4b533d25-da25-48d6-8053-1803c83b47a8",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 2,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "522cb22d-e248-420c-b99d-f53af83a32cb",
+                    "55e312d4-80f1-4349-84f5-57d521347c56",
+                    "5befb4c1-9fe2-4d58-aead-4721a7df022b",
+                    "35c4ff8b-dbde-4313-bf07-eb85cce3fae6",
+                    "d0d7da1b-e05b-4fee-a607-d8a552307f94"
+                  ]
+                },
+                {
+                  "name": "Potāto, Potäto",
+                  "items": [
+                    "4ea98f5f-85aa-40f1-a763-30b2ee91c2ae",
+                    "3b2926d6-5335-4d18-96d9-fa857b2d69f7",
+                    "cf7f6476-98d2-4a56-b649-1588be5b67c7",
+                    "78bce05d-5ab7-4bc0-a936-1b15999ed5d4",
+                    "146e58b6-5bc7-4073-b0b2-0f32bec157fa",
+                    "dd9f6dd6-ba33-4381-841d-af01d912588e"
+                  ]
+                },
+                {
+                  "name": "International Market",
+                  "items": [
+                    "da724490-b87a-4064-bc36-369e5cb62256",
+                    "ea507d2d-caac-4b12-a709-7f7cce60c977",
+                    "6b15aae4-176d-4927-9f96-11e9a43e4480"
+                  ]
+                },
+                {
+                  "name": "Parmesan Tomato",
+                  "items": [
+                    "24677b05-a12d-4e63-b3f6-64584c305a80",
+                    "d6177fa7-23b3-4c1a-8280-30de1ca17491",
+                    "5681c96b-68da-48f5-a88d-d9e534a5a404"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "34422c2a-dd40-44e5-8394-804b0e3a64bf",
+                    "79723909-c4cf-4c76-aa95-cef81c8d12f1",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353",
+                    "8f487137-3ad5-443e-9101-7f2ab5d01653",
+                    "78c71078-ecb0-423f-a221-b344b4e3be4f",
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "01c96af9-4c7f-46cd-9d18-52d0ac180d53",
+                    "08b0e608-89e7-475a-b206-384a66025b92",
+                    "7c39a169-a20d-45c5-8eb8-fd8027e53bd1",
+                    "922db248-82f6-4f03-946a-51e9b8c9f003",
+                    "dfc72659-edc6-4e31-a9b2-cfabbafe46f1"
+                  ]
+                },
+                {
+                  "name": "Simple Servings",
+                  "items": [
+                    "3b2926d6-5335-4d18-96d9-fa857b2d69f7",
+                    "4ea98f5f-85aa-40f1-a763-30b2ee91c2ae",
+                    "dd9f6dd6-ba33-4381-841d-af01d912588e"
+                  ]
+                },
+                {
+                  "name": "Salads",
+                  "items": [
+                    "6f395b9f-820c-430d-920f-8bb004905080",
+                    "01a17994-06c2-4c94-b709-715898d37e88"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "4b533d25-da25-48d6-8053-1803c83b47a8",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "dayOfWeek": "Wednesday",
+          "meals": [
+            {
+              "name": "Breakfast",
+              "type": "Breakfast",
+              "status": "Open",
+              "order": 0,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "6c883ba0-e283-4086-ab01-e181a6615435",
+                    "53c93b77-2eaa-4c19-8e30-5c4885a3bc01",
+                    "c63a2a32-09d2-4d60-a8fc-4005e1a738d5",
+                    "6f527be8-ffc6-4af1-94e1-c66043c5f25e",
+                    "8385eea7-970e-413a-9139-d6fdee87794e",
+                    "c267acd4-8edd-4c93-8474-e7e32cbb8f55"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "86012f74-9046-4051-b1fa-b9b6b8e0e269",
+                    "4c80adff-aa1d-4b6d-a02b-b8014789affa",
+                    "f084c83e-9700-4194-ba87-1c9ddf1a08bd",
+                    "5ec601c0-6945-4f58-aa16-07292dcf0170",
+                    "a8ff0f0b-8638-4f95-8973-376439dc4612",
+                    "6ea795d3-67d5-4a39-9e81-d2ee5e9e64aa"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "78afe7d8-073e-44c6-844e-49117c09b125"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "8a887719-a700-41fe-af71-88b38c6dc70c",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "4ba10cd4-d4fe-462c-b9b7-b1b33a6b8e18",
+                    "bf428317-5f91-4a22-97af-537ce0b790af",
+                    "860d2d76-d517-4f73-908e-2bd47a7732a7",
+                    "66c88cdb-3b46-4321-b8a7-a22f27373620",
+                    "453c523a-2584-4de5-b3a9-837aac4457e9",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a"
+                  ]
+                },
+                {
+                  "name": "Potāto, Potäto",
+                  "items": [
+                    "18c54493-5416-49a9-bf7a-fd7005a9b296",
+                    "40093176-774c-4d15-bdc5-6abdb3cc139a",
+                    "0ae83183-9bee-4d29-8c78-22f2dcb0e3fa",
+                    "cd737c62-b163-473f-aa1c-148c085fcd17",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353",
+                    "e6710635-a4cd-45f7-8cb3-0969002d7eda",
+                    "a8483451-f8bb-484e-9412-e3027e1573c7",
+                    "e87a0527-32bd-420a-8991-858240ede029",
+                    "43f440fb-cb78-450a-b7f0-6e6b8ca318d1",
+                    "30f99825-735e-496e-808f-58bc901df430",
+                    "b8c8b5df-0115-49bc-897b-378cd5429812"
+                  ]
+                },
+                {
+                  "name": "International Market",
+                  "items": [
+                    "fbefc763-b8a9-4c06-80b1-d773f9245cdd",
+                    "83a27d6f-415f-4458-a59e-aa20966fae11",
+                    "42b630fd-51b0-499e-a413-a7d55dc91b34",
+                    "ee307a2c-6f3d-47c1-a828-ad5085d60150"
+                  ]
+                },
+                {
+                  "name": "Parmesan Tomato",
+                  "items": [
+                    "6a25c460-2a03-4434-a1cf-46fcaf801974",
+                    "c035bf42-4127-4374-8a90-89d6d102e6f7",
+                    "5681c96b-68da-48f5-a88d-d9e534a5a404"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "34422c2a-dd40-44e5-8394-804b0e3a64bf",
+                    "79723909-c4cf-4c76-aa95-cef81c8d12f1",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353",
+                    "5ec601c0-6945-4f58-aa16-07292dcf0170",
+                    "5f7e535a-2d49-4a0d-9082-24dcd5ef9310",
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "01c96af9-4c7f-46cd-9d18-52d0ac180d53",
+                    "b634b40d-ee1a-4e77-9c1d-c0844c618567",
+                    "6abcfd45-711d-41ed-97a1-9de4cc74e9c3",
+                    "7e81efcb-129b-40f7-b2ad-18273deb7d77"
+                  ]
+                },
+                {
+                  "name": "Simple Servings",
+                  "items": [
+                    "30f99825-735e-496e-808f-58bc901df430",
+                    "40093176-774c-4d15-bdc5-6abdb3cc139a",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353"
+                  ]
+                },
+                {
+                  "name": "Salads",
+                  "items": [
+                    "6f395b9f-820c-430d-920f-8bb004905080",
+                    "01a17994-06c2-4c94-b709-715898d37e88"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "4b533d25-da25-48d6-8053-1803c83b47a8",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 2,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "6417c15d-c4b7-4258-baa7-6fb4225d4a97",
+                    "99a13d79-af95-48dd-b661-1a90c9786a95",
+                    "94e543bc-1aa3-4ee8-99e2-91b7755e547d",
+                    "fca6f6a1-c881-478b-bf95-2b5c8b09706e",
+                    "27731acd-ec37-46e1-b8a0-5293168bee7b",
+                    "56d99857-1f2f-4377-8d54-987b54964ec7",
+                    "d8447f28-4d9f-4971-8db1-27bcd7a97ca0",
+                    "c622d9ab-25bf-4faf-9172-c9b89ddece44"
+                  ]
+                },
+                {
+                  "name": "Potāto, Potäto",
+                  "items": [
+                    "18c54493-5416-49a9-bf7a-fd7005a9b296",
+                    "40093176-774c-4d15-bdc5-6abdb3cc139a",
+                    "0ae83183-9bee-4d29-8c78-22f2dcb0e3fa",
+                    "cd737c62-b163-473f-aa1c-148c085fcd17",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353",
+                    "e6710635-a4cd-45f7-8cb3-0969002d7eda",
+                    "a8483451-f8bb-484e-9412-e3027e1573c7",
+                    "e87a0527-32bd-420a-8991-858240ede029",
+                    "43f440fb-cb78-450a-b7f0-6e6b8ca318d1",
+                    "30f99825-735e-496e-808f-58bc901df430",
+                    "b8c8b5df-0115-49bc-897b-378cd5429812"
+                  ]
+                },
+                {
+                  "name": "International Market",
+                  "items": [
+                    "9f426bc8-6572-4da7-abcd-8a7580b715e1",
+                    "83a27d6f-415f-4458-a59e-aa20966fae11",
+                    "42b630fd-51b0-499e-a413-a7d55dc91b34",
+                    "ee307a2c-6f3d-47c1-a828-ad5085d60150"
+                  ]
+                },
+                {
+                  "name": "Parmesan Tomato",
+                  "items": [
+                    "6a25c460-2a03-4434-a1cf-46fcaf801974",
+                    "c035bf42-4127-4374-8a90-89d6d102e6f7",
+                    "5681c96b-68da-48f5-a88d-d9e534a5a404"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "34422c2a-dd40-44e5-8394-804b0e3a64bf",
+                    "79723909-c4cf-4c76-aa95-cef81c8d12f1",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353",
+                    "5ec601c0-6945-4f58-aa16-07292dcf0170",
+                    "5f7e535a-2d49-4a0d-9082-24dcd5ef9310",
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "01c96af9-4c7f-46cd-9d18-52d0ac180d53",
+                    "b634b40d-ee1a-4e77-9c1d-c0844c618567",
+                    "6abcfd45-711d-41ed-97a1-9de4cc74e9c3",
+                    "7e81efcb-129b-40f7-b2ad-18273deb7d77"
+                  ]
+                },
+                {
+                  "name": "Simple Servings",
+                  "items": [
+                    "30f99825-735e-496e-808f-58bc901df430",
+                    "40093176-774c-4d15-bdc5-6abdb3cc139a",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353"
+                  ]
+                },
+                {
+                  "name": "Salads",
+                  "items": [
+                    "6f395b9f-820c-430d-920f-8bb004905080",
+                    "01a17994-06c2-4c94-b709-715898d37e88"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "4b533d25-da25-48d6-8053-1803c83b47a8",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "dayOfWeek": "Thursday",
+          "meals": [
+            {
+              "name": "Breakfast",
+              "type": "Breakfast",
+              "status": "Open",
+              "order": 0,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "6c883ba0-e283-4086-ab01-e181a6615435",
+                    "53c93b77-2eaa-4c19-8e30-5c4885a3bc01",
+                    "0bc9d39f-5e44-47df-820b-64f0c23c551d",
+                    "9e32c702-f013-4d75-b767-2d411a5c3f32",
+                    "b92e7ae2-c9de-435a-b62e-4c278e90fa8f",
+                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba",
+                    "f9e263f1-07a5-4b93-8a7e-d9681120e628",
+                    "4b219abf-3412-41fb-be77-ea4de806e5d3"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "86012f74-9046-4051-b1fa-b9b6b8e0e269",
+                    "4c80adff-aa1d-4b6d-a02b-b8014789affa",
+                    "f084c83e-9700-4194-ba87-1c9ddf1a08bd",
+                    "cec2dfa6-4f39-4a7e-b143-e77da17a1e8f",
+                    "a32b7925-0f30-4de6-a0fc-1fde018e929a",
+                    "6ea795d3-67d5-4a39-9e81-d2ee5e9e64aa"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "dc0c0251-58c5-48f7-b078-3443b0e93ee9"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "8a887719-a700-41fe-af71-88b38c6dc70c",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "8214a737-761c-4965-be9b-c4a7852b5c25",
+                    "55e312d4-80f1-4349-84f5-57d521347c56",
+                    "fca6f6a1-c881-478b-bf95-2b5c8b09706e",
+                    "880a0426-707b-468d-bb22-4eb1707fc512",
+                    "ef9d521e-99f4-41d7-900c-69190bd2a55e",
+                    "d0d7da1b-e05b-4fee-a607-d8a552307f94"
+                  ]
+                },
+                {
+                  "name": "Potāto, Potäto",
+                  "items": [
+                    "5503df6b-079a-48ba-accd-184ae2a41f90",
+                    "9ae04007-d231-4a73-98fb-b6ddc3a436c2",
+                    "1646a2af-e1c3-442a-a57b-69c29ccecd60",
+                    "444e5dfe-1074-460a-a539-f41dca3e2609",
+                    "91dfe1f5-91e4-4c50-b30d-ffa7ac1d1cb4",
+                    "6b5c4d8e-2cf8-476e-bbcc-55a0e761bbab"
+                  ]
+                },
+                {
+                  "name": "International Market",
+                  "items": [
+                    "21416734-943f-4a0e-8a61-aef39aace651",
+                    "fddb5d07-b613-4e09-89f1-b40fc47d34a1",
+                    "77492629-1a36-412d-99d1-a29a01d5e30e",
+                    "6ef54b98-dd3e-4321-9dd8-e4a01503eadb",
+                    "cbb3d1ad-e2d0-4b9d-a9a5-5d6bf865a7f1",
+                    "3108c1d9-ba5a-45cf-9eaf-de211ecda91b",
+                    "df79537e-5130-4e1b-97b3-03010f71627d",
+                    "d8c97f04-be7a-45b6-a11c-77cd14fc7242"
+                  ]
+                },
+                {
+                  "name": "Parmesan Tomato",
+                  "items": [
+                    "d192b0a5-d774-4029-9cc2-7779ddfae5ac",
+                    "29a7aa2d-0f3a-4357-8b0b-aa12e33f47d3",
+                    "5963cabb-0f45-41c8-9604-16aa637f1a5b"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "34422c2a-dd40-44e5-8394-804b0e3a64bf",
+                    "79723909-c4cf-4c76-aa95-cef81c8d12f1",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353",
+                    "cec2dfa6-4f39-4a7e-b143-e77da17a1e8f",
+                    "a32b7925-0f30-4de6-a0fc-1fde018e929a",
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "01c96af9-4c7f-46cd-9d18-52d0ac180d53",
+                    "1279d949-60ff-40fd-8990-baa1f022c1b0",
+                    "c9c25543-d867-4b25-9664-44c9e495feac",
+                    "23bcb55a-4baf-4d50-b63a-8bb1f50f28c0"
+                  ]
+                },
+                {
+                  "name": "Simple Servings",
+                  "items": [
+                    "91dfe1f5-91e4-4c50-b30d-ffa7ac1d1cb4",
+                    "444e5dfe-1074-460a-a539-f41dca3e2609",
+                    "1646a2af-e1c3-442a-a57b-69c29ccecd60"
+                  ]
+                },
+                {
+                  "name": "Salads",
+                  "items": [
+                    "6f395b9f-820c-430d-920f-8bb004905080",
+                    "01a17994-06c2-4c94-b709-715898d37e88"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "4b533d25-da25-48d6-8053-1803c83b47a8",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 2,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "8214a737-761c-4965-be9b-c4a7852b5c25",
+                    "55e312d4-80f1-4349-84f5-57d521347c56",
+                    "fca6f6a1-c881-478b-bf95-2b5c8b09706e",
+                    "880a0426-707b-468d-bb22-4eb1707fc512",
+                    "ef9d521e-99f4-41d7-900c-69190bd2a55e",
+                    "d0d7da1b-e05b-4fee-a607-d8a552307f94"
+                  ]
+                },
+                {
+                  "name": "Potāto, Potäto",
+                  "items": [
+                    "78d0c24f-8cbd-4e76-a0f3-319fff058a44",
+                    "6b5c4d8e-2cf8-476e-bbcc-55a0e761bbab",
+                    "444e5dfe-1074-460a-a539-f41dca3e2609",
+                    "1646a2af-e1c3-442a-a57b-69c29ccecd60",
+                    "91dfe1f5-91e4-4c50-b30d-ffa7ac1d1cb4",
+                    "f97ea168-2600-4a61-8cad-bad4bbc83863"
+                  ]
+                },
+                {
+                  "name": "International Market",
+                  "items": [
+                    "21416734-943f-4a0e-8a61-aef39aace651",
+                    "fddb5d07-b613-4e09-89f1-b40fc47d34a1",
+                    "77492629-1a36-412d-99d1-a29a01d5e30e",
+                    "6ef54b98-dd3e-4321-9dd8-e4a01503eadb",
+                    "cbb3d1ad-e2d0-4b9d-a9a5-5d6bf865a7f1",
+                    "3108c1d9-ba5a-45cf-9eaf-de211ecda91b",
+                    "df79537e-5130-4e1b-97b3-03010f71627d",
+                    "d8c97f04-be7a-45b6-a11c-77cd14fc7242"
+                  ]
+                },
+                {
+                  "name": "Parmesan Tomato",
+                  "items": [
+                    "d192b0a5-d774-4029-9cc2-7779ddfae5ac",
+                    "29a7aa2d-0f3a-4357-8b0b-aa12e33f47d3",
+                    "5963cabb-0f45-41c8-9604-16aa637f1a5b"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "34422c2a-dd40-44e5-8394-804b0e3a64bf",
+                    "79723909-c4cf-4c76-aa95-cef81c8d12f1",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353",
+                    "cec2dfa6-4f39-4a7e-b143-e77da17a1e8f",
+                    "a32b7925-0f30-4de6-a0fc-1fde018e929a",
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "01c96af9-4c7f-46cd-9d18-52d0ac180d53",
+                    "1279d949-60ff-40fd-8990-baa1f022c1b0",
+                    "c9c25543-d867-4b25-9664-44c9e495feac",
+                    "23bcb55a-4baf-4d50-b63a-8bb1f50f28c0"
+                  ]
+                },
+                {
+                  "name": "Simple Servings",
+                  "items": [
+                    "91dfe1f5-91e4-4c50-b30d-ffa7ac1d1cb4",
+                    "444e5dfe-1074-460a-a539-f41dca3e2609",
+                    "1646a2af-e1c3-442a-a57b-69c29ccecd60"
+                  ]
+                },
+                {
+                  "name": "Salads",
+                  "items": [
+                    "6f395b9f-820c-430d-920f-8bb004905080",
+                    "01a17994-06c2-4c94-b709-715898d37e88"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "4b533d25-da25-48d6-8053-1803c83b47a8",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "dayOfWeek": "Friday",
+          "meals": [
+            {
+              "name": "Breakfast",
+              "type": "Breakfast",
+              "status": "Open",
+              "order": 0,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "6c883ba0-e283-4086-ab01-e181a6615435",
+                    "53c93b77-2eaa-4c19-8e30-5c4885a3bc01",
+                    "c267acd4-8edd-4c93-8474-e7e32cbb8f55",
+                    "0b4f433c-d5ba-4bee-b0fb-01d92289e53d",
+                    "a33c5eae-d7b3-49ed-92cd-494c29d96217",
+                    "29a4c1ce-b68d-4699-aab5-b77ab5fca768",
+                    "93991694-7d2a-4c81-9363-36b13188bcd6",
+                    "37bc62f4-198a-411a-847c-596bfac7ce65",
+                    "70aff9ed-d3b2-4299-8bad-ec6dac0cbc14",
+                    "ab418ef5-68a4-4f49-8739-f1a79d0153a5",
+                    "968e662c-2c76-434b-91f6-46b21ee52930"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "86012f74-9046-4051-b1fa-b9b6b8e0e269",
+                    "4c80adff-aa1d-4b6d-a02b-b8014789affa",
+                    "f084c83e-9700-4194-ba87-1c9ddf1a08bd",
+                    "5ec601c0-6945-4f58-aa16-07292dcf0170",
+                    "ad31c1c6-a21f-43e3-93a9-5ef68406c4c1",
+                    "6ea795d3-67d5-4a39-9e81-d2ee5e9e64aa"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "a973a88f-d911-4afc-adfe-ed70babd42b3",
+                    "81dce6f8-80fc-4a5d-9050-a6b68d1fe16f"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "8a887719-a700-41fe-af71-88b38c6dc70c",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "2ca93ba6-3fcb-4379-bf48-b07d1a364dc8",
+                    "9ecaf4f9-aeb2-4e7f-b9b6-30e5c4029024",
+                    "5befb4c1-9fe2-4d58-aead-4721a7df022b",
+                    "73ef09ab-5a19-4f25-8bcd-af87c4c8f0be"
+                  ]
+                },
+                {
+                  "name": "Potāto, Potäto",
+                  "items": [
+                    "43fc7f7e-02f1-4b8c-8ad5-c24ca6f4a592",
+                    "b2e24e0f-9582-4254-8fbf-71db82e32250",
+                    "c6505c4a-b72b-4975-92b1-7f3ca342cfbe",
+                    "a1837f35-a8e6-4406-9601-40ceca2f80eb"
+                  ]
+                },
+                {
+                  "name": "International Market",
+                  "items": [
+                    "503475d6-1ac6-47ef-98a1-7a5565953458",
+                    "4bb262e7-5cce-4d60-a61f-be3f2ef9e78c",
+                    "cbb3d1ad-e2d0-4b9d-a9a5-5d6bf865a7f1",
+                    "a53bc725-44e2-4ada-b1b6-2f108cca068a",
+                    "cb2eba43-01b6-4e1a-970d-4627ffe31591"
+                  ]
+                },
+                {
+                  "name": "Parmesan Tomato",
+                  "items": [
+                    "b3e46f74-be18-404c-ae2c-faaad695a0f0",
+                    "6a8938b1-15d9-48b5-9788-f2882202f02b",
+                    "cddc5663-67ff-455b-9fa0-90e4bd098766",
+                    "5681c96b-68da-48f5-a88d-d9e534a5a404"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "34422c2a-dd40-44e5-8394-804b0e3a64bf",
+                    "79723909-c4cf-4c76-aa95-cef81c8d12f1",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353",
+                    "5ec601c0-6945-4f58-aa16-07292dcf0170",
+                    "ad31c1c6-a21f-43e3-93a9-5ef68406c4c1",
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "e6f64b96-5602-4649-a2ac-6ee0165afd4f",
+                    "03011e7d-23f6-4756-b2f6-f87c6f46ab95",
+                    "c2ef35a9-0d31-4f1d-ad36-375672ecef30",
+                    "69ca0e0d-770e-4edb-91ea-4b137b46b522",
+                    "01c96af9-4c7f-46cd-9d18-52d0ac180d53"
+                  ]
+                },
+                {
+                  "name": "Simple Servings",
+                  "items": [
+                    "cbb3d1ad-e2d0-4b9d-a9a5-5d6bf865a7f1",
+                    "4bb262e7-5cce-4d60-a61f-be3f2ef9e78c",
+                    "a53bc725-44e2-4ada-b1b6-2f108cca068a"
+                  ]
+                },
+                {
+                  "name": "Salads",
+                  "items": [
+                    "6f395b9f-820c-430d-920f-8bb004905080",
+                    "01a17994-06c2-4c94-b709-715898d37e88"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "4b533d25-da25-48d6-8053-1803c83b47a8",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 2,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "2ca93ba6-3fcb-4379-bf48-b07d1a364dc8",
+                    "9ecaf4f9-aeb2-4e7f-b9b6-30e5c4029024",
+                    "5befb4c1-9fe2-4d58-aead-4721a7df022b",
+                    "73ef09ab-5a19-4f25-8bcd-af87c4c8f0be"
+                  ]
+                },
+                {
+                  "name": "Potāto, Potäto",
+                  "items": [
+                    "a0b40368-46b8-470b-a274-8968d63bf720",
+                    "b2e24e0f-9582-4254-8fbf-71db82e32250",
+                    "32205f0e-2342-4fd1-a323-dcb96600c87a",
+                    "140ab3cc-84bb-481b-8de1-89c4f0e3aa0b"
+                  ]
+                },
+                {
+                  "name": "International Market",
+                  "items": [
+                    "a5aa769f-52e7-4b89-9866-06d2c8d7a529",
+                    "cbb3d1ad-e2d0-4b9d-a9a5-5d6bf865a7f1",
+                    "3c690776-794c-4569-be8a-7ed7a0b1dcbf",
+                    "a53bc725-44e2-4ada-b1b6-2f108cca068a",
+                    "cb2eba43-01b6-4e1a-970d-4627ffe31591"
+                  ]
+                },
+                {
+                  "name": "Parmesan Tomato",
+                  "items": [
+                    "b3e46f74-be18-404c-ae2c-faaad695a0f0",
+                    "6a8938b1-15d9-48b5-9788-f2882202f02b",
+                    "cddc5663-67ff-455b-9fa0-90e4bd098766",
+                    "5681c96b-68da-48f5-a88d-d9e534a5a404"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "34422c2a-dd40-44e5-8394-804b0e3a64bf",
+                    "79723909-c4cf-4c76-aa95-cef81c8d12f1",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353",
+                    "5ec601c0-6945-4f58-aa16-07292dcf0170",
+                    "ad31c1c6-a21f-43e3-93a9-5ef68406c4c1",
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "e6f64b96-5602-4649-a2ac-6ee0165afd4f",
+                    "03011e7d-23f6-4756-b2f6-f87c6f46ab95",
+                    "c2ef35a9-0d31-4f1d-ad36-375672ecef30",
+                    "69ca0e0d-770e-4edb-91ea-4b137b46b522",
+                    "01c96af9-4c7f-46cd-9d18-52d0ac180d53"
+                  ]
+                },
+                {
+                  "name": "Simple Servings",
+                  "items": [
+                    "3c690776-794c-4569-be8a-7ed7a0b1dcbf",
+                    "cbb3d1ad-e2d0-4b9d-a9a5-5d6bf865a7f1",
+                    "a53bc725-44e2-4ada-b1b6-2f108cca068a"
+                  ]
+                },
+                {
+                  "name": "Salads",
+                  "items": [
+                    "6f395b9f-820c-430d-920f-8bb004905080",
+                    "01a17994-06c2-4c94-b709-715898d37e88"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "4b533d25-da25-48d6-8053-1803c83b47a8",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "dayOfWeek": "Saturday",
+          "meals": [
+            {
+              "name": "Breakfast",
+              "type": "Breakfast",
+              "status": "Open",
+              "order": 0,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "6c883ba0-e283-4086-ab01-e181a6615435",
+                    "53c93b77-2eaa-4c19-8e30-5c4885a3bc01",
+                    "78dbc504-255a-4060-839b-fe17ce8e005b",
+                    "40c9161d-9a9a-4291-bb58-0a32812a65a2",
+                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba",
+                    "f9e263f1-07a5-4b93-8a7e-d9681120e628",
+                    "4b219abf-3412-41fb-be77-ea4de806e5d3",
+                    "db3ec71d-8894-41a0-97ca-4106a971ad6f",
+                    "c63a2a32-09d2-4d60-a8fc-4005e1a738d5"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "86012f74-9046-4051-b1fa-b9b6b8e0e269",
+                    "fafef6c5-091d-4c69-bf33-75782376eb88",
+                    "f084c83e-9700-4194-ba87-1c9ddf1a08bd",
+                    "ded7e363-89ee-4642-be5f-57036bdfd669",
+                    "42965e57-f502-400f-875a-5bfed6fe3195",
+                    "6ea795d3-67d5-4a39-9e81-d2ee5e9e64aa"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "279d40f1-a8cd-4f2b-825c-a70fe3f8237d"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "8a887719-a700-41fe-af71-88b38c6dc70c",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "6c883ba0-e283-4086-ab01-e181a6615435",
+                    "53c93b77-2eaa-4c19-8e30-5c4885a3bc01",
+                    "78dbc504-255a-4060-839b-fe17ce8e005b",
+                    "40c9161d-9a9a-4291-bb58-0a32812a65a2",
+                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba",
+                    "f9e263f1-07a5-4b93-8a7e-d9681120e628",
+                    "4b219abf-3412-41fb-be77-ea4de806e5d3",
+                    "db3ec71d-8894-41a0-97ca-4106a971ad6f",
+                    "c63a2a32-09d2-4d60-a8fc-4005e1a738d5"
+                  ]
+                },
+                {
+                  "name": "Potāto, Potäto",
+                  "items": [
+                    "3f0c2d47-04f7-40f9-9881-c76d1dd060df",
+                    "0a0d1e53-9365-48bc-b449-6d37ce0f3ed5",
+                    "d7f8d3f3-c9c5-44da-8e66-903d8ebb6143",
+                    "c7ce16ab-523c-425d-969a-c20a9698144a",
+                    "553c5d21-4ddf-4805-8c92-7808d11d4f96",
+                    "db3ec71d-8894-41a0-97ca-4106a971ad6f",
+                    "026859fa-75f3-4cc0-aae1-cd0613b6401a",
+                    "69015f24-d8d9-4514-9592-b09918ec3ecc"
+                  ]
+                },
+                {
+                  "name": "International Market",
+                  "items": [
+                    "c63604da-63c7-4ba1-9449-93f51a4ede6f",
+                    "cbb3d1ad-e2d0-4b9d-a9a5-5d6bf865a7f1",
+                    "3c690776-794c-4569-be8a-7ed7a0b1dcbf"
+                  ]
+                },
+                {
+                  "name": "Parmesan Tomato",
+                  "items": [
+                    "b3e46f74-be18-404c-ae2c-faaad695a0f0",
+                    "768ff5e1-f3e3-4845-a89c-75df2d6a67d2",
+                    "5681c96b-68da-48f5-a88d-d9e534a5a404"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "34422c2a-dd40-44e5-8394-804b0e3a64bf",
+                    "ded7e363-89ee-4642-be5f-57036bdfd669",
+                    "42965e57-f502-400f-875a-5bfed6fe3195",
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "01c96af9-4c7f-46cd-9d18-52d0ac180d53",
+                    "6f6ef6dc-a4ac-47d1-8295-e82c302dba20",
+                    "36f278d4-2785-436a-88c6-be3b532be2ab",
+                    "3ddcb6e4-4702-4412-aca6-ae47ed289472"
+                  ]
+                },
+                {
+                  "name": "Simple Servings",
+                  "items": [
+                    "69015f24-d8d9-4514-9592-b09918ec3ecc",
+                    "026859fa-75f3-4cc0-aae1-cd0613b6401a",
+                    "c7ce16ab-523c-425d-969a-c20a9698144a"
+                  ]
+                },
+                {
+                  "name": "Salads",
+                  "items": [
+                    "6f395b9f-820c-430d-920f-8bb004905080"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "4b533d25-da25-48d6-8053-1803c83b47a8",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "dayOfWeek": "Sunday",
+          "meals": [
+            {
+              "name": "Breakfast",
+              "type": "Breakfast",
+              "status": "Open",
+              "order": 0,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "6c883ba0-e283-4086-ab01-e181a6615435",
+                    "53c93b77-2eaa-4c19-8e30-5c4885a3bc01",
+                    "37bc62f4-198a-411a-847c-596bfac7ce65",
+                    "78dbc504-255a-4060-839b-fe17ce8e005b",
+                    "ff8a7720-fb7b-4fbe-a3c0-bf3d8f4bcaee",
+                    "68372ca7-bb72-489f-98f6-f4bcf6a9f294"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "86012f74-9046-4051-b1fa-b9b6b8e0e269",
+                    "fafef6c5-091d-4c69-bf33-75782376eb88",
+                    "f084c83e-9700-4194-ba87-1c9ddf1a08bd",
+                    "96268381-2b4d-49cc-88bb-4f09aecca9d7",
+                    "96229caa-47e5-454d-8664-d784d823eb25",
+                    "6ea795d3-67d5-4a39-9e81-d2ee5e9e64aa"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "279d40f1-a8cd-4f2b-825c-a70fe3f8237d"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "8a887719-a700-41fe-af71-88b38c6dc70c",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "f32a2376-69b0-45c5-a4a0-6697de96fe6f",
+                    "b3d71414-03e8-4b4d-91b1-04cfc8698808",
+                    "0285358d-fc26-435b-9e52-cd5bb4a8f32a",
+                    "d8447f28-4d9f-4971-8db1-27bcd7a97ca0",
+                    "e4b82473-5b1e-40ca-a863-17abcce2ad76",
+                    "848827de-af97-4998-8a79-393001048489",
+                    "d0d7da1b-e05b-4fee-a607-d8a552307f94",
+                    "afce9692-680a-4767-9d81-c2ccb0279c0d",
+                    "a25bead0-ff89-497d-a55b-4358fa7f15dd",
+                    "7aeb9ae6-8fc2-4324-8f13-99345c484e8b"
+                  ]
+                },
+                {
+                  "name": "Potāto, Potäto",
+                  "items": [
+                    "111bf101-d390-488d-ae78-75d18749d346",
+                    "15138747-87d9-404d-9b60-7e9a3c48622d",
+                    "7550c3b1-812f-4dd0-95fa-af53304cfae2",
+                    "179c4de1-317c-4b45-af35-eb80211fb9de",
+                    "005fa9e5-75b4-4e5b-8483-d4958fbc9ac5",
+                    "d6b5af8d-d6c8-45bb-93f4-dafd7feb8d9c",
+                    "db3ec71d-8894-41a0-97ca-4106a971ad6f"
+                  ]
+                },
+                {
+                  "name": "International Market",
+                  "items": [
+                    "c5dd6714-91ab-453a-a0f8-726538e0eebe",
+                    "f5b439d7-ef95-4fa1-b4bb-3c2f09a7eb80",
+                    "6f1ce413-72c6-401d-bebd-c86ed8bd5d3c"
+                  ]
+                },
+                {
+                  "name": "Parmesan Tomato",
+                  "items": [
+                    "b3e46f74-be18-404c-ae2c-faaad695a0f0",
+                    "6a25c460-2a03-4434-a1cf-46fcaf801974",
+                    "5681c96b-68da-48f5-a88d-d9e534a5a404"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "34422c2a-dd40-44e5-8394-804b0e3a64bf",
+                    "96268381-2b4d-49cc-88bb-4f09aecca9d7",
+                    "96229caa-47e5-454d-8664-d784d823eb25",
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "ffbacf0d-66bf-40ca-8870-1dfcdeb7a14f",
+                    "7c9b1531-501e-43af-ba2c-2ef320bbedf7",
+                    "a631f9ca-b010-4a20-8005-97ea3f69b085",
+                    "2e33c82b-84d9-44a5-94fc-d8fc4f15b02f",
+                    "273e1e05-d0f8-4507-823e-85f318cdad23"
+                  ]
+                },
+                {
+                  "name": "Simple Servings",
+                  "items": [
+                    "179c4de1-317c-4b45-af35-eb80211fb9de",
+                    "7550c3b1-812f-4dd0-95fa-af53304cfae2"
+                  ]
+                },
+                {
+                  "name": "Salads",
+                  "items": [
+                    "6f395b9f-820c-430d-920f-8bb004905080"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "4b533d25-da25-48d6-8053-1803c83b47a8",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 2,
+              "stations": [
+                {
+                  "name": "BoilerQ",
+                  "items": [
+                    "f32a2376-69b0-45c5-a4a0-6697de96fe6f",
+                    "b3d71414-03e8-4b4d-91b1-04cfc8698808",
+                    "0285358d-fc26-435b-9e52-cd5bb4a8f32a",
+                    "d8447f28-4d9f-4971-8db1-27bcd7a97ca0",
+                    "e4b82473-5b1e-40ca-a863-17abcce2ad76",
+                    "d0d7da1b-e05b-4fee-a607-d8a552307f94",
+                    "848827de-af97-4998-8a79-393001048489",
+                    "afce9692-680a-4767-9d81-c2ccb0279c0d",
+                    "a25bead0-ff89-497d-a55b-4358fa7f15dd",
+                    "7aeb9ae6-8fc2-4324-8f13-99345c484e8b"
+                  ]
+                },
+                {
+                  "name": "Potāto, Potäto",
+                  "items": [
+                    "111bf101-d390-488d-ae78-75d18749d346",
+                    "15138747-87d9-404d-9b60-7e9a3c48622d",
+                    "7550c3b1-812f-4dd0-95fa-af53304cfae2",
+                    "179c4de1-317c-4b45-af35-eb80211fb9de",
+                    "005fa9e5-75b4-4e5b-8483-d4958fbc9ac5",
+                    "d6b5af8d-d6c8-45bb-93f4-dafd7feb8d9c",
+                    "db3ec71d-8894-41a0-97ca-4106a971ad6f"
+                  ]
+                },
+                {
+                  "name": "International Market",
+                  "items": [
+                    "c5dd6714-91ab-453a-a0f8-726538e0eebe",
+                    "f5b439d7-ef95-4fa1-b4bb-3c2f09a7eb80",
+                    "6f1ce413-72c6-401d-bebd-c86ed8bd5d3c"
+                  ]
+                },
+                {
+                  "name": "Parmesan Tomato",
+                  "items": [
+                    "b3e46f74-be18-404c-ae2c-faaad695a0f0",
+                    "6a25c460-2a03-4434-a1cf-46fcaf801974",
+                    "5681c96b-68da-48f5-a88d-d9e534a5a404"
+                  ]
+                },
+                {
+                  "name": "Salami and Swiss",
+                  "items": [
+                    "34422c2a-dd40-44e5-8394-804b0e3a64bf",
+                    "96268381-2b4d-49cc-88bb-4f09aecca9d7",
+                    "96229caa-47e5-454d-8664-d784d823eb25",
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406"
+                  ]
+                },
+                {
+                  "name": "Sugar Hill",
+                  "items": [
+                    "7c9b1531-501e-43af-ba2c-2ef320bbedf7",
+                    "a631f9ca-b010-4a20-8005-97ea3f69b085",
+                    "2e33c82b-84d9-44a5-94fc-d8fc4f15b02f",
+                    "273e1e05-d0f8-4507-823e-85f318cdad23",
+                    "ffbacf0d-66bf-40ca-8870-1dfcdeb7a14f"
+                  ]
+                },
+                {
+                  "name": "Simple Servings",
+                  "items": [
+                    "179c4de1-317c-4b45-af35-eb80211fb9de",
+                    "7550c3b1-812f-4dd0-95fa-af53304cfae2"
+                  ]
+                },
+                {
+                  "name": "Salads",
+                  "items": [
+                    "6f395b9f-820c-430d-920f-8bb004905080"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "94f931a2-9812-452f-8843-d179e66190e4",
+                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
+                    "72449982-e58b-4d1f-a472-511a0ac6865a",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "4b533d25-da25-48d6-8053-1803c83b47a8",
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b"
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -3755,113 +6450,6 @@
       "displayName": "Hillenbrand",
       "category": "dining",
       "days": [
-        {
-          "date": "2026-11-29",
-          "dayOfWeek": "Sunday",
-          "meals": [
-            {
-              "name": "Dinner",
-              "type": "Dinner",
-              "status": "Open",
-              "order": 3,
-              "stations": [
-                {
-                  "name": "SafeBytes - Top 9 Free",
-                  "items": [
-                    "98abb8cd-0016-4587-ba1b-e98df19242e0",
-                    "5f44992f-f9dc-4920-b287-bae594e39b90",
-                    "538f6f1b-e266-42da-bb57-4e96da5d6353",
-                    "f7a7cfb0-01f5-4312-a6c0-7c60ac10c9e4",
-                    "4bfd3403-f9dc-47a7-aa32-43eb06297dbb",
-                    "43f440fb-cb78-450a-b7f0-6e6b8ca318d1",
-                    "79b6268a-d5fc-4a49-a74c-8331fbdf62da",
-                    "31d8977b-0df7-4ed4-b26b-f70da4b9b183",
-                    "c7ce16ab-523c-425d-969a-c20a9698144a",
-                    "949e5886-4ea8-4ef3-87ca-1017a6849e5d"
-                  ]
-                },
-                {
-                  "name": "Clickbait",
-                  "items": [
-                    "6c883ba0-e283-4086-ab01-e181a6615435",
-                    "ff8a7720-fb7b-4fbe-a3c0-bf3d8f4bcaee",
-                    "b92e7ae2-c9de-435a-b62e-4c278e90fa8f",
-                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba"
-                  ]
-                },
-                {
-                  "name": "Power Up",
-                  "items": [
-                    "da968774-9381-4a03-ae26-87b765fb80f6",
-                    "36c564ab-649b-48e7-afd4-db4f506f964a",
-                    "3549cf95-1698-49df-98a8-8fce25289c17",
-                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421"
-                  ]
-                },
-                {
-                  "name": "Cookie Cache",
-                  "items": [
-                    "1279d949-60ff-40fd-8990-baa1f022c1b0",
-                    "7ceebc42-5b67-4d3f-be9b-a40f37ed4a08",
-                    "a68a4565-588e-4e95-b3cb-0b655f594cb2",
-                    "36c4e3fb-8f4e-43b1-b313-0ec6f99093cc"
-                  ]
-                },
-                {
-                  "name": "Bit by Bit",
-                  "items": [
-                    "eda06ddd-62d1-401a-a6b2-a64d6354acfd",
-                    "dd53ce1d-f2b9-4698-8dc2-f6a5d96b87d1",
-                    "cc614b40-c72a-4679-83e0-296c780f969d",
-                    "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01",
-                    "55e312d4-80f1-4349-84f5-57d521347c56"
-                  ]
-                },
-                {
-                  "name": "Big Bytes",
-                  "items": [
-                    "02d143b2-d2b2-42c6-9ac3-55dcb1259ee7",
-                    "55e312d4-80f1-4349-84f5-57d521347c56",
-                    "cd201d7b-6b1d-4fc5-81b3-0479c5e16cb5",
-                    "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01",
-                    "4803d385-361f-4870-a7c5-be9fba3781bd"
-                  ]
-                },
-                {
-                  "name": "Data Crunch",
-                  "items": [
-                    "7ae32d88-b272-41c2-b928-ce9b991ade16",
-                    "f55b6690-f347-418a-9937-be02775e5b1b",
-                    "5d5fc461-aec6-4b98-a4a3-1095bcb25bfc",
-                    "7ef8eceb-c868-4841-bcd7-9bcf1748b4bd"
-                  ]
-                },
-                {
-                  "name": "Firewall",
-                  "items": [
-                    "02d143b2-d2b2-42c6-9ac3-55dcb1259ee7",
-                    "522cb22d-e248-420c-b99d-f53af83a32cb",
-                    "dd53ce1d-f2b9-4698-8dc2-f6a5d96b87d1",
-                    "c5cb8c98-b3ae-4ce5-bbbc-591c1d302862",
-                    "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01",
-                    "4803d385-361f-4870-a7c5-be9fba3781bd"
-                  ]
-                },
-                {
-                  "name": "By Request",
-                  "items": [
-                    "af8a5c65-37af-4f7d-b891-498383c4d995",
-                    "765a1e57-a1c8-4952-aeb0-5b8c9cf273c1",
-                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
-                    "15ca873d-ce96-40af-ae25-547aec74789b",
-                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
-                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
         {
           "date": "2026-11-30",
           "dayOfWeek": "Monday",
@@ -3876,9 +6464,9 @@
                   "name": "SafeBytes - Top 9 Free",
                   "items": [
                     "4f2aff44-1257-4f64-8f8d-e545dabb661b",
-                    "15b91261-ded2-471a-a4cb-11ed537b2fa4",
-                    "ce631b66-609a-4695-a542-8ebcfb88548a",
-                    "7a0aa5da-534d-4585-8216-251bda7a6b0f"
+                    "7a0aa5da-534d-4585-8216-251bda7a6b0f",
+                    "28d9d203-4eca-42b5-b09e-40cdceae982e",
+                    "ee95f8aa-7fb6-4db7-9384-d9877f6bddad"
                   ]
                 },
                 {
@@ -3889,8 +6477,7 @@
                     "3549cf95-1698-49df-98a8-8fce25289c17",
                     "13fa2fc2-0af2-4193-b215-826c3434fa5a",
                     "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
-                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421",
-                    "0285358d-fc26-435b-9e52-cd5bb4a8f32a"
+                    "2a80655f-9f7c-4c93-8c36-3259c86dac61"
                   ]
                 },
                 {
@@ -3899,15 +6486,15 @@
                     "06f4b994-4b59-4144-9c63-bf9089187e77",
                     "fd2503dd-1cad-415c-b414-acb66312d53d",
                     "15b91261-ded2-471a-a4cb-11ed537b2fa4",
-                    "ce631b66-609a-4695-a542-8ebcfb88548a"
+                    "89d4c4a2-5ce9-4ecf-a422-712901909f44"
                   ]
                 },
                 {
                   "name": "Cookie Cache",
                   "items": [
                     "3e1ca3ca-cda3-43a8-878f-94ff360031b5",
-                    "ea205026-700a-42fd-a795-1eb23f879c7f",
-                    "4fbd263a-bcbd-4c88-9806-a70089ee492a"
+                    "4fbd263a-bcbd-4c88-9806-a70089ee492a",
+                    "e748952b-1416-4fa4-a448-6807bdb6a4e2"
                   ]
                 },
                 {
@@ -3918,7 +6505,6 @@
                     "522cb22d-e248-420c-b99d-f53af83a32cb",
                     "585b0c64-164d-4ee7-8629-2e9a23197ab8",
                     "afce9692-680a-4767-9d81-c2ccb0279c0d",
-                    "0cbaf6db-3aaf-4014-bf30-b8ab94847895",
                     "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01"
                   ]
                 },
@@ -3926,8 +6512,8 @@
                   "name": "Big Bytes",
                   "items": [
                     "111bf101-d390-488d-ae78-75d18749d346",
-                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421",
-                    "ce631b66-609a-4695-a542-8ebcfb88548a"
+                    "2a80655f-9f7c-4c93-8c36-3259c86dac61",
+                    "89d4c4a2-5ce9-4ecf-a422-712901909f44"
                   ]
                 },
                 {
@@ -3977,8 +6563,8 @@
                   "items": [
                     "4f2aff44-1257-4f64-8f8d-e545dabb661b",
                     "15b91261-ded2-471a-a4cb-11ed537b2fa4",
-                    "ce631b66-609a-4695-a542-8ebcfb88548a",
-                    "7a0aa5da-534d-4585-8216-251bda7a6b0f"
+                    "7a0aa5da-534d-4585-8216-251bda7a6b0f",
+                    "28d9d203-4eca-42b5-b09e-40cdceae982e"
                   ]
                 },
                 {
@@ -3989,8 +6575,7 @@
                     "3549cf95-1698-49df-98a8-8fce25289c17",
                     "13fa2fc2-0af2-4193-b215-826c3434fa5a",
                     "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
-                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421",
-                    "0285358d-fc26-435b-9e52-cd5bb4a8f32a"
+                    "2a80655f-9f7c-4c93-8c36-3259c86dac61"
                   ]
                 },
                 {
@@ -3998,15 +6583,15 @@
                   "items": [
                     "06f4b994-4b59-4144-9c63-bf9089187e77",
                     "fd2503dd-1cad-415c-b414-acb66312d53d",
-                    "ce631b66-609a-4695-a542-8ebcfb88548a"
+                    "b4ce3703-1fbf-4220-9770-0ef06c7887b1"
                   ]
                 },
                 {
                   "name": "Cookie Cache",
                   "items": [
                     "3e1ca3ca-cda3-43a8-878f-94ff360031b5",
-                    "ea205026-700a-42fd-a795-1eb23f879c7f",
-                    "4fbd263a-bcbd-4c88-9806-a70089ee492a"
+                    "4fbd263a-bcbd-4c88-9806-a70089ee492a",
+                    "e748952b-1416-4fa4-a448-6807bdb6a4e2"
                   ]
                 },
                 {
@@ -4017,7 +6602,6 @@
                     "522cb22d-e248-420c-b99d-f53af83a32cb",
                     "585b0c64-164d-4ee7-8629-2e9a23197ab8",
                     "afce9692-680a-4767-9d81-c2ccb0279c0d",
-                    "0cbaf6db-3aaf-4014-bf30-b8ab94847895",
                     "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01"
                   ]
                 },
@@ -4068,8 +6652,8 @@
                   "items": [
                     "4f2aff44-1257-4f64-8f8d-e545dabb661b",
                     "15b91261-ded2-471a-a4cb-11ed537b2fa4",
-                    "ce631b66-609a-4695-a542-8ebcfb88548a",
-                    "7a0aa5da-534d-4585-8216-251bda7a6b0f"
+                    "7a0aa5da-534d-4585-8216-251bda7a6b0f",
+                    "55b364d6-2139-4334-a28c-87c62e88b4ef"
                   ]
                 },
                 {
@@ -4079,9 +6663,7 @@
                     "36c564ab-649b-48e7-afd4-db4f506f964a",
                     "3549cf95-1698-49df-98a8-8fce25289c17",
                     "13fa2fc2-0af2-4193-b215-826c3434fa5a",
-                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
-                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421",
-                    "0285358d-fc26-435b-9e52-cd5bb4a8f32a"
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c"
                   ]
                 },
                 {
@@ -4089,16 +6671,15 @@
                   "items": [
                     "06f4b994-4b59-4144-9c63-bf9089187e77",
                     "fd2503dd-1cad-415c-b414-acb66312d53d",
-                    "15b91261-ded2-471a-a4cb-11ed537b2fa4",
-                    "ce631b66-609a-4695-a542-8ebcfb88548a"
+                    "15b91261-ded2-471a-a4cb-11ed537b2fa4"
                   ]
                 },
                 {
                   "name": "Cookie Cache",
                   "items": [
                     "3e1ca3ca-cda3-43a8-878f-94ff360031b5",
-                    "ea205026-700a-42fd-a795-1eb23f879c7f",
-                    "4fbd263a-bcbd-4c88-9806-a70089ee492a"
+                    "4fbd263a-bcbd-4c88-9806-a70089ee492a",
+                    "e748952b-1416-4fa4-a448-6807bdb6a4e2"
                   ]
                 },
                 {
@@ -4109,7 +6690,6 @@
                     "522cb22d-e248-420c-b99d-f53af83a32cb",
                     "585b0c64-164d-4ee7-8629-2e9a23197ab8",
                     "afce9692-680a-4767-9d81-c2ccb0279c0d",
-                    "0cbaf6db-3aaf-4014-bf30-b8ab94847895",
                     "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01"
                   ]
                 },
@@ -4117,8 +6697,7 @@
                   "name": "Big Bytes",
                   "items": [
                     "61597900-f80b-43a6-a6bf-1b7aa5b841d9",
-                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421",
-                    "ce631b66-609a-4695-a542-8ebcfb88548a"
+                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421"
                   ]
                 },
                 {
@@ -5792,6 +8371,866 @@
               ]
             }
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "dayOfWeek": "Tuesday",
+          "meals": [
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "SafeBytes - Top 9 Free",
+                  "items": [
+                    "a1adbb75-183c-419a-9277-3b0740d989f6",
+                    "ef0e984f-6ef8-4be0-82c6-a7fe7a9d547c",
+                    "ed848bec-be56-4448-98c6-4c3b039c3bd3",
+                    "56d99857-1f2f-4377-8d54-987b54964ec7",
+                    "a9c83531-fb2e-4169-a5a5-c6d4c935592f",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
+                  ]
+                },
+                {
+                  "name": "Clickbait",
+                  "items": [
+                    "a471d477-4f03-441d-8823-41e059b01e7e",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421",
+                    "0285358d-fc26-435b-9e52-cd5bb4a8f32a"
+                  ]
+                },
+                {
+                  "name": "Power Up",
+                  "items": [
+                    "ad81509c-7974-4aac-b273-0a821b2f536a",
+                    "3549cf95-1698-49df-98a8-8fce25289c17",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a",
+                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421"
+                  ]
+                },
+                {
+                  "name": "Cookie Cache",
+                  "items": [
+                    "7c9b1531-501e-43af-ba2c-2ef320bbedf7",
+                    "c9c25543-d867-4b25-9664-44c9e495feac",
+                    "4d5b7b6f-ed84-40c8-af3c-d33cb4743a91"
+                  ]
+                },
+                {
+                  "name": "Bit by Bit",
+                  "items": [
+                    "02d143b2-d2b2-42c6-9ac3-55dcb1259ee7",
+                    "55e312d4-80f1-4349-84f5-57d521347c56",
+                    "cd201d7b-6b1d-4fc5-81b3-0479c5e16cb5",
+                    "dd53ce1d-f2b9-4698-8dc2-f6a5d96b87d1",
+                    "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01"
+                  ]
+                },
+                {
+                  "name": "Big Bytes",
+                  "items": [
+                    "bc3e3821-4158-4cc3-874a-1f5d13aa0a37",
+                    "0a0d1e53-9365-48bc-b449-6d37ce0f3ed5",
+                    "553c5d21-4ddf-4805-8c92-7808d11d4f96",
+                    "c7ce16ab-523c-425d-969a-c20a9698144a"
+                  ]
+                },
+                {
+                  "name": "Data Crunch",
+                  "items": [
+                    "7ae32d88-b272-41c2-b928-ce9b991ade16",
+                    "f55b6690-f347-418a-9937-be02775e5b1b",
+                    "dfc72659-edc6-4e31-a9b2-cfabbafe46f1",
+                    "96229caa-47e5-454d-8664-d784d823eb25"
+                  ]
+                },
+                {
+                  "name": "Firewall",
+                  "items": [
+                    "635e0607-94bc-4145-97a8-e8b302d5b8b3",
+                    "d3145c1c-108f-41e2-a191-d95858d5e8d4",
+                    "9a3bb878-2fed-4e5f-b956-7774f0b28c05",
+                    "3e046ee9-b9dd-42ff-b7ef-bfe692e2198f",
+                    "ceed7113-a71b-4c4b-bd20-c62ee7b26bfe",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353",
+                    "ffe53c8f-387e-44ef-8474-8ae0021c7edd",
+                    "0b089db2-4e17-4a81-93cf-a2c8c01a494f",
+                    "c7ce16ab-523c-425d-969a-c20a9698144a"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "af8a5c65-37af-4f7d-b891-498383c4d995",
+                    "765a1e57-a1c8-4952-aeb0-5b8c9cf273c1",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Late Lunch",
+              "type": "Snack",
+              "status": "Open",
+              "order": 2,
+              "stations": [
+                {
+                  "name": "SafeBytes - Top 9 Free",
+                  "items": [
+                    "a1adbb75-183c-419a-9277-3b0740d989f6",
+                    "ef0e984f-6ef8-4be0-82c6-a7fe7a9d547c",
+                    "ed848bec-be56-4448-98c6-4c3b039c3bd3",
+                    "56d99857-1f2f-4377-8d54-987b54964ec7",
+                    "a9c83531-fb2e-4169-a5a5-c6d4c935592f",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
+                  ]
+                },
+                {
+                  "name": "Clickbait",
+                  "items": [
+                    "a471d477-4f03-441d-8823-41e059b01e7e",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421",
+                    "0285358d-fc26-435b-9e52-cd5bb4a8f32a"
+                  ]
+                },
+                {
+                  "name": "Power Up",
+                  "items": [
+                    "ad81509c-7974-4aac-b273-0a821b2f536a",
+                    "3549cf95-1698-49df-98a8-8fce25289c17",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a",
+                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421"
+                  ]
+                },
+                {
+                  "name": "Cookie Cache",
+                  "items": [
+                    "7c9b1531-501e-43af-ba2c-2ef320bbedf7",
+                    "c9c25543-d867-4b25-9664-44c9e495feac",
+                    "4d5b7b6f-ed84-40c8-af3c-d33cb4743a91"
+                  ]
+                },
+                {
+                  "name": "Bit by Bit",
+                  "items": [
+                    "02d143b2-d2b2-42c6-9ac3-55dcb1259ee7",
+                    "55e312d4-80f1-4349-84f5-57d521347c56",
+                    "cd201d7b-6b1d-4fc5-81b3-0479c5e16cb5",
+                    "dd53ce1d-f2b9-4698-8dc2-f6a5d96b87d1",
+                    "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01"
+                  ]
+                },
+                {
+                  "name": "Data Crunch",
+                  "items": [
+                    "7ae32d88-b272-41c2-b928-ce9b991ade16",
+                    "f55b6690-f347-418a-9937-be02775e5b1b",
+                    "dfc72659-edc6-4e31-a9b2-cfabbafe46f1",
+                    "96229caa-47e5-454d-8664-d784d823eb25"
+                  ]
+                },
+                {
+                  "name": "Firewall",
+                  "items": [
+                    "635e0607-94bc-4145-97a8-e8b302d5b8b3",
+                    "d3145c1c-108f-41e2-a191-d95858d5e8d4",
+                    "9a3bb878-2fed-4e5f-b956-7774f0b28c05",
+                    "3e046ee9-b9dd-42ff-b7ef-bfe692e2198f",
+                    "ceed7113-a71b-4c4b-bd20-c62ee7b26bfe",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353",
+                    "ffe53c8f-387e-44ef-8474-8ae0021c7edd",
+                    "0b089db2-4e17-4a81-93cf-a2c8c01a494f",
+                    "c7ce16ab-523c-425d-969a-c20a9698144a"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "af8a5c65-37af-4f7d-b891-498383c4d995",
+                    "765a1e57-a1c8-4952-aeb0-5b8c9cf273c1",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 3,
+              "stations": [
+                {
+                  "name": "SafeBytes - Top 9 Free",
+                  "items": [
+                    "a1adbb75-183c-419a-9277-3b0740d989f6",
+                    "ef0e984f-6ef8-4be0-82c6-a7fe7a9d547c",
+                    "ed848bec-be56-4448-98c6-4c3b039c3bd3",
+                    "56d99857-1f2f-4377-8d54-987b54964ec7",
+                    "a9c83531-fb2e-4169-a5a5-c6d4c935592f",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
+                  ]
+                },
+                {
+                  "name": "Clickbait",
+                  "items": [
+                    "a471d477-4f03-441d-8823-41e059b01e7e",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421",
+                    "0285358d-fc26-435b-9e52-cd5bb4a8f32a"
+                  ]
+                },
+                {
+                  "name": "Power Up",
+                  "items": [
+                    "ad81509c-7974-4aac-b273-0a821b2f536a",
+                    "3549cf95-1698-49df-98a8-8fce25289c17",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a",
+                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421",
+                    "c7ce16ab-523c-425d-969a-c20a9698144a"
+                  ]
+                },
+                {
+                  "name": "Cookie Cache",
+                  "items": [
+                    "7c9b1531-501e-43af-ba2c-2ef320bbedf7",
+                    "c9c25543-d867-4b25-9664-44c9e495feac",
+                    "4d5b7b6f-ed84-40c8-af3c-d33cb4743a91"
+                  ]
+                },
+                {
+                  "name": "Bit by Bit",
+                  "items": [
+                    "02d143b2-d2b2-42c6-9ac3-55dcb1259ee7",
+                    "55e312d4-80f1-4349-84f5-57d521347c56",
+                    "cd201d7b-6b1d-4fc5-81b3-0479c5e16cb5",
+                    "dd53ce1d-f2b9-4698-8dc2-f6a5d96b87d1",
+                    "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01"
+                  ]
+                },
+                {
+                  "name": "Big Bytes",
+                  "items": [
+                    "234d05e1-825d-4f0e-88ba-c8090ec8f0ce",
+                    "fd2503dd-1cad-415c-b414-acb66312d53d",
+                    "7b1c81e7-edf0-4d38-9825-51b04dca5ed1",
+                    "c7ce16ab-523c-425d-969a-c20a9698144a"
+                  ]
+                },
+                {
+                  "name": "Data Crunch",
+                  "items": [
+                    "7ae32d88-b272-41c2-b928-ce9b991ade16",
+                    "f55b6690-f347-418a-9937-be02775e5b1b",
+                    "dfc72659-edc6-4e31-a9b2-cfabbafe46f1",
+                    "96229caa-47e5-454d-8664-d784d823eb25"
+                  ]
+                },
+                {
+                  "name": "Firewall",
+                  "items": [
+                    "635e0607-94bc-4145-97a8-e8b302d5b8b3",
+                    "d3145c1c-108f-41e2-a191-d95858d5e8d4",
+                    "9a3bb878-2fed-4e5f-b956-7774f0b28c05",
+                    "3e046ee9-b9dd-42ff-b7ef-bfe692e2198f",
+                    "ceed7113-a71b-4c4b-bd20-c62ee7b26bfe",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353",
+                    "ffe53c8f-387e-44ef-8474-8ae0021c7edd",
+                    "0b089db2-4e17-4a81-93cf-a2c8c01a494f",
+                    "c7ce16ab-523c-425d-969a-c20a9698144a"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "af8a5c65-37af-4f7d-b891-498383c4d995",
+                    "765a1e57-a1c8-4952-aeb0-5b8c9cf273c1",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "dayOfWeek": "Wednesday",
+          "meals": [
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "SafeBytes - Top 9 Free",
+                  "items": [
+                    "17b24c07-20b3-419c-978c-6fa44021bb4b",
+                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba",
+                    "1c2ed934-1b86-4865-86ce-547c1bf2b8a4",
+                    "5a83f035-d957-45ef-867c-7f54ef802b10",
+                    "faec60cb-8c7c-49a9-a7b6-accb85dbea8f",
+                    "c175e6a0-5ce1-44b9-92bf-0df9b8efba68",
+                    "ef07151a-c984-4b18-9896-9f9651ab3519",
+                    "5f7e535a-2d49-4a0d-9082-24dcd5ef9310"
+                  ]
+                },
+                {
+                  "name": "Clickbait",
+                  "items": [
+                    "8a3d5f1b-3477-40b7-9f02-bdb53876e412",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421"
+                  ]
+                },
+                {
+                  "name": "Power Up",
+                  "items": [
+                    "6cbda7f9-23a8-47fa-9106-6a8ec4064509",
+                    "aeb68478-1f09-4a66-ad86-5a9cfefc5d22",
+                    "de5d773e-fd91-4553-bf37-4bb59a31429f"
+                  ]
+                },
+                {
+                  "name": "Cookie Cache",
+                  "items": [
+                    "b335a9a0-6445-4f6b-ba1c-55821a7509f1",
+                    "74d5fed3-dd72-408b-9d5c-97509c6bb533",
+                    "19211511-2a88-490c-8d1f-f9391338b67d"
+                  ]
+                },
+                {
+                  "name": "Bit by Bit",
+                  "items": [
+                    "55e312d4-80f1-4349-84f5-57d521347c56",
+                    "ea99bdb7-b3b6-4e13-bfa7-fac3050209e6",
+                    "2cc64a9e-d980-4f4c-a730-3e21d71435ba",
+                    "89d780a7-32dc-4068-9741-e4c8cb0ec1c7"
+                  ]
+                },
+                {
+                  "name": "Big Bytes",
+                  "items": [
+                    "b617d50c-fc68-437b-973d-3e87889bb8cc",
+                    "5550c2c8-43be-445a-80cb-6541f0fe1180",
+                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a",
+                    "0285358d-fc26-435b-9e52-cd5bb4a8f32a",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a"
+                  ]
+                },
+                {
+                  "name": "Data Crunch",
+                  "items": [
+                    "7ae32d88-b272-41c2-b928-ce9b991ade16",
+                    "f55b6690-f347-418a-9937-be02775e5b1b",
+                    "29b4382c-6c6b-47d5-9619-6fd55048eb65",
+                    "42965e57-f502-400f-875a-5bfed6fe3195"
+                  ]
+                },
+                {
+                  "name": "Firewall",
+                  "items": [
+                    "ea76adaf-1daa-4b93-9cf3-36d1422699a8",
+                    "9e05f7bb-4de7-43b6-b547-910c09d6d136",
+                    "01dc4582-330c-419f-9a45-c8ba72526fd9",
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406",
+                    "de5d773e-fd91-4553-bf37-4bb59a31429f"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "af8a5c65-37af-4f7d-b891-498383c4d995",
+                    "765a1e57-a1c8-4952-aeb0-5b8c9cf273c1",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Late Lunch",
+              "type": "Snack",
+              "status": "Open",
+              "order": 2,
+              "stations": [
+                {
+                  "name": "SafeBytes - Top 9 Free",
+                  "items": [
+                    "17b24c07-20b3-419c-978c-6fa44021bb4b",
+                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba",
+                    "1c2ed934-1b86-4865-86ce-547c1bf2b8a4",
+                    "5a83f035-d957-45ef-867c-7f54ef802b10",
+                    "faec60cb-8c7c-49a9-a7b6-accb85dbea8f",
+                    "c175e6a0-5ce1-44b9-92bf-0df9b8efba68",
+                    "ef07151a-c984-4b18-9896-9f9651ab3519",
+                    "5f7e535a-2d49-4a0d-9082-24dcd5ef9310"
+                  ]
+                },
+                {
+                  "name": "Clickbait",
+                  "items": [
+                    "8a3d5f1b-3477-40b7-9f02-bdb53876e412",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421",
+                    "0285358d-fc26-435b-9e52-cd5bb4a8f32a"
+                  ]
+                },
+                {
+                  "name": "Power Up",
+                  "items": [
+                    "6cbda7f9-23a8-47fa-9106-6a8ec4064509",
+                    "aeb68478-1f09-4a66-ad86-5a9cfefc5d22",
+                    "de5d773e-fd91-4553-bf37-4bb59a31429f"
+                  ]
+                },
+                {
+                  "name": "Cookie Cache",
+                  "items": [
+                    "b335a9a0-6445-4f6b-ba1c-55821a7509f1",
+                    "74d5fed3-dd72-408b-9d5c-97509c6bb533",
+                    "19211511-2a88-490c-8d1f-f9391338b67d"
+                  ]
+                },
+                {
+                  "name": "Bit by Bit",
+                  "items": [
+                    "55e312d4-80f1-4349-84f5-57d521347c56",
+                    "ea99bdb7-b3b6-4e13-bfa7-fac3050209e6",
+                    "2cc64a9e-d980-4f4c-a730-3e21d71435ba",
+                    "89d780a7-32dc-4068-9741-e4c8cb0ec1c7"
+                  ]
+                },
+                {
+                  "name": "Data Crunch",
+                  "items": [
+                    "7ae32d88-b272-41c2-b928-ce9b991ade16",
+                    "f55b6690-f347-418a-9937-be02775e5b1b",
+                    "29b4382c-6c6b-47d5-9619-6fd55048eb65",
+                    "42965e57-f502-400f-875a-5bfed6fe3195"
+                  ]
+                },
+                {
+                  "name": "Firewall",
+                  "items": [
+                    "ea76adaf-1daa-4b93-9cf3-36d1422699a8",
+                    "9e05f7bb-4de7-43b6-b547-910c09d6d136",
+                    "01dc4582-330c-419f-9a45-c8ba72526fd9",
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406",
+                    "de5d773e-fd91-4553-bf37-4bb59a31429f"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "af8a5c65-37af-4f7d-b891-498383c4d995",
+                    "765a1e57-a1c8-4952-aeb0-5b8c9cf273c1",
+                    "765a1e57-a1c8-4952-aeb0-5b8c9cf273c1",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 3,
+              "stations": [
+                {
+                  "name": "SafeBytes - Top 9 Free",
+                  "items": [
+                    "17b24c07-20b3-419c-978c-6fa44021bb4b",
+                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba",
+                    "1c2ed934-1b86-4865-86ce-547c1bf2b8a4",
+                    "5a83f035-d957-45ef-867c-7f54ef802b10",
+                    "faec60cb-8c7c-49a9-a7b6-accb85dbea8f",
+                    "c175e6a0-5ce1-44b9-92bf-0df9b8efba68",
+                    "ef07151a-c984-4b18-9896-9f9651ab3519",
+                    "5f7e535a-2d49-4a0d-9082-24dcd5ef9310"
+                  ]
+                },
+                {
+                  "name": "Clickbait",
+                  "items": [
+                    "8a3d5f1b-3477-40b7-9f02-bdb53876e412",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "a8b4b450-fb4e-42d3-b7a9-91b7556eb421",
+                    "0285358d-fc26-435b-9e52-cd5bb4a8f32a"
+                  ]
+                },
+                {
+                  "name": "Power Up",
+                  "items": [
+                    "6cbda7f9-23a8-47fa-9106-6a8ec4064509",
+                    "aeb68478-1f09-4a66-ad86-5a9cfefc5d22",
+                    "de5d773e-fd91-4553-bf37-4bb59a31429f"
+                  ]
+                },
+                {
+                  "name": "Cookie Cache",
+                  "items": [
+                    "b335a9a0-6445-4f6b-ba1c-55821a7509f1",
+                    "74d5fed3-dd72-408b-9d5c-97509c6bb533",
+                    "19211511-2a88-490c-8d1f-f9391338b67d"
+                  ]
+                },
+                {
+                  "name": "Bit by Bit",
+                  "items": [
+                    "55e312d4-80f1-4349-84f5-57d521347c56",
+                    "ea99bdb7-b3b6-4e13-bfa7-fac3050209e6",
+                    "2cc64a9e-d980-4f4c-a730-3e21d71435ba",
+                    "89d780a7-32dc-4068-9741-e4c8cb0ec1c7"
+                  ]
+                },
+                {
+                  "name": "Big Bytes",
+                  "items": [
+                    "67952b1c-227d-4756-bc53-ee508499f34c",
+                    "aeb68478-1f09-4a66-ad86-5a9cfefc5d22",
+                    "de5d773e-fd91-4553-bf37-4bb59a31429f"
+                  ]
+                },
+                {
+                  "name": "Data Crunch",
+                  "items": [
+                    "7ae32d88-b272-41c2-b928-ce9b991ade16",
+                    "f55b6690-f347-418a-9937-be02775e5b1b",
+                    "29b4382c-6c6b-47d5-9619-6fd55048eb65",
+                    "42965e57-f502-400f-875a-5bfed6fe3195"
+                  ]
+                },
+                {
+                  "name": "Firewall",
+                  "items": [
+                    "ea76adaf-1daa-4b93-9cf3-36d1422699a8",
+                    "9e05f7bb-4de7-43b6-b547-910c09d6d136",
+                    "01dc4582-330c-419f-9a45-c8ba72526fd9",
+                    "0c65ef86-1674-4e5c-b262-7da962c9f406",
+                    "de5d773e-fd91-4553-bf37-4bb59a31429f"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "af8a5c65-37af-4f7d-b891-498383c4d995",
+                    "765a1e57-a1c8-4952-aeb0-5b8c9cf273c1",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "dayOfWeek": "Thursday",
+          "meals": [
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "SafeBytes - Top 9 Free",
+                  "items": [
+                    "03a5e7d7-9481-4eba-a58d-8cc88c06d851",
+                    "aeb68478-1f09-4a66-ad86-5a9cfefc5d22",
+                    "4803d385-361f-4870-a7c5-be9fba3781bd",
+                    "949e5886-4ea8-4ef3-87ca-1017a6849e5d"
+                  ]
+                },
+                {
+                  "name": "Clickbait",
+                  "items": [
+                    "4ea98f5f-85aa-40f1-a763-30b2ee91c2ae",
+                    "3549cf95-1698-49df-98a8-8fce25289c17",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "8ffd2b33-af64-4311-95b9-2a0d5b0ea3d9"
+                  ]
+                },
+                {
+                  "name": "Power Up",
+                  "items": [
+                    "e12eff45-2af8-4551-b9eb-f54b8bdc4bbf",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "4803d385-361f-4870-a7c5-be9fba3781bd"
+                  ]
+                },
+                {
+                  "name": "Cookie Cache",
+                  "items": [
+                    "f8175066-12d7-482d-8580-73c44b54ba08",
+                    "33a69247-d0a9-4637-ab45-d876bd0d2009",
+                    "25093723-e818-4730-a0e7-be1eaa925c74"
+                  ]
+                },
+                {
+                  "name": "Bit by Bit",
+                  "items": [
+                    "02d143b2-d2b2-42c6-9ac3-55dcb1259ee7",
+                    "55e312d4-80f1-4349-84f5-57d521347c56",
+                    "1ccfb904-da2f-401f-93ec-ac69c27d0eda",
+                    "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01"
+                  ]
+                },
+                {
+                  "name": "Big Bytes",
+                  "items": [
+                    "29963245-da93-40c1-9bec-8f3404c3668f",
+                    "1759c2ba-c55a-4072-b5ae-d018d8266f89",
+                    "6687f64d-3ec4-4bff-b42a-eaa3a1ff220c",
+                    "5dcf50a4-cac2-4969-8ea9-5a4a079be685",
+                    "690ea93b-a1b2-4d24-918f-22e6a9d23624",
+                    "db3ec71d-8894-41a0-97ca-4106a971ad6f",
+                    "233d82b6-7691-4ee9-823b-4e58bb02731b",
+                    "e1d83a2b-ea9b-49db-a68c-b8fbcf7db0d1",
+                    "223e958e-885c-4ba2-b11f-c8f2adba5124",
+                    "4803d385-361f-4870-a7c5-be9fba3781bd"
+                  ]
+                },
+                {
+                  "name": "Data Crunch",
+                  "items": [
+                    "7ae32d88-b272-41c2-b928-ce9b991ade16",
+                    "f55b6690-f347-418a-9937-be02775e5b1b",
+                    "6c4fcb26-84d8-4036-ad33-44d754781daf",
+                    "78c71078-ecb0-423f-a221-b344b4e3be4f"
+                  ]
+                },
+                {
+                  "name": "Firewall",
+                  "items": [
+                    "111bf101-d390-488d-ae78-75d18749d346",
+                    "8ffd2b33-af64-4311-95b9-2a0d5b0ea3d9",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a",
+                    "4803d385-361f-4870-a7c5-be9fba3781bd"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "af8a5c65-37af-4f7d-b891-498383c4d995",
+                    "765a1e57-a1c8-4952-aeb0-5b8c9cf273c1",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Late Lunch",
+              "type": "Snack",
+              "status": "Open",
+              "order": 2,
+              "stations": [
+                {
+                  "name": "SafeBytes - Top 9 Free",
+                  "items": [
+                    "03a5e7d7-9481-4eba-a58d-8cc88c06d851",
+                    "aeb68478-1f09-4a66-ad86-5a9cfefc5d22",
+                    "4803d385-361f-4870-a7c5-be9fba3781bd",
+                    "949e5886-4ea8-4ef3-87ca-1017a6849e5d"
+                  ]
+                },
+                {
+                  "name": "Clickbait",
+                  "items": [
+                    "4ea98f5f-85aa-40f1-a763-30b2ee91c2ae",
+                    "3549cf95-1698-49df-98a8-8fce25289c17",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "8ffd2b33-af64-4311-95b9-2a0d5b0ea3d9"
+                  ]
+                },
+                {
+                  "name": "Power Up",
+                  "items": [
+                    "e12eff45-2af8-4551-b9eb-f54b8bdc4bbf",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "4803d385-361f-4870-a7c5-be9fba3781bd"
+                  ]
+                },
+                {
+                  "name": "Cookie Cache",
+                  "items": [
+                    "f8175066-12d7-482d-8580-73c44b54ba08",
+                    "33a69247-d0a9-4637-ab45-d876bd0d2009",
+                    "25093723-e818-4730-a0e7-be1eaa925c74"
+                  ]
+                },
+                {
+                  "name": "Bit by Bit",
+                  "items": [
+                    "02d143b2-d2b2-42c6-9ac3-55dcb1259ee7",
+                    "55e312d4-80f1-4349-84f5-57d521347c56",
+                    "1ccfb904-da2f-401f-93ec-ac69c27d0eda",
+                    "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01"
+                  ]
+                },
+                {
+                  "name": "Data Crunch",
+                  "items": [
+                    "7ae32d88-b272-41c2-b928-ce9b991ade16",
+                    "f55b6690-f347-418a-9937-be02775e5b1b",
+                    "6c4fcb26-84d8-4036-ad33-44d754781daf",
+                    "78c71078-ecb0-423f-a221-b344b4e3be4f"
+                  ]
+                },
+                {
+                  "name": "Firewall",
+                  "items": [
+                    "111bf101-d390-488d-ae78-75d18749d346",
+                    "8ffd2b33-af64-4311-95b9-2a0d5b0ea3d9",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a",
+                    "4803d385-361f-4870-a7c5-be9fba3781bd"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "af8a5c65-37af-4f7d-b891-498383c4d995",
+                    "765a1e57-a1c8-4952-aeb0-5b8c9cf273c1",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 3,
+              "stations": [
+                {
+                  "name": "SafeBytes - Top 9 Free",
+                  "items": [
+                    "03a5e7d7-9481-4eba-a58d-8cc88c06d851",
+                    "aeb68478-1f09-4a66-ad86-5a9cfefc5d22",
+                    "4803d385-361f-4870-a7c5-be9fba3781bd",
+                    "949e5886-4ea8-4ef3-87ca-1017a6849e5d"
+                  ]
+                },
+                {
+                  "name": "Clickbait",
+                  "items": [
+                    "4ea98f5f-85aa-40f1-a763-30b2ee91c2ae",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a",
+                    "3549cf95-1698-49df-98a8-8fce25289c17",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "8ffd2b33-af64-4311-95b9-2a0d5b0ea3d9",
+                    "4803d385-361f-4870-a7c5-be9fba3781bd"
+                  ]
+                },
+                {
+                  "name": "Power Up",
+                  "items": [
+                    "e12eff45-2af8-4551-b9eb-f54b8bdc4bbf",
+                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
+                    "4803d385-361f-4870-a7c5-be9fba3781bd"
+                  ]
+                },
+                {
+                  "name": "Cookie Cache",
+                  "items": [
+                    "f8175066-12d7-482d-8580-73c44b54ba08",
+                    "33a69247-d0a9-4637-ab45-d876bd0d2009",
+                    "25093723-e818-4730-a0e7-be1eaa925c74"
+                  ]
+                },
+                {
+                  "name": "Bit by Bit",
+                  "items": [
+                    "02d143b2-d2b2-42c6-9ac3-55dcb1259ee7",
+                    "55e312d4-80f1-4349-84f5-57d521347c56",
+                    "1ccfb904-da2f-401f-93ec-ac69c27d0eda",
+                    "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01"
+                  ]
+                },
+                {
+                  "name": "Big Bytes",
+                  "items": [
+                    "b1890c38-92db-4451-9947-fa5111c1a588",
+                    "0a0d1e53-9365-48bc-b449-6d37ce0f3ed5",
+                    "553c5d21-4ddf-4805-8c92-7808d11d4f96",
+                    "690ea93b-a1b2-4d24-918f-22e6a9d23624",
+                    "db3ec71d-8894-41a0-97ca-4106a971ad6f",
+                    "4803d385-361f-4870-a7c5-be9fba3781bd"
+                  ]
+                },
+                {
+                  "name": "Data Crunch",
+                  "items": [
+                    "7ae32d88-b272-41c2-b928-ce9b991ade16",
+                    "f55b6690-f347-418a-9937-be02775e5b1b",
+                    "6c4fcb26-84d8-4036-ad33-44d754781daf",
+                    "78c71078-ecb0-423f-a221-b344b4e3be4f"
+                  ]
+                },
+                {
+                  "name": "Firewall",
+                  "items": [
+                    "111bf101-d390-488d-ae78-75d18749d346",
+                    "8ffd2b33-af64-4311-95b9-2a0d5b0ea3d9",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a",
+                    "4803d385-361f-4870-a7c5-be9fba3781bd"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "af8a5c65-37af-4f7d-b891-498383c4d995",
+                    "765a1e57-a1c8-4952-aeb0-5b8c9cf273c1",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -5800,105 +9239,6 @@
       "displayName": "Wiley",
       "category": "dining",
       "days": [
-        {
-          "date": "2026-11-29",
-          "dayOfWeek": "Sunday",
-          "meals": [
-            {
-              "name": "Dinner",
-              "type": "Dinner",
-              "status": "Open",
-              "order": 2,
-              "stations": [
-                {
-                  "name": "La Fonda",
-                  "items": [
-                    "f66e97b7-1393-42aa-a7f7-f768eff210be",
-                    "0b089db2-4e17-4a81-93cf-a2c8c01a494f",
-                    "a8d73326-6b30-414a-8e48-5daea95b5f0b",
-                    "19963588-4653-4ff8-8975-92f4739b2df9",
-                    "06d8dd22-fe62-45e8-88a8-911b1cb30f81",
-                    "cd737c62-b163-473f-aa1c-148c085fcd17"
-                  ]
-                },
-                {
-                  "name": "Romeo & Parmesan",
-                  "items": [
-                    "4ea98f5f-85aa-40f1-a763-30b2ee91c2ae",
-                    "3549cf95-1698-49df-98a8-8fce25289c17",
-                    "36c564ab-649b-48e7-afd4-db4f506f964a",
-                    "7374a586-2d84-4980-8652-b3c4d4a27a0d",
-                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
-                    "13fa2fc2-0af2-4193-b215-826c3434fa5a"
-                  ]
-                },
-                {
-                  "name": "Classic Flavors",
-                  "items": [
-                    "60d9accc-195f-4514-9530-7da1c08b7d82",
-                    "6b5dc656-966a-44db-8013-fc12b1b72991",
-                    "f5cb9d4d-f807-42fe-bfe0-fcc4c0336a45",
-                    "4e54f6da-1e9c-470c-9d8a-6376d69b93fa",
-                    "1da26bb4-2c26-443a-8212-f4a726958c0b",
-                    "c13a4a05-24b5-4766-8a6a-ac1db9f0e835",
-                    "6b0cc671-b1c8-4540-9b2e-bd2fb27681f0"
-                  ]
-                },
-                {
-                  "name": "Mozzarella Fresca",
-                  "items": [
-                    "f31a8e60-fc42-471e-a4ed-752fbdf2afdf"
-                  ]
-                },
-                {
-                  "name": "Fresh Tastes",
-                  "items": [
-                    "141e0144-7902-4062-ada4-28e620136966",
-                    "6b41961b-4b32-41d8-a9db-00e15d2af2b4",
-                    "a3ddc489-ee4c-446f-97fa-145fa907d377"
-                  ]
-                },
-                {
-                  "name": "Gluten Friendly",
-                  "items": [
-                    "234d05e1-825d-4f0e-88ba-c8090ec8f0ce",
-                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297",
-                    "6b0cc671-b1c8-4540-9b2e-bd2fb27681f0"
-                  ]
-                },
-                {
-                  "name": "Delectables",
-                  "items": [
-                    "6abcfd45-711d-41ed-97a1-9de4cc74e9c3",
-                    "6f6ef6dc-a4ac-47d1-8295-e82c302dba20",
-                    "ae545da5-5f18-45b3-8b0a-4ce8ebd44bef"
-                  ]
-                },
-                {
-                  "name": "Vegetarian",
-                  "items": [
-                    "06bda2b5-520d-4773-9be3-40b79b8f90ab",
-                    "9e6eb50a-0778-49fd-a84e-d9d476f1a297"
-                  ]
-                },
-                {
-                  "name": "By Request",
-                  "items": [
-                    "72449982-e58b-4d1f-a472-511a0ac6865a",
-                    "94f931a2-9812-452f-8843-d179e66190e4",
-                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
-                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
-                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
-                    "376f78d1-56ce-44ce-963a-c6710560c654",
-                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
-                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
-                    "15ca873d-ce96-40af-ae25-547aec74789b"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
         {
           "date": "2026-11-30",
           "dayOfWeek": "Monday",
@@ -6011,7 +9351,6 @@
                   "name": "Delectables",
                   "items": [
                     "bec634b5-5040-4fc8-88f4-126f8d433d73",
-                    "5a072062-8a6e-4df4-b98d-ceae7cf4a215",
                     "6f6ef6dc-a4ac-47d1-8295-e82c302dba20"
                   ]
                 },
@@ -6085,8 +9424,6 @@
                   "name": "Fresh Tastes",
                   "items": [
                     "141e0144-7902-4062-ada4-28e620136966",
-                    "a420eb72-529b-4e5b-9eb3-37d42a7f9ea6",
-                    "d02b2362-4e18-465f-a765-ba0c046c1b4a",
                     "6b41961b-4b32-41d8-a9db-00e15d2af2b4",
                     "a8ff0f0b-8638-4f95-8973-376439dc4612"
                   ]
@@ -6290,7 +9627,7 @@
                 {
                   "name": "La Fonda",
                   "items": [
-                    "5caca3ca-c12e-458e-b109-43718c0097b3",
+                    "c04f8398-0c2f-4268-85fc-a6c16bd32f56",
                     "6a1c8072-2723-4f20-9461-872ab9737156",
                     "a8d73326-6b30-414a-8e48-5daea95b5f0b",
                     "5f44992f-f9dc-4920-b287-bae594e39b90",
@@ -7827,87 +11164,6 @@
       "category": "dining",
       "days": [
         {
-          "date": "2026-11-29",
-          "dayOfWeek": "Sunday",
-          "meals": [
-            {
-              "name": "Dinner",
-              "type": "Dinner",
-              "status": "Open",
-              "order": 2,
-              "stations": [
-                {
-                  "name": "Halal",
-                  "items": [
-                    "147fb450-88ae-4063-ac14-2070d8cd7e7a",
-                    "cbb3d1ad-e2d0-4b9d-a9a5-5d6bf865a7f1",
-                    "026859fa-75f3-4cc0-aae1-cd0613b6401a"
-                  ]
-                },
-                {
-                  "name": "Regent Grill",
-                  "items": [
-                    "36a2e399-0026-4d2f-9bd4-d09966e0a83a",
-                    "161d8d8e-676d-4509-a52a-9d5176a0c516",
-                    "8fd9f569-9059-4d59-ba58-fc14762a262b",
-                    "a730cf14-df91-4256-af7c-7c6cc2a8dd9b",
-                    "3549cf95-1698-49df-98a8-8fce25289c17",
-                    "6c7ad283-9467-478c-b0a8-17bb09f82018",
-                    "8ffd2b33-af64-4311-95b9-2a0d5b0ea3d9",
-                    "bc581765-edea-4776-8ad2-aa09cd0882d1"
-                  ]
-                },
-                {
-                  "name": "Portobello Road - Vegetarian",
-                  "items": [
-                    "d70339c1-ebe1-4c63-ad5d-7cccf08fab10",
-                    "8ffd2b33-af64-4311-95b9-2a0d5b0ea3d9",
-                    "7af36f7c-db9f-40a9-a039-80324de2646a",
-                    "026859fa-75f3-4cc0-aae1-cd0613b6401a"
-                  ]
-                },
-                {
-                  "name": "Chelsea Garden",
-                  "items": [
-                    "be8a481f-41d4-47ed-8fa6-00d1678a4b3c",
-                    "62ea7748-c420-4684-b0a8-180bc39b84cd",
-                    "a4c1cdbb-5285-4248-957e-977f197f3857"
-                  ]
-                },
-                {
-                  "name": "Abby Road Deli",
-                  "items": [
-                    "426a8fb8-2c00-4fa8-8bfa-9274b0b5f56b",
-                    "23cfc816-08e6-45af-92aa-e0ecf2a466e8"
-                  ]
-                },
-                {
-                  "name": "Devonshire Way",
-                  "items": [
-                    "74d5fed3-dd72-408b-9d5c-97509c6bb533",
-                    "3db3bed9-04ac-4224-be1d-b19f58f592be",
-                    "3e1ca3ca-cda3-43a8-878f-94ff360031b5"
-                  ]
-                },
-                {
-                  "name": "By Request",
-                  "items": [
-                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
-                    "15ca873d-ce96-40af-ae25-547aec74789b",
-                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
-                    "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
-                    "72449982-e58b-4d1f-a472-511a0ac6865a",
-                    "94f931a2-9812-452f-8843-d179e66190e4",
-                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
-                    "8e95ffbd-18bf-411c-9dd0-4a9182c0f50c",
-                    "ac45f91f-385b-486b-8fbf-7982529e44d0"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
           "date": "2026-11-30",
           "dayOfWeek": "Monday",
           "meals": [
@@ -7924,17 +11180,8 @@
                     "9b503337-76a2-4407-a0fd-03b6d03e933e",
                     "8ad75129-fa15-45d6-9ea0-eb454e4206da",
                     "dd9f6dd6-ba33-4381-841d-af01d912588e",
-                    "4b98cdac-e070-473d-891c-5cebb22bafb0",
-                    "21368dcf-1757-4fe4-bb78-16d07f5ae247"
-                  ]
-                },
-                {
-                  "name": "Halal",
-                  "items": [
-                    "4b237354-e85f-461f-a39a-346de5ad2987",
-                    "9b503337-76a2-4407-a0fd-03b6d03e933e",
-                    "8ad75129-fa15-45d6-9ea0-eb454e4206da",
-                    "dd9f6dd6-ba33-4381-841d-af01d912588e"
+                    "2288db19-394e-4271-bdb5-ef9e5f902c37",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a"
                   ]
                 },
                 {
@@ -8003,15 +11250,12 @@
                 {
                   "name": "By Request",
                   "items": [
-                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
                     "15ca873d-ce96-40af-ae25-547aec74789b",
                     "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
                     "5550caa6-fb15-4b37-ae34-b7afce1c70d2",
                     "72449982-e58b-4d1f-a472-511a0ac6865a",
                     "94f931a2-9812-452f-8843-d179e66190e4",
-                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
-                    "8e95ffbd-18bf-411c-9dd0-4a9182c0f50c",
-                    "ac45f91f-385b-486b-8fbf-7982529e44d0"
+                    "8e95ffbd-18bf-411c-9dd0-4a9182c0f50c"
                   ]
                 }
               ]
@@ -8108,10 +11352,10 @@
                 {
                   "name": "SoHo International Market",
                   "items": [
-                    "3a77456a-56eb-452b-9ae8-dc4a1d3a10d0",
-                    "7082d915-1bd6-4601-9927-87579e38667f",
-                    "7c07b178-1591-461c-bfac-abf7b3fda59e",
-                    "e7e51dba-d311-4779-813b-ec4acbefa5b1",
+                    "4c5b51c7-2ea1-498e-ae2f-c0dd34a2b7da",
+                    "cbb3d1ad-e2d0-4b9d-a9a5-5d6bf865a7f1",
+                    "e271d3b0-85fe-4faf-96ee-a1b49aa64e3c",
+                    "df79537e-5130-4e1b-97b3-03010f71627d",
                     "4b98cdac-e070-473d-891c-5cebb22bafb0",
                     "21368dcf-1757-4fe4-bb78-16d07f5ae247"
                   ]
@@ -8119,10 +11363,9 @@
                 {
                   "name": "Halal",
                   "items": [
-                    "3a77456a-56eb-452b-9ae8-dc4a1d3a10d0",
-                    "7082d915-1bd6-4601-9927-87579e38667f",
-                    "7c07b178-1591-461c-bfac-abf7b3fda59e",
-                    "e7e51dba-d311-4779-813b-ec4acbefa5b1"
+                    "4c5b51c7-2ea1-498e-ae2f-c0dd34a2b7da",
+                    "cbb3d1ad-e2d0-4b9d-a9a5-5d6bf865a7f1",
+                    "e271d3b0-85fe-4faf-96ee-a1b49aa64e3c"
                   ]
                 },
                 {
@@ -8426,10 +11669,10 @@
                 {
                   "name": "SoHo International Market",
                   "items": [
-                    "4c5b51c7-2ea1-498e-ae2f-c0dd34a2b7da",
-                    "cbb3d1ad-e2d0-4b9d-a9a5-5d6bf865a7f1",
-                    "e271d3b0-85fe-4faf-96ee-a1b49aa64e3c",
-                    "df79537e-5130-4e1b-97b3-03010f71627d",
+                    "3a77456a-56eb-452b-9ae8-dc4a1d3a10d0",
+                    "7082d915-1bd6-4601-9927-87579e38667f",
+                    "7c07b178-1591-461c-bfac-abf7b3fda59e",
+                    "e7e51dba-d311-4779-813b-ec4acbefa5b1",
                     "7f94e823-8047-4ba7-a9fd-dbb7e883c10d",
                     "a8b4b450-fb4e-42d3-b7a9-91b7556eb421"
                   ]
@@ -8437,10 +11680,10 @@
                 {
                   "name": "Halal",
                   "items": [
-                    "4c5b51c7-2ea1-498e-ae2f-c0dd34a2b7da",
-                    "cbb3d1ad-e2d0-4b9d-a9a5-5d6bf865a7f1",
-                    "e271d3b0-85fe-4faf-96ee-a1b49aa64e3c",
-                    "df79537e-5130-4e1b-97b3-03010f71627d"
+                    "3a77456a-56eb-452b-9ae8-dc4a1d3a10d0",
+                    "7082d915-1bd6-4601-9927-87579e38667f",
+                    "7c07b178-1591-461c-bfac-abf7b3fda59e",
+                    "e7e51dba-d311-4779-813b-ec4acbefa5b1"
                   ]
                 },
                 {
