@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T06:42:05.882Z",
+  "updatedAt": "2026-12-03T11:06:36.559Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -48258,6 +48258,26 @@
         "Wheat": false
       },
       "ingredients": "Gelatin Cherry (Sugar, Dextrose, Gelatin, Less Than 2% Of Fumaric Acid, Sodium Citrate, Disodium Phosphate, Malic Acid, Citric Acid, Artifical Flavor, Red 40, Ascorbic Acid (Vitamin C), Red 40 Lake, Blue 1.)"
+    },
+    "b9e8b311-965a-481c-ac35-823f0d78168b": {
+      "name": "Buttery Croissant",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "ba2b09ac-afc4-468e-865a-75730b582f94": {
       "name": "Guava",
