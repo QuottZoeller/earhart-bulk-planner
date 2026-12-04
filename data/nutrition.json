@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:06:36.559Z",
+  "updatedAt": "2026-12-04T17:49:18.509Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -52540,6 +52540,40 @@
         "Wheat": true
       },
       "ingredients": "Enriched Flour (Wheat Flour, Niacin, Reduced Iron, Vitamin B1 [Thiamin Mononitrate], Vitamin B2 [Riboflavin], Folic Acid), Soybean Oil (With TBHQ For Freshness), Leavening (Baking Soda, Sodium Acid Pyrophosphate, Monocalcium Phosphate), Contains 2% Or Less Of Sugar, Salt, Malt Extract, Soy Lecithin."
+    },
+    "c95346d9-7d8c-4ddd-a1b1-9d3f610976fb": {
+      "name": "Fresh Guacamole",
+      "isVegetarian": true,
+      "nutritionReady": true,
+      "servingSize": "1/4 cup",
+      "calories": 119.247,
+      "protein": 1.6239,
+      "carbs": 6.3255,
+      "fat": 9.5297,
+      "saturatedFat": 1.4302,
+      "sodium": 715.8848,
+      "fiber": 4.4071,
+      "sugar": 1.3785,
+      "addedSugar": 0,
+      "cholesterol": 0,
+      "calcium": 23.2844,
+      "iron": 0.6899,
+      "allergens": {
+        "Coconut": false,
+        "Eggs": false,
+        "Fish": false,
+        "Gluten": false,
+        "Milk": false,
+        "Peanuts": false,
+        "Sesame": false,
+        "Shellfish": false,
+        "Soy": false,
+        "Tree Nuts": false,
+        "Vegetarian": true,
+        "Vegan": true,
+        "Wheat": false
+      },
+      "ingredients": "Diced Avocado (Hass Avocado, Salt, Ascorbic Acid (To Maintain Natural Color), Citric Acid.), Tomatoes (Tomatoes.), Red Onion (Onion.), Cilantro (Cilantro.), Jalapeno Peppers (Jalapeno Pepper.), Minced Garlic (Peeled Garlic), Coarse Kosher Salt (Salt, Yellow Prussiate Of Soda.), Lime Juice (Lime Juice From Concentrate (Water, Concentrated Lime Juice) And Less Than 2% Of Lime Oil, Sodium Benzoate (Preservative), Sodium Metabisulfite (Preservative).)"
     },
     "c980b117-041a-4ac7-9ee4-e20d3ff243ee": {
       "name": "Grilled Buffalo Chicken Sandwich",
