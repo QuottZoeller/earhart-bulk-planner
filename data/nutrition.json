@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:49:18.509Z",
+  "updatedAt": "2026-12-05T17:50:47.933Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -29949,6 +29949,40 @@
       },
       "ingredients": "Paseurized Milk, Cheese Cultures, Salt, Enzymes."
     },
+    "73ea8d56-6bc0-483b-afa0-20a296b77e67": {
+      "name": "Sauce Spaghetti Canned with Meat Halal",
+      "isVegetarian": false,
+      "nutritionReady": true,
+      "servingSize": "3/4 Cup",
+      "calories": 270.4169,
+      "protein": 15.343,
+      "carbs": 20.0851,
+      "fat": 16.0324,
+      "saturatedFat": 5.1661,
+      "sodium": 960.3758,
+      "fiber": 3.7888,
+      "sugar": 10.83,
+      "addedSugar": 3.6061,
+      "cholesterol": 54.066,
+      "calcium": 88.1609,
+      "iron": 2.8717,
+      "allergens": {
+        "Coconut": false,
+        "Eggs": false,
+        "Fish": false,
+        "Gluten": false,
+        "Milk": false,
+        "Peanuts": false,
+        "Sesame": false,
+        "Shellfish": false,
+        "Soy": true,
+        "Tree Nuts": false,
+        "Vegetarian": false,
+        "Vegan": false,
+        "Wheat": false
+      },
+      "ingredients": "Sauce Spaghetti without Meat 6 x #10 (Tomato Puree (Water, Tomato Paste), High Fructose Corn Syrup, Contains Less Than 2% Of: Soybean Oil, Salt, Dried Onion, Citric Acid, Spices, Dried Garlic, Natural Flavor.), Beef Ground 80 Fine Grind Chuck 60# Avg (Halal Ground Beef.), Coarse Kosher Salt (Salt, Yellow Prussiate Of Soda.), Spice Onion Granulated (Dehydrated Onion.), Garlic Seasoning (Granulated Garlic.), Ground Black Pepper (Black Pepper.), Crushed Red Pepper (Red Pepper.), Oregano (Oregano), Spice Basil Leaf Whole 26 oz (Basil.)"
+    },
     "73ef09ab-5a19-4f25-8bcd-af87c4c8f0be": {
       "name": "Indiana Coleslaw",
       "isVegetarian": true,
@@ -58606,6 +58640,40 @@
         "Wheat": false
       },
       "ingredients": "Scrambled Egg Substitute (Water, Mung Bean Protein, Expeller-Pressed Canola Oil, Contains Less Than 2% Of Dehydrated Onion, Gellan Gum, Carrot Extractives (Color), Turmeric Extractives (Color), Potassium Citrate, Salt, Sugar, Tapioca Syrup Solids, Tetrasodium Pyrophosphate, Transglutaminase, Nisin (Preservative).), Diced Green Pepper (Green Pepper.), Diced Onion (Onion.), Canola Oil (Canola Oil With TBHQ And Citric Acid Added To Help Protect Flavor. Dimethylpolysiloxane, An Antifoaming Agent, Added.), Ground Black Pepper (Black Pepper.)"
+    },
+    "dffff867-ab62-48f6-aebe-f954ec4791bb": {
+      "name": "Allergy Free Banana Bread",
+      "isVegetarian": true,
+      "nutritionReady": true,
+      "servingSize": "Slice Serving",
+      "calories": 97.7895,
+      "protein": 0.7009,
+      "carbs": 21.5446,
+      "fat": 1.3303,
+      "saturatedFat": 0.1113,
+      "sodium": 187.8136,
+      "fiber": 0.537,
+      "sugar": 13.9158,
+      "addedSugar": 11.0257,
+      "cholesterol": 0,
+      "calcium": 1.2107,
+      "iron": 0.1379,
+      "allergens": {
+        "Coconut": false,
+        "Eggs": false,
+        "Fish": false,
+        "Gluten": false,
+        "Milk": false,
+        "Peanuts": false,
+        "Sesame": false,
+        "Shellfish": false,
+        "Soy": false,
+        "Tree Nuts": false,
+        "Vegetarian": true,
+        "Vegan": true,
+        "Wheat": false
+      },
+      "ingredients": "Bananas, Brown Sugar (Sugar, Molasses.), Applesauce (Apples, High Fructose Corn Syrup, Water, Ascorbic Acid (To Maintain Color).), Mix Flour All Purpose Bloomfield GF (Rice Flour, Potato Starch, Tapioca Dextrin, Xanthan Gum, Guar Gum.), Canola Oil (Canola Oil With TBHQ And Citric Acid Added To Help Protect Flavor. Dimethylpolysiloxane, An Antifoaming Agent, Added.), Flavor Vanilla Imitation (Water, Caramel Color, Artifical Flavor, Citric Acid, Sodium Benzoate (Preservative).), Baking Soda 24 x 1# (Sodium Bicarbonate), Iodized Salt (Salt, Sodium Silicoaluminate, Dextrose, Potassium Iodine.), Baking Powder 4 x 10# (Sodium Acid Pyrophosphate, Sodium Bicarbonate, Corn Starch, Monocalcium Phosphate.)"
     },
     "e04ae53b-aa9b-45e5-a955-e4fedcf89d43": {
       "name": "Moroccan Dried Fruit and Nut Couscous",
