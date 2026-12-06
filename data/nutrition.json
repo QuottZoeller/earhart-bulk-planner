@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:50:47.933Z",
+  "updatedAt": "2026-12-06T17:44:06.699Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -35519,6 +35519,40 @@
       },
       "ingredients": "Chicken Thigh Meat Jumbo Bnls Sknls Raw (Fresh Boneless, Skinless Chicken Thigh Meat, Contains Up To 5% Retained Water.), Lemon Juice (Filtered Water, Lemon Juice Concentrate, Sodium Bisulfite (Preservative), Sodium Benzoate (Preservative) And Lemon Oil.), Canola Oil (Canola Oil With TBHQ And Citric Acid Added To Help Protect Flavor. Dimethylpolysiloxane, An Antifoaming Agent, Added.), Spice Blend Mediterranean (Coarse Kosher Salt (Salt, Yellow Prussiate Of Soda.), Ground Cumin (Cumin.), Spice Cardamon Ground 20 oz, Spice Coriander Ground 16 oz, Spice Paprika Smoked Sweet 20oz (Paprika.), Ground Black Pepper (Black Pepper.), Cayenne Pepper (Red Pepper.)), Minced Garlic (Peeled Garlic)"
     },
+    "87f9936b-051d-4fbd-b282-c634520bc58f": {
+      "name": "Stir Fry Bok Choy",
+      "isVegetarian": true,
+      "nutritionReady": true,
+      "servingSize": "1/4 Cup",
+      "calories": 7.2235,
+      "protein": 0.8335,
+      "carbs": 1.2113,
+      "fat": 0.1111,
+      "saturatedFat": 0.015,
+      "sodium": 36.1173,
+      "fiber": 0.5557,
+      "sugar": 0.6557,
+      "addedSugar": 0,
+      "cholesterol": 0,
+      "calcium": 58.3433,
+      "iron": 0.4445,
+      "allergens": {
+        "Coconut": false,
+        "Eggs": false,
+        "Fish": false,
+        "Gluten": false,
+        "Milk": false,
+        "Peanuts": false,
+        "Sesame": false,
+        "Shellfish": false,
+        "Soy": false,
+        "Tree Nuts": false,
+        "Vegetarian": true,
+        "Vegan": true,
+        "Wheat": false
+      },
+      "ingredients": "Cabbage Bok Choy 30# Cs (Bok Choy.)"
+    },
     "87fbb5d9-6ed8-4a9f-b834-b966e543d159": {
       "name": "Parmesan Crisps",
       "isVegetarian": true,
@@ -47776,6 +47810,26 @@
         "Wheat": false
       },
       "ingredients": "Fried Tofu Cubes (Tofu (Non-GMO Soybeans, Water, Calcium Sulfate, Glucono Delta Lactone (GDL).), Cornstarch (Corn Starch.)), Butter Chicken Sauce (Water, Tomato Paste, Onions, Butter (Sweet Cream, Natural Flavoring), Cream (Heavy Cream, Milk), Canola Oil, Garlic, Spices, Sugar, Salt, Ginger, Tapioca Starch, Black Salt, Dried Fenugreek Leaves, Paprika.)"
+    },
+    "b784df45-2f1a-4f74-9735-64244a0a3be8": {
+      "name": "Apple Pie",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "b7ba16a2-cb50-4793-8ed4-2afbfaff19e7": {
       "name": "Double Chocolate Chip Cookie",
