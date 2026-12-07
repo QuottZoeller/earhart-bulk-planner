@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:44:06.699Z",
+  "updatedAt": "2026-12-07T22:39:20.239Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -3378,6 +3378,26 @@
         "Wheat": false
       },
       "ingredients": "Pork Rib Baby Back 2.0 Up 3 Pc 28# AvgCs (Pork Ribs.), Sweet and Smokey Dry Rub (Brown Sugar (Sugar, Molasses.), Seasoned Salt Lawry's (Salt, Sugar, Spices (Including Paprika, Tumeric), Onion, Cornstarch, Garlic, Natural Flavor, And Extractives Of Paprika.), Celery Salt (Salt, Celery Seed.), Coarse Kosher Salt (Salt, Yellow Prussiate Of Soda.), Spice Paprika Spanish 18 oz (Paprika.), Spice Onion Granulated (Dehydrated Onion.), Spice Chipotle Powder (Dried Smoked Ripe Jalapenos, Less Then 2% Silicon Dioxide (Used As An Anticaking Agent).), Ground Black Pepper (Black Pepper.), Spice Mustard Ground (Mustard Flour.), Spice Ginger Ground (Ground Ginger.), Cayenne Pepper (Red Pepper.), Spice Allspice (Allspice.))"
+    },
+    "0dffeb45-0691-4a31-803b-336496f85269": {
+      "name": "Sugar cookies ",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "0e39f988-9184-408f-924f-1db09d406bae": {
       "name": "Snickerdoodle Bar",
@@ -18824,6 +18844,26 @@
         "Wheat": false
       },
       "ingredients": "Stone Ground Whole White Corn, Less Than 2% Of The Following: Lime (Calcium Hydroxide), Sodium Propionate, Propionic Acid, Sorbic Acid, And Soidum Hydroxide."
+    },
+    "48cea3ee-b147-4a89-97e7-820a845740fb": {
+      "name": "sausage patty",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "491f4ff3-597a-4d29-84cf-e33e04587a1c": {
       "name": "Gujerati Sem Green Beans",
@@ -50558,6 +50598,26 @@
         "Wheat": false
       },
       "ingredients": "Sausage Link Cooked 20/# IP 83028 (Pork, Water, Salt, Dextrose, Flavorings (Spices And Spice Extractives) Citric Acid, Propyl Gallate.)"
+    },
+    "c1a3cad9-cedf-4929-be68-53c34488eb22": {
+      "name": "Roasted Street Corn Dip",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "c1c2f3b0-00ec-49ce-9701-a11ba878083f": {
       "name": "Mixed berries",
