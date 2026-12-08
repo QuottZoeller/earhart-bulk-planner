@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:39:20.239Z",
+  "updatedAt": "2026-12-08T21:14:54.985Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -3753,6 +3753,26 @@
     },
     "10b13aa6-24a3-4970-bb2c-e4e148956caf": {
       "name": "Cantaloupe",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
+    },
+    "10e30f4f-dc40-4def-baa6-3a3029f25657": {
+      "name": "Chicken Pesto Pizza",
       "isVegetarian": false,
       "nutritionReady": false,
       "servingSize": null,
@@ -15260,6 +15280,26 @@
         "Wheat": false
       },
       "ingredients": "Milk Coconut 6 x #10 (Coconut Milk, Water, Polysorbate 60, Guar Gum, Sodium Carboxyl Methyl Cellulose, Sodium Metabisulfite (Preservative).), Paste Curry Red 35 oz (Garlic, Dried Red Chili, Lemongrass, Shallot, Salt, Galangal, Shrimp Paste (Shrimp, Salt), Kaffir Lime Peel, Pepper), Brown Sugar (Sugar, Molasses.), Fish Sauce (Anchovy Extract (Fish), Salt, Water, Sugar, Hydrolyzed Vegetable Protein (Corn).), Food Color Liquid Egg Shade Yellow (Water, Yellow 5 And 6, Citric Acid And Sodium Benzoate (Preservatives).), Food Color Liquid Red Pint (Water, Propylene Glycol, Red 40, Red 3, And Propylparaben (Preservative).)"
+    },
+    "3af91767-3626-475f-9294-6c024c8158fd": {
+      "name": "Black Garlic Oil (Mayu)",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "3b204972-7e59-48b2-ac31-4c8280115648": {
       "name": "Fried Chicken",
@@ -35559,6 +35599,26 @@
       },
       "ingredients": "Chicken Thigh Meat Jumbo Bnls Sknls Raw (Fresh Boneless, Skinless Chicken Thigh Meat, Contains Up To 5% Retained Water.), Lemon Juice (Filtered Water, Lemon Juice Concentrate, Sodium Bisulfite (Preservative), Sodium Benzoate (Preservative) And Lemon Oil.), Canola Oil (Canola Oil With TBHQ And Citric Acid Added To Help Protect Flavor. Dimethylpolysiloxane, An Antifoaming Agent, Added.), Spice Blend Mediterranean (Coarse Kosher Salt (Salt, Yellow Prussiate Of Soda.), Ground Cumin (Cumin.), Spice Cardamon Ground 20 oz, Spice Coriander Ground 16 oz, Spice Paprika Smoked Sweet 20oz (Paprika.), Ground Black Pepper (Black Pepper.), Cayenne Pepper (Red Pepper.)), Minced Garlic (Peeled Garlic)"
     },
+    "87ebdc17-224a-473b-9dac-f89ba9d9d6a0": {
+      "name": "Halal Singapore Stir Fry Rice Noodles",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
+    },
     "87f9936b-051d-4fbd-b282-c634520bc58f": {
       "name": "Stir Fry Bok Choy",
       "isVegetarian": true,
@@ -47124,6 +47184,40 @@
         "Wheat": true
       },
       "ingredients": "Cream Cheese (Pasteurized Milk And Cream, Salt, Carob Bean Gum, Cheese Culture.), Granulated Sugar (Sugar.), Egg Whole Frozen (Whole Egg, Citric Acid.), Graham Cracker Crumbs (Whole Wheat Flour, Enriched Flour (Wheat Flour, Niacin, Reduced Iron, Vitamin B1 (Thiamin Mononitrate), Vitamin B2 (Riboflavin), Folic Acid), Sugar, Vegetable Oil (Soybean And/Or Canola Oil), Molasses, Honey, Corn Syrup, Contains 2% Or Less Of Leavening (Baking Soda, Sodium Acid Pyrophosphate, Monocalcium Phosphate), Natural Flavors, Salt, Soy Lecithin.), Margarine (Vegetable Oil Blend (Palm Oil And Soybean Oil), Water, Salt, Contains Less Than 2% Of Soy Lecithin, Vegetable Mono- And Diglycerides, Potassium Sorbate (A Preservative), Citric Acid, Natural And Artificial Flavor, Beta Carotene (Color), Vitamin A Palmitate Added, Whey (Milk).), Granulated Sugar (Sugar.), Juice Lemon 32 oz. Fresh (Water, 100% Lemon Juice From Concentrate.), Flavor Vanilla Imitation (Water, Caramel Color, Artifical Flavor, Citric Acid, Sodium Benzoate (Preservative).)"
+    },
+    "b41acba6-04e0-4806-8d23-82847bc6ddb2": {
+      "name": "Tomato Bisque Soup",
+      "isVegetarian": true,
+      "nutritionReady": true,
+      "servingSize": "Cup",
+      "calories": 159.9999,
+      "protein": 4.0001,
+      "carbs": 14.9999,
+      "fat": 9.9999,
+      "saturatedFat": 6.0001,
+      "sodium": 610,
+      "fiber": 3,
+      "sugar": 9.0001,
+      "addedSugar": 0,
+      "cholesterol": 30,
+      "calcium": 80.0001,
+      "iron": 1.4999,
+      "allergens": {
+        "Coconut": false,
+        "Eggs": false,
+        "Fish": false,
+        "Gluten": false,
+        "Milk": true,
+        "Peanuts": false,
+        "Sesame": false,
+        "Shellfish": false,
+        "Soy": true,
+        "Tree Nuts": false,
+        "Vegetarian": true,
+        "Vegan": false,
+        "Wheat": false
+      },
+      "ingredients": "Ground Tomatoes (Tomatoes, Salt, Citric Acid), Water, Light Cream (Milk, Cream), Heavy Cream (Cream, Fat Free Milk), Carrots, Onions, Tomato Paste (Tomatoes), Basil, Soybean Oil, Corn Starch, Garlic, Sea Salt, Dried Basil, Bay Leaves."
     },
     "b427e217-0017-4034-97d9-9a6a451f2f87": {
       "name": "Fish Square",
