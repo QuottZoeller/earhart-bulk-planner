@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:57:52.127Z",
+  "updatedAt": "2026-12-11T02:26:40.055Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -24918,6 +24918,40 @@
         "Wheat": false
       },
       "ingredients": "Beans Lentil Red Split (Red Lentils.), Yellow Onion (Onion.), Canola Oil (Canola Oil With TBHQ And Citric Acid Added To Help Protect Flavor. Dimethylpolysiloxane, An Antifoaming Agent, Added.), Garlic Chopped (Minced Garlic (Peeled Garlic)), Coarse Kosher Salt (Salt, Yellow Prussiate Of Soda.), Spice Cumin Whole 1# (Ground Cumin.), Cayenne Pepper (Red Pepper.)"
+    },
+    "5f20243e-11ee-4021-9212-7b614b4bada4": {
+      "name": "Snow Caps (contains peanut butter)",
+      "isVegetarian": true,
+      "nutritionReady": true,
+      "servingSize": "3/4 Cup",
+      "calories": 305.6483,
+      "protein": 4.05,
+      "carbs": 47.8918,
+      "fat": 12.9229,
+      "saturatedFat": 5.3801,
+      "sodium": 251.1091,
+      "fiber": 2.539,
+      "sugar": 26.9176,
+      "addedSugar": 26.6455,
+      "cholesterol": 0.7995,
+      "calcium": 81.7895,
+      "iron": 9.5949,
+      "allergens": {
+        "Coconut": false,
+        "Eggs": false,
+        "Fish": false,
+        "Gluten": false,
+        "Milk": true,
+        "Peanuts": true,
+        "Sesame": false,
+        "Shellfish": false,
+        "Soy": true,
+        "Tree Nuts": false,
+        "Vegetarian": true,
+        "Vegan": false,
+        "Wheat": false
+      },
+      "ingredients": "Rice Chex Cereal (Whole Grain Rice, Rice, Sugar, Salt, Molasses. Vitamin E (Mixed Tocopherols) Added To Preserve Freshness. Vitamins And Minerals: Calcium Carbonate, Iron And Zinc (Mineral Nutrients), Vitamin C (Sodium Ascorbate), A B Vitamin (Niacinamide), Vitamin B2 (Riboflavin), Vitamin B6 (Pyridoxine Hydrochloride), Vitamin B1 (Thiamin Mononitrate), Vitamin A (Palmitate), A B Vitamin (Folic Acid), Vitamin B12, Vitamin D3.), Semisweet Chocolate Chips (Semi-Sweet Chocolate (Sugar, Chocolate, Cocoa Butter, Milk Fat, Soy Lecithin, Natural Flavor, Milk).), Powdered Sugar (Sugar, Cornstarch.), Creamy Peanut Butter (Roasted Peanuts And Sugar, Contains 2% Or Less Of Molasses, Fully Hydrogenated Vegetable Oils (Rapeseed And Soybean), Mono And Diglycerides, Salt.), Margarine (Vegetable Oil Blend (Palm Oil And Soybean Oil), Water, Salt, Contains Less Than 2% Of Soy Lecithin, Vegetable Mono- And Diglycerides, Potassium Sorbate (A Preservative), Citric Acid, Natural And Artificial Flavor, Beta Carotene (Color), Vitamin A Palmitate Added, Whey (Milk).)"
     },
     "5f44992f-f9dc-4920-b287-bae594e39b90": {
       "name": "6\" Yellow Corn Tortilla",
