@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T02:26:40.055Z",
+  "updatedAt": "2026-12-12T02:18:15.818Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -58304,6 +58304,40 @@
         "Wheat": false
       },
       "ingredients": "Prepared Dark Red Kidney Beans, Water, Sugar, Dextrose, Salt, Calcium Chloride (Firming Agent), Disodium EDTA (Promotes Color Retention)."
+    },
+    "de2230ae-594b-447c-877a-ed3365b08792": {
+      "name": "Muffin Mini Chocolate Chip",
+      "isVegetarian": false,
+      "nutritionReady": true,
+      "servingSize": "Each",
+      "calories": 103.6588,
+      "protein": 1.0532,
+      "carbs": 17.8503,
+      "fat": 3.2636,
+      "saturatedFat": 1.9434,
+      "sodium": 144.8452,
+      "fiber": 0.5753,
+      "sugar": 10.4018,
+      "addedSugar": 10.1243,
+      "cholesterol": 2.8411,
+      "calcium": 14.3082,
+      "iron": 0.942,
+      "allergens": {
+        "Coconut": false,
+        "Eggs": true,
+        "Fish": false,
+        "Gluten": true,
+        "Milk": true,
+        "Peanuts": false,
+        "Sesame": false,
+        "Shellfish": false,
+        "Soy": true,
+        "Tree Nuts": false,
+        "Vegetarian": false,
+        "Vegan": false,
+        "Wheat": true
+      },
+      "ingredients": "Mix Muffin Basic TFF Add Water Complete (Enriched Flour Bleached (Wheat Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Sugar, Palm Oil, Leavening (Sodium Acid Pyrophosphate, Baking Soda, Monocalcium Phosphate), Contains 2% Or Less Of: Dextrose, Modified Whey, Salt, Egg Yolk With Sodium Silicoaluminate, Xanthan Gum, Soy Lecithin, Nonfat Milk, Whey, Natural Flavor, Annatto And Turmeric Extract Color, Defatted Soy Flour, Eggs With Sodium Silicoaluminate.), Mini Chocolate Chips (Semi-Sweet Chocolate (Sugar, Chocolate, Cocoa Butter, Milk Fat, Soy Lecithin, Natural Flavor, Milk).)"
     },
     "de5d773e-fd91-4553-bf37-4bb59a31429f": {
       "name": "Cooked Carrots",
