@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:12:25.647Z",
+  "updatedAt": "2026-12-16T19:22:15.470Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -11146,6 +11146,26 @@
         "Wheat": true
       },
       "ingredients": "Onion Ring Battered Fried 4 x 2.5# (Onions, Enriched Wheat Flour (Flour, Niacin, Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Corn Flour, Vegetable Oils (Canola, Soybean, Sunflower), Modified Cornstarch, Salt, Sugar, Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate, Calcium Phosphate, Calcium Sulfate), Dextrose, Yeast, Spices, Guar Gum, Natural Flavor, Celery Seed.)"
+    },
+    "2ce6507b-3d30-4451-9fe2-3d11cc984bcf": {
+      "name": "Chicken Stir Fry",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "2cea57c5-f6d4-4b1c-a8e3-9122e5ac0c7e": {
       "name": "Pizza NY Cajun",
@@ -25761,6 +25781,26 @@
       },
       "ingredients": "Mix Cake Yellow (Sugar, Enriched Flour Bleached (Wheat Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Palm Oil, Dextrose. Contains 2 % Or Less Of: Leavening (Sodium Aluminum Phosphate, Baking Soda), Propylene Glycol Mono And Diesters Of Fatty Acids, Modified Corn Starch, Egg With Sodium Silicoaluminate, Egg White, Salt, Nonfat Milk, Mono And Diglycerides, Modified Whey, Xanthan Gum, Natural Flavor, Annatto And Turmeric Extract Color, Defatted Soy Flour.), Powdered Sugar (Sugar, Cornstarch.), Brown Sugar (Sugar, Molasses.), Margarine (Vegetable Oil Blend (Palm Oil And Soybean Oil), Water, Salt, Contains Less Than 2% Of Soy Lecithin, Vegetable Mono- And Diglycerides, Potassium Sorbate (A Preservative), Citric Acid, Natural And Artificial Flavor, Beta Carotene (Color), Vitamin A Palmitate Added, Whey (Milk).), Sour Cream (Cultured Milk, Cream, Whey, Modified Cornstarch, Sodium Phosphate, Guar Gum, Carrageenan, Calcium Sulfate, Carob Bean Gum, Nonfat Dry Milk.), Milk Evaporated (Milk, Dipotassium Phosphate, Carrageenan, And Vitamin D3.), Flavor Vanilla Imitation (Water, Caramel Color, Artifical Flavor, Citric Acid, Sodium Benzoate (Preservative).)"
     },
+    "63adfd53-57c0-47cf-8112-326bb037486b": {
+      "name": "Cherry Turnover",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
+    },
     "63b7ba3c-bd1a-485a-9492-0254f2a96d74": {
       "name": "Marinated Hard Boiled Eggs",
       "isVegetarian": true,
@@ -26546,6 +26586,40 @@
         "Wheat": false
       },
       "ingredients": "Sour Cream (Cultured Milk, Cream, Whey, Modified Cornstarch, Sodium Phosphate, Guar Gum, Carrageenan, Calcium Sulfate, Carob Bean Gum, Nonfat Dry Milk.), Mayonnaise (Soybean Oil, Vinegar, Eggs, Water, Salt, Egg Yolks, Sugar, Calcium Disodium EDTA (To Protect Flavor), Dried Garlic, Dried Onions, Natural Flavor.), Milk Buttermilk 1/2 Gallon (Cultured Milk, Stabilizer (Mono And Diglycerides, Carob Bean Gum, Carrageenan, Calcium Sulfate, Modified Corn And Tapioca Staches), Salt, Vitamin D3.), Iodized Salt (Salt, Sodium Silicoaluminate, Dextrose, Potassium Iodine.), Lime Juice (Lime Juice From Concentrate (Water, Concentrated Lime Juice) And Less Than 2% Of Lime Oil, Sodium Benzoate (Preservative), Sodium Metabisulfite (Preservative).), Spice Onion Granulated (Dehydrated Onion.), Spice Parsley Flakes, Garlic Seasoning (Granulated Garlic.), Spice Chipotle Powder (Dried Smoked Ripe Jalapenos, Less Then 2% Silicon Dioxide (Used As An Anticaking Agent).), Garlic Seasoning (Granulated Garlic.)"
+    },
+    "67129f86-905f-44dc-ae12-c9fb06f836b4": {
+      "name": "Roasted Zucchini and Squash",
+      "isVegetarian": true,
+      "nutritionReady": true,
+      "servingSize": "4 oz Serving",
+      "calories": 17.1386,
+      "protein": 1.0917,
+      "carbs": 3.3158,
+      "fat": 0.3223,
+      "saturatedFat": 0.0834,
+      "sodium": 312.1047,
+      "fiber": 1.0315,
+      "sugar": 2.2446,
+      "addedSugar": 0,
+      "cholesterol": 0,
+      "calcium": 19.9278,
+      "iron": 0.4142,
+      "allergens": {
+        "Coconut": false,
+        "Eggs": false,
+        "Fish": false,
+        "Gluten": false,
+        "Milk": false,
+        "Peanuts": false,
+        "Sesame": false,
+        "Shellfish": false,
+        "Soy": false,
+        "Tree Nuts": false,
+        "Vegetarian": true,
+        "Vegan": true,
+        "Wheat": false
+      },
+      "ingredients": "Zucchini (Zucchini.), Squash Yellow, Iodized Salt (Salt, Sodium Silicoaluminate, Dextrose, Potassium Iodine.), Ground Black Pepper (Black Pepper.)"
     },
     "67277979-9352-4599-b164-38f5b4976c9b": {
       "name": "Frosted Sugar Cookie Bar",
@@ -39809,6 +39883,26 @@
       "allergens": null,
       "ingredients": "Cilantro Lime Brown Rice (Rice Brown 25# (Parboiled Long Grain Brown Rice.), Lime Juice (Lime Juice From Concentrate (Water, Concentrated Lime Juice) And Less Than 2% Of Lime Oil, Sodium Benzoate (Preservative), Sodium Metabisulfite (Preservative).), Cilantro (Cilantro.), Base Vegetable Mirepoix Sauteed 6 x 1# (Sauteed Vegetable Puree Mix (Carrots, Onions, Celery), Salt, Sugar, Maltodextrin, Vegetable Oil (Corn And/Or Canola Oil), Less Than 2% Of Yeast Extract, Water, Potato Starch, Xanthan Gum, Natural Flavors, Carrot Juice Concentrate.)), Pepperjack Cheese Enchilada (Filling: Pepper Jack Cheese [Monterey Jack Cheese With Jalapeno Peppers (Pasteurized Milk, Cheese Culture, Jalapeno Peppers, Salt, & Enzymes)].Whole Grain Corn Tortilla: White Whole Grain Corn Flour (White Corn Masa Flour, Propionic Acid (Preservative), Guar Gum, Cellulose Gum, Phosphoric Acid (Acidulant), And Enzymes (To Preserve Freshness)), Yellow Whole Grain Corn Flour (Yellow Corn Masa Flour, Trace Of Lime), Water.), Corn Salsa (Cilantro (Cilantro.), Roasted Corn (Corn (Whole Kernel Corn.), Canola Oil (Canola Oil With TBHQ And Citric Acid Added To Help Protect Flavor. Dimethylpolysiloxane, An Antifoaming Agent, Added.), Coarse Kosher Salt (Salt, Yellow Prussiate Of Soda.)), Lime Juice (Lime Juice From Concentrate (Water, Concentrated Lime Juice) And Less Than 2% Of Lime Oil, Sodium Benzoate (Preservative), Sodium Metabisulfite (Preservative).), Red Onion (Onion.), Spice Paprika Smoked Sweet 20oz (Paprika.), Cayenne Pepper (Red Pepper.)), Enchilada Sauce (Tomato Puree (Water, Tomato Paste), Water, Less Than 2% Of: Modified Food Starch, Spices, Citric Acid, Dehydrated Onion, Dehydrated Garlic, Salt, Natural Flavor.), Shredded Cheddar & Mont. Jack Cheese (Pasteurized Milk, Cheese Cultures, Salt, Enzymes And Annatto (A Natural Vegetable Color) Cellulose Added To Prevent Caking.), Cilantro (Cilantro.), Sour Cream (Cultured Milk, Cream, Whey, Modified Cornstarch, Sodium Phosphate, Guar Gum, Carrageenan, Calcium Sulfate, Carob Bean Gum, Nonfat Dry Milk.), Diced Tomatoes (Tomatoes.), Green Onion (Green Onion.), Shredded Lettuce (Lettuce.), Ds Cont Hinged 1 Comp 9x9\" Blck/Clr"
     },
+    "96b48d4d-f045-4f44-8946-fa924f146334": {
+      "name": "Assorted Cookies",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
+    },
     "96bfdd1b-18a9-4ec2-bd7a-7741a6fc56c4": {
       "name": "Chocolate Chip Bread",
       "isVegetarian": true,
@@ -44950,6 +45044,40 @@
         "Wheat": false
       },
       "ingredients": "Yellow Onion (Onion.)"
+    },
+    "a9d9d421-0e00-40b8-b930-b451b10487f1": {
+      "name": "Potato Gems",
+      "isVegetarian": true,
+      "nutritionReady": true,
+      "servingSize": "10 tots",
+      "calories": 160,
+      "protein": 2,
+      "carbs": 19,
+      "fat": 9,
+      "saturatedFat": 1.5,
+      "sodium": 230,
+      "fiber": 1,
+      "sugar": 0,
+      "addedSugar": 0,
+      "cholesterol": 0,
+      "calcium": 10,
+      "iron": 0.5,
+      "allergens": {
+        "Coconut": false,
+        "Eggs": false,
+        "Fish": false,
+        "Gluten": false,
+        "Milk": false,
+        "Peanuts": false,
+        "Sesame": false,
+        "Shellfish": false,
+        "Soy": true,
+        "Tree Nuts": false,
+        "Vegetarian": true,
+        "Vegan": true,
+        "Wheat": false
+      },
+      "ingredients": "Potatoes, Vegetable Oil (Soybean, Canola, And/Or Cottonseed Oils), Contains Less Than 2% Of Dextrose, Sea Salt, Disodium Dihydrogen Pyrophosphate (To Maintain Natural Color)."
     },
     "a9e2eed1-4e57-473d-b100-7549c0c900ef": {
       "name": "Allergen Free Dinner Roll",
@@ -59076,6 +59204,26 @@
         "Wheat": false
       },
       "ingredients": "Scrambled Egg Substitute (Water, Mung Bean Protein, Expeller-Pressed Canola Oil, Contains Less Than 2% Of Dehydrated Onion, Gellan Gum, Carrot Extractives (Color), Turmeric Extractives (Color), Potassium Citrate, Salt, Sugar, Tapioca Syrup Solids, Tetrasodium Pyrophosphate, Transglutaminase, Nisin (Preservative).), Diced Green Pepper (Green Pepper.), Diced Onion (Onion.), Canola Oil (Canola Oil With TBHQ And Citric Acid Added To Help Protect Flavor. Dimethylpolysiloxane, An Antifoaming Agent, Added.), Ground Black Pepper (Black Pepper.)"
+    },
+    "dffee51d-af98-42c3-a877-4c6c77ff9aab": {
+      "name": "Chai",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "dffff867-ab62-48f6-aebe-f954ec4791bb": {
       "name": "Allergy Free Banana Bread",
