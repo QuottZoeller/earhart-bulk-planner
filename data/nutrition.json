@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:22:15.470Z",
+  "updatedAt": "2026-12-17T15:41:10.416Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -11455,6 +11455,40 @@
       "calcium": null,
       "iron": null,
       "allergens": null,
+      "ingredients": null
+    },
+    "2e2b4046-07ab-46ac-a972-5877c062c209": {
+      "name": "Sausage Smoky Link 16.6oz",
+      "isVegetarian": false,
+      "nutritionReady": true,
+      "servingSize": "Ounce",
+      "calories": 90.4771,
+      "protein": 2.4127,
+      "carbs": 2.4127,
+      "fat": 7.8414,
+      "saturatedFat": 2.7143,
+      "sodium": 271.4314,
+      "fiber": 0,
+      "sugar": 0.5972,
+      "addedSugar": null,
+      "cholesterol": 18.0954,
+      "calcium": 31.3654,
+      "iron": 0.2172,
+      "allergens": {
+        "Coconut": false,
+        "Eggs": false,
+        "Fish": false,
+        "Gluten": false,
+        "Milk": false,
+        "Peanuts": false,
+        "Sesame": false,
+        "Shellfish": false,
+        "Soy": false,
+        "Tree Nuts": false,
+        "Vegetarian": false,
+        "Vegan": false,
+        "Wheat": false
+      },
       "ingredients": null
     },
     "2e33c82b-84d9-44a5-94fc-d8fc4f15b02f": {
