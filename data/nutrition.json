@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:41:10.416Z",
+  "updatedAt": "2026-12-18T15:40:13.466Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -1154,6 +1154,26 @@
         "Wheat": true
       },
       "ingredients": "Water, Funnel Fry Mix (Wheat Starch, Yellow Corn Flour, Soybean Oil, Sodium Caseinate, Eggs, Egg Whites, Egg Yolks, Guar Gum, Leavening [Baking Soda, Sodium Acid Pyrophosphate], Mono And Diglycerides, Propylene Glycol Monostearate, Salt, Soy Flour), Sugar, Soybean Oil, Artificial Flavor."
+    },
+    "0463ddc0-ad8e-4e87-8aae-16ae6d559e9a": {
+      "name": "Asparagus",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "04649de5-1b26-41a7-93ba-598b32c6684d": {
       "name": "Chef Salad",
@@ -10233,6 +10253,26 @@
       },
       "ingredients": "Tofu (Non-GMO Soybeans, Water, Calcium Sulfate, Glucono Delta Lactone (GDL).), Pork Ground Coarse (Pork Shoulder Butt Boneless.), Canola Oil (Canola Oil With TBHQ And Citric Acid Added To Help Protect Flavor. Dimethylpolysiloxane, An Antifoaming Agent, Added.), zz Sauce Hot Bean 13 oz (Soybean, Fresh Chili, Salt, Sugar, Water, Citric Acid, Wheat Flour), Canola Oil (Canola Oil With TBHQ And Citric Acid Added To Help Protect Flavor. Dimethylpolysiloxane, An Antifoaming Agent, Added.), Minced Garlic (Peeled Garlic), Green Onion (Green Onion.), Sauce Soy Tamari GF (Water, Soybeans, Salt, Sugar.), Sauce Soy Tamari GF (Water, Soybeans, Salt, Sugar.), Oil Sesame 6 x 61 oz (Sesame Oil.), Hot Chili Oil (Canola Oil, Chili Extracts.), Granulated Sugar (Sugar.), Gel Clear Instant Corn Starch 50# (Corn Starch.), Base Vegetable Mirepoix Sauteed 6 x 1# (Sauteed Vegetable Puree Mix (Carrots, Onions, Celery), Salt, Sugar, Maltodextrin, Vegetable Oil (Corn And/Or Canola Oil), Less Than 2% Of Yeast Extract, Water, Potato Starch, Xanthan Gum, Natural Flavors, Carrot Juice Concentrate.), Sauce Soy Mushroom 12 x 5# (Water, Soybeans, Sugar, Salt, Wheat Flour, Extract Of Mushroom, Sulfur Dioxide.), Granulated Sugar (Sugar.), Iodized Salt (Salt, Sodium Silicoaluminate, Dextrose, Potassium Iodine.)"
     },
+    "29709e92-98d8-4cf4-86cb-637455c6c097": {
+      "name": "Cinnamon Rolls ",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
+    },
     "29770c40-e27c-4145-a3f1-43bbb744c440": {
       "name": "WowButter PB Creamy Substitute",
       "isVegetarian": true,
@@ -13380,6 +13420,26 @@
         "Wheat": false
       },
       "ingredients": "GF Alfredo Sauce (Cream, Skim Milk, Water, Parmesan And Asiago Cheese Blend With Flavor (Parmesan And Asiago Cheeses [Cultured Milk, Salt, Enzymes], Enzyme Modified Parmesan Cheese [Cultured Milk, Water, Salt, Enzymes], Whey, Salt), Soybean Oil, Canola Oil, 2% Or Less Of Modified Cornstarch, Salt, Romano Cheese Made From Cow's Milk Cultured Milk, Salt, Enzymes), Lactose, Spice, Xanthan Gum, Datem, Mono- And Diglycerides, Seasoning (Cornstarch, Extractives Of Turmeric And Annatto, Natural Flavor), Seasoning (Maltodextrin, Flavor, Enzyme Modified Butterfat).)"
+    },
+    "35812bf1-21bc-48a6-8412-e336e8792f8e": {
+      "name": "Jalapeno Pickle Dip",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "359640db-50c3-4ed1-bbe4-fd7d19ff9251": {
       "name": "Oreo Cake",
@@ -23677,6 +23737,26 @@
       },
       "ingredients": "Blueberries (Blueberries.), Granulated Sugar (Sugar.), Gel Clear Instant Corn Starch 50# (Corn Starch.)"
     },
+    "5a8a0e9d-5443-4253-ad4d-16f431900d17": {
+      "name": "Sausage Mushroom Pizza",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
+    },
     "5b07cb2f-8212-40c6-9680-7911a4a7583d": {
       "name": "Allergen Free Straw French Toast Bake",
       "isVegetarian": true,
@@ -26163,6 +26243,26 @@
     },
     "64f808b3-da72-4828-adf9-e7a5a084bd9a": {
       "name": "Glaze Maple",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
+    },
+    "64ffafcc-e78d-44e9-868d-d788a661fca9": {
+      "name": "Grapes",
       "isVegetarian": false,
       "nutritionReady": false,
       "servingSize": null,
@@ -29092,6 +29192,40 @@
       "iron": null,
       "allergens": null,
       "ingredients": null
+    },
+    "6edb14c3-251a-4137-be67-e02b46b600b4": {
+      "name": "Pretzel Bread Sticks",
+      "isVegetarian": true,
+      "nutritionReady": true,
+      "servingSize": "Each",
+      "calories": 142.5,
+      "protein": 4.75,
+      "carbs": 28.5,
+      "fat": 1.425,
+      "saturatedFat": 0,
+      "sodium": 285,
+      "fiber": 0.9405,
+      "sugar": 2.85,
+      "addedSugar": null,
+      "cholesterol": 0,
+      "calcium": 24.7,
+      "iron": 1.71,
+      "allergens": {
+        "Coconut": false,
+        "Eggs": false,
+        "Fish": false,
+        "Gluten": true,
+        "Milk": false,
+        "Peanuts": false,
+        "Sesame": false,
+        "Shellfish": false,
+        "Soy": true,
+        "Tree Nuts": false,
+        "Vegetarian": true,
+        "Vegan": true,
+        "Wheat": true
+      },
+      "ingredients": "Winona Patent Flour, Water, Sugar, Shortening (Special Purpose For Baking: Soybean (Hydrogenated) Palm And Cottonseed), Less Than 2% Of: Salt, Barley Malt Flour, Sodium Hydroxide, Calcium Propionate, Yeast."
     },
     "6edbfa36-48d0-4f0a-bc2f-3e07f1217f0d": {
       "name": "Topping Whipped",
@@ -40581,6 +40715,26 @@
       "allergens": null,
       "ingredients": null
     },
+    "996df2a0-b286-473a-8a2f-cbc9bc72f382": {
+      "name": "Cake",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
+    },
     "9988fb08-a0f0-4585-a61f-4c0743bcff81": {
       "name": "Strawberry Cream Pie",
       "isVegetarian": true,
@@ -41734,6 +41888,26 @@
         "Wheat": true
       },
       "ingredients": "Chocolate Pudding (Water, Sugar, Skim Milk, Modified Corn Starch, Dextrose, Vegetable Oil [Contains One Or More Of The Following: Modified Palm Oil, Soybean Oil, Canola Oil, Sunflower Oil], Cocoa [Processed With Alkali], Contains 1% Or Less Of The Following: Salt, Artificial Flavor, Sodium Phosphate, Sodium Stearoyl Lactylate, Color Added [Including Yellow 6]), Whipped Non Dairy Topping (Water, High Fructose Corn Syrup, Hydrogenated Vegetable Oil Palm, Palm Kernel, Coconut And/Or Cottonseed, Contains Less Than 2% Of The Following: Sodium Caseinate [A Milk Derivative], Dextrose, Artificial Flavor, Polysorbate 60, Sorbitan Monostearate, Guar Gum, Xanthan Gum, Colored With Turmeric And Annatto Extracts), Oreo Pieces (Unbleached Enriched Flour [Wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate {Vitamin B1}, Riboflavin {Vitamin B2}, Folic Acid],Sugar, Palm And/Or Canola Oil, Cocoa [Processed With Alkali], High Fructose Corn Syrup, Leavening [Baking Soda And/Or Calcium Phosphate], Cornstarch, Salt, Soy Lecithin, Vanillin - An Artificial Flavor, Chocolate)."
+    },
+    "9df41042-c3c2-4812-851c-4602b4cf2d8e": {
+      "name": "Holiday Sugar Cookie",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "9e05f7bb-4de7-43b6-b547-910c09d6d136": {
       "name": "Chicken Noodle Soup",
@@ -52744,6 +52918,26 @@
         "Wheat": false
       },
       "ingredients": "Rice Long Grain (Long Grain Rice Enriched With Iron (Ferric Orthophosphate), Niacin, Thiamin (Thiamin Mononitrate), And Folic Acid.), Spice Onion Granulated (Dehydrated Onion.), Garlic Chopped (Minced Garlic (Peeled Garlic)), Spice Ground Turmeric 1# (Ground Turmeric)"
+    },
+    "c78c6efb-f38b-4bbc-aa66-ada7b5fed860": {
+      "name": "Lemon bar",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "c793e5b5-41d7-4149-88e3-e6a84e5862e0": {
       "name": "Pita Sauce",
