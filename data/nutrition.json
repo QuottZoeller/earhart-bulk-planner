@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:40:13.466Z",
+  "updatedAt": "2026-12-19T14:55:02.437Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -49336,6 +49336,26 @@
         "Wheat": false
       },
       "ingredients": "Raw Kiwi."
+    },
+    "baf920cb-213e-4fe0-87a1-961aa844622d": {
+      "name": "Greek Yogurt",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "bb37eca1-f941-494f-8704-6876bbba227e": {
       "name": "Mayonnaise Curry",
