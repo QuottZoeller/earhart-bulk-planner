@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:13:57.903Z",
+  "updatedAt": "2026-12-25T16:22:38.977Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -53950,6 +53950,26 @@
         "Wheat": true
       },
       "ingredients": "Flour (Wheat, Malted Barley), Water, Sourdough (Water, Fermented Wheat Flour, Fermented Rye Flour), Salt, Contains Less Than 2% Of Each Of The Following: Cultured Wheat, Vinegar, Barley Malt Flour, Dextrose, Yeast, Wheat Gluten, Guar Gum, Enzymes, Ascorbic Acid."
+    },
+    "cba69da5-db41-4557-a8ce-6e37ddebd2e2": {
+      "name": "Parstock Hill Salad Bar Spring 1",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "cbb3d1ad-e2d0-4b9d-a9a5-5d6bf865a7f1": {
       "name": "Jasmine Rice",

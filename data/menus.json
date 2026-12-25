@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:13:57.904Z",
+  "generatedAt": "2026-12-25T16:22:38.978Z",
   "locations": {
     "earhart": {
       "name": "Earhart",
@@ -17,7 +17,111 @@
       "name": "Hillenbrand",
       "displayName": "Hillenbrand",
       "category": "dining",
-      "days": []
+      "days": [
+        {
+          "date": "2027-01-07",
+          "dayOfWeek": "Thursday",
+          "meals": [
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 0,
+              "stations": [
+                {
+                  "name": "SafeBytes - Top 9 Free",
+                  "items": [
+                    "5f44992f-f9dc-4920-b287-bae594e39b90",
+                    "98abb8cd-0016-4587-ba1b-e98df19242e0",
+                    "4bfd3403-f9dc-47a7-aa32-43eb06297dbb",
+                    "43f440fb-cb78-450a-b7f0-6e6b8ca318d1",
+                    "b282956f-3088-4a7a-9981-f3a2658b6b5d",
+                    "0b089db2-4e17-4a81-93cf-a2c8c01a494f",
+                    "c7ce16ab-523c-425d-969a-c20a9698144a",
+                    "fe41876c-a980-45ef-b1d4-986f404934d0"
+                  ]
+                },
+                {
+                  "name": "Clickbait",
+                  "items": [
+                    "4ea98f5f-85aa-40f1-a763-30b2ee91c2ae",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a",
+                    "3549cf95-1698-49df-98a8-8fce25289c17",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "070b2f9f-f355-4e85-bd1f-97b54e946589"
+                  ]
+                },
+                {
+                  "name": "Power Up",
+                  "items": [
+                    "111bf101-d390-488d-ae78-75d18749d346",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a",
+                    "070b2f9f-f355-4e85-bd1f-97b54e946589"
+                  ]
+                },
+                {
+                  "name": "Cookie Cache",
+                  "items": [
+                    "7c9b1531-501e-43af-ba2c-2ef320bbedf7",
+                    "c9c25543-d867-4b25-9664-44c9e495feac",
+                    "4d5b7b6f-ed84-40c8-af3c-d33cb4743a91"
+                  ]
+                },
+                {
+                  "name": "Bit by Bit",
+                  "items": [
+                    "02d143b2-d2b2-42c6-9ac3-55dcb1259ee7",
+                    "55e312d4-80f1-4349-84f5-57d521347c56",
+                    "cd201d7b-6b1d-4fc5-81b3-0479c5e16cb5",
+                    "1a5dd07f-834b-4465-8d4b-b2f4fcae7e01"
+                  ]
+                },
+                {
+                  "name": "Big Bytes",
+                  "items": [
+                    "06f4b994-4b59-4144-9c63-bf9089187e77",
+                    "7b1c81e7-edf0-4d38-9825-51b04dca5ed1",
+                    "c7ce16ab-523c-425d-969a-c20a9698144a"
+                  ]
+                },
+                {
+                  "name": "Data Crunch",
+                  "items": [
+                    "cba69da5-db41-4557-a8ce-6e37ddebd2e2",
+                    "f55b6690-f347-418a-9937-be02775e5b1b",
+                    "42965e57-f502-400f-875a-5bfed6fe3195",
+                    "96229caa-47e5-454d-8664-d784d823eb25"
+                  ]
+                },
+                {
+                  "name": "Firewall",
+                  "items": [
+                    "3cfbde0e-1421-4a83-ba4b-a497a80a267f",
+                    "0a0d1e53-9365-48bc-b449-6d37ce0f3ed5",
+                    "682781d5-69ef-4b24-a25f-2578135e1550",
+                    "968e662c-2c76-434b-91f6-46b21ee52930",
+                    "37bc62f4-198a-411a-847c-596bfac7ce65",
+                    "bcdae061-3f7f-47c6-9483-b29bf4ef0379",
+                    "c7ce16ab-523c-425d-969a-c20a9698144a"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "af8a5c65-37af-4f7d-b891-498383c4d995",
+                    "765a1e57-a1c8-4952-aeb0-5b8c9cf273c1",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     "wiley": {
       "name": "Wiley",
