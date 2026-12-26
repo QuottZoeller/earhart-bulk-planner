@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:22:38.978Z",
+  "generatedAt": "2026-12-26T15:35:44.750Z",
   "locations": {
     "earhart": {
       "name": "Earhart",
@@ -104,6 +104,258 @@
                     "37bc62f4-198a-411a-847c-596bfac7ce65",
                     "bcdae061-3f7f-47c6-9483-b29bf4ef0379",
                     "c7ce16ab-523c-425d-969a-c20a9698144a"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "af8a5c65-37af-4f7d-b891-498383c4d995",
+                    "765a1e57-a1c8-4952-aeb0-5b8c9cf273c1",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-01-08",
+          "dayOfWeek": "Friday",
+          "meals": [
+            {
+              "name": "Breakfast",
+              "type": "Breakfast",
+              "status": "Open",
+              "order": 0,
+              "stations": [
+                {
+                  "name": "SafeBytes - Top 9 Free",
+                  "items": [
+                    "789c0d94-ef2a-4534-8b4e-36d06a9da280",
+                    "17b24c07-20b3-419c-978c-6fa44021bb4b",
+                    "debc0c52-bc15-449c-817c-1bc3c9b5f6d8",
+                    "c175e6a0-5ce1-44b9-92bf-0df9b8efba68",
+                    "4459a898-7246-4075-ba06-987ebe382233"
+                  ]
+                },
+                {
+                  "name": "Cookie Cache",
+                  "items": [
+                    "9f6c936a-05b2-492d-8b10-6959bcddd6a1",
+                    "3db3bed9-04ac-4224-be1d-b19f58f592be"
+                  ]
+                },
+                {
+                  "name": "Big Bytes",
+                  "items": [
+                    "21d7970b-d0b6-49a7-809f-218b1426c773",
+                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba",
+                    "f9e263f1-07a5-4b93-8a7e-d9681120e628",
+                    "6c883ba0-e283-4086-ab01-e181a6615435",
+                    "53c93b77-2eaa-4c19-8e30-5c4885a3bc01",
+                    "c175e6a0-5ce1-44b9-92bf-0df9b8efba68",
+                    "78dbc504-255a-4060-839b-fe17ce8e005b"
+                  ]
+                },
+                {
+                  "name": "Data Crunch",
+                  "items": [
+                    "ffb34905-3d02-42ec-aa20-7130da0a6417",
+                    "ad31c1c6-a21f-43e3-93a9-5ef68406c4c1",
+                    "a32b7925-0f30-4de6-a0fc-1fde018e929a"
+                  ]
+                },
+                {
+                  "name": "Firewall",
+                  "items": [
+                    "21d7970b-d0b6-49a7-809f-218b1426c773",
+                    "f9e263f1-07a5-4b93-8a7e-d9681120e628",
+                    "0c48bf1f-1804-4f89-b55c-4b9269cd66ba",
+                    "6c883ba0-e283-4086-ab01-e181a6615435",
+                    "53c93b77-2eaa-4c19-8e30-5c4885a3bc01",
+                    "c175e6a0-5ce1-44b9-92bf-0df9b8efba68",
+                    "0bc9d39f-5e44-47df-820b-64f0c23c551d"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "6b7a1b33-2117-459b-a115-cf49b2882c99",
+                    "376f78d1-56ce-44ce-963a-c6710560c654"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Lunch",
+              "type": "Lunch",
+              "status": "Open",
+              "order": 1,
+              "stations": [
+                {
+                  "name": "SafeBytes - Top 9 Free",
+                  "items": [
+                    "7e9cf88d-3b82-4b58-8221-beaab79f19ef",
+                    "c9b4be2b-1288-43ca-b9b8-2315c0c7bcda",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "83df2af9-55ed-4b2a-ab2c-9c47c924c8b7"
+                  ]
+                },
+                {
+                  "name": "Clickbait",
+                  "items": [
+                    "4ea98f5f-85aa-40f1-a763-30b2ee91c2ae",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a",
+                    "71948385-90c1-44e7-bd75-49fed7df7b9e",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "070b2f9f-f355-4e85-bd1f-97b54e946589"
+                  ]
+                },
+                {
+                  "name": "Power Up",
+                  "items": [
+                    "ad81509c-7974-4aac-b273-0a821b2f536a",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a",
+                    "070b2f9f-f355-4e85-bd1f-97b54e946589",
+                    "83df2af9-55ed-4b2a-ab2c-9c47c924c8b7"
+                  ]
+                },
+                {
+                  "name": "Cookie Cache",
+                  "items": [
+                    "1279d949-60ff-40fd-8990-baa1f022c1b0",
+                    "33a69247-d0a9-4637-ab45-d876bd0d2009",
+                    "4fbd263a-bcbd-4c88-9806-a70089ee492a"
+                  ]
+                },
+                {
+                  "name": "Bit by Bit",
+                  "items": [
+                    "739499b3-84ca-49bc-b76a-27b4329e5c60"
+                  ]
+                },
+                {
+                  "name": "Big Bytes",
+                  "items": [
+                    "4cd4e545-78be-4640-9d23-790d82ce943b",
+                    "dd53ce1d-f2b9-4698-8dc2-f6a5d96b87d1",
+                    "90e1e2d5-05ad-412a-b068-22ddaabee554",
+                    "553c5d21-4ddf-4805-8c92-7808d11d4f96",
+                    "690ea93b-a1b2-4d24-918f-22e6a9d23624",
+                    "83df2af9-55ed-4b2a-ab2c-9c47c924c8b7"
+                  ]
+                },
+                {
+                  "name": "Data Crunch",
+                  "items": [
+                    "cba69da5-db41-4557-a8ce-6e37ddebd2e2",
+                    "f55b6690-f347-418a-9937-be02775e5b1b",
+                    "a32b7925-0f30-4de6-a0fc-1fde018e929a",
+                    "ad31c1c6-a21f-43e3-93a9-5ef68406c4c1"
+                  ]
+                },
+                {
+                  "name": "Firewall",
+                  "items": [
+                    "f32a2376-69b0-45c5-a4a0-6697de96fe6f",
+                    "b87d1602-b53f-471b-ac9e-301679b3a2b9",
+                    "91dfe1f5-91e4-4c50-b30d-ffa7ac1d1cb4",
+                    "ef250de5-ff6d-42a2-81ac-ef67f67f19f0"
+                  ]
+                },
+                {
+                  "name": "By Request",
+                  "items": [
+                    "af8a5c65-37af-4f7d-b891-498383c4d995",
+                    "765a1e57-a1c8-4952-aeb0-5b8c9cf273c1",
+                    "807ce933-8003-419a-b5c3-b7eef59b45a5",
+                    "15ca873d-ce96-40af-ae25-547aec74789b",
+                    "0944faba-c4c3-46ca-b2bb-bdbd2406ba60",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dinner",
+              "type": "Dinner",
+              "status": "Open",
+              "order": 2,
+              "stations": [
+                {
+                  "name": "SafeBytes - Top 9 Free",
+                  "items": [
+                    "7e9cf88d-3b82-4b58-8221-beaab79f19ef",
+                    "c9b4be2b-1288-43ca-b9b8-2315c0c7bcda",
+                    "8ddc50f6-09f4-4f17-b40d-62a41382ced5",
+                    "83df2af9-55ed-4b2a-ab2c-9c47c924c8b7"
+                  ]
+                },
+                {
+                  "name": "Clickbait",
+                  "items": [
+                    "4ea98f5f-85aa-40f1-a763-30b2ee91c2ae",
+                    "36c564ab-649b-48e7-afd4-db4f506f964a",
+                    "71948385-90c1-44e7-bd75-49fed7df7b9e",
+                    "13fa2fc2-0af2-4193-b215-826c3434fa5a",
+                    "5c7d5c81-f792-4c46-8934-e3e09d731c6c",
+                    "070b2f9f-f355-4e85-bd1f-97b54e946589"
+                  ]
+                },
+                {
+                  "name": "Power Up",
+                  "items": [
+                    "08f9ff1f-3894-4a9a-8adb-36d2894c46df",
+                    "79723909-c4cf-4c76-aa95-cef81c8d12f1",
+                    "cd737c62-b163-473f-aa1c-148c085fcd17",
+                    "538f6f1b-e266-42da-bb57-4e96da5d6353"
+                  ]
+                },
+                {
+                  "name": "Cookie Cache",
+                  "items": [
+                    "1279d949-60ff-40fd-8990-baa1f022c1b0",
+                    "33a69247-d0a9-4637-ab45-d876bd0d2009",
+                    "4fbd263a-bcbd-4c88-9806-a70089ee492a"
+                  ]
+                },
+                {
+                  "name": "Bit by Bit",
+                  "items": [
+                    "739499b3-84ca-49bc-b76a-27b4329e5c60"
+                  ]
+                },
+                {
+                  "name": "Big Bytes",
+                  "items": [
+                    "4cd4e545-78be-4640-9d23-790d82ce943b",
+                    "dd53ce1d-f2b9-4698-8dc2-f6a5d96b87d1",
+                    "90e1e2d5-05ad-412a-b068-22ddaabee554",
+                    "553c5d21-4ddf-4805-8c92-7808d11d4f96",
+                    "690ea93b-a1b2-4d24-918f-22e6a9d23624",
+                    "83df2af9-55ed-4b2a-ab2c-9c47c924c8b7"
+                  ]
+                },
+                {
+                  "name": "Data Crunch",
+                  "items": [
+                    "cba69da5-db41-4557-a8ce-6e37ddebd2e2",
+                    "f55b6690-f347-418a-9937-be02775e5b1b",
+                    "a32b7925-0f30-4de6-a0fc-1fde018e929a",
+                    "ad31c1c6-a21f-43e3-93a9-5ef68406c4c1"
+                  ]
+                },
+                {
+                  "name": "Firewall",
+                  "items": [
+                    "f32a2376-69b0-45c5-a4a0-6697de96fe6f",
+                    "b87d1602-b53f-471b-ac9e-301679b3a2b9",
+                    "91dfe1f5-91e4-4c50-b30d-ffa7ac1d1cb4",
+                    "ef250de5-ff6d-42a2-81ac-ef67f67f19f0"
                   ]
                 },
                 {

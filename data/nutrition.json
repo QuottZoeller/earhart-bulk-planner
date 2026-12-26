@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:22:38.977Z",
+  "updatedAt": "2026-12-26T15:35:44.749Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -30384,6 +30384,26 @@
         "Wheat": false
       },
       "ingredients": "Paseurized Milk, Cheese Cultures, Salt, Enzymes."
+    },
+    "739499b3-84ca-49bc-b76a-27b4329e5c60": {
+      "name": "MYO Bibimbap Rice Bowl",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "73ea8d56-6bc0-483b-afa0-20a296b77e67": {
       "name": "Sauce Spaghetti Canned with Meat Halal",
