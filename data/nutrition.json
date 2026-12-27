@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:35:44.749Z",
+  "updatedAt": "2026-12-27T15:57:34.873Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -60460,6 +60460,40 @@
       "iron": null,
       "allergens": null,
       "ingredients": null
+    },
+    "e4244c75-0510-4bb4-a7e4-d311fab710d4": {
+      "name": "Indian Butter Chicken",
+      "isVegetarian": false,
+      "nutritionReady": true,
+      "servingSize": "1/2 Cup Servings",
+      "calories": 262.9595,
+      "protein": 20.527,
+      "carbs": 3.1868,
+      "fat": 19.8104,
+      "saturatedFat": 7.7393,
+      "sodium": 279.9173,
+      "fiber": 0.8092,
+      "sugar": 1.587,
+      "addedSugar": 0.7906,
+      "cholesterol": 120.8582,
+      "calcium": 17.7645,
+      "iron": 0.4071,
+      "allergens": {
+        "Coconut": false,
+        "Eggs": false,
+        "Fish": false,
+        "Gluten": false,
+        "Milk": true,
+        "Peanuts": false,
+        "Sesame": false,
+        "Shellfish": false,
+        "Soy": false,
+        "Tree Nuts": false,
+        "Vegetarian": false,
+        "Vegan": false,
+        "Wheat": false
+      },
+      "ingredients": "Chicken Thighs Fajita Strips (Boneless Skinless Dark Meat Chicken Thighs.), Vegetarian Butter Sauce (Water, Tomato Paste, Onions, Butter (Sweet Cream, Natural Flavoring), Cream (Heavy Cream, Milk), Canola Oil, Garlic, Spices, Sugar, Salt, Ginger, Tapioca Starch, Black Salt, Dried Fenugreek Leaves, Paprika.), Cream Heavy Whipping Quart (Cream (Milk), Mono And Diglycerides, Polysorbate 80 And Carrageenan.), Canola Oil (Canola Oil With TBHQ And Citric Acid Added To Help Protect Flavor. Dimethylpolysiloxane, An Antifoaming Agent, Added.), Cilantro (Cilantro.)"
     },
     "e4364aec-237f-4ed3-a5a2-142ed9704872": {
       "name": "Cheese Enchiladas",
