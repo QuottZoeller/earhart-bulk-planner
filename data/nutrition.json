@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:54:04.214Z",
+  "updatedAt": "2026-12-29T17:01:17.762Z",
   "items": {
     "0017d183-ea5f-4f08-8e3f-3e64ec05ac59": {
       "name": "Shrimp Po Boy",
@@ -2300,6 +2300,40 @@
         "Wheat": false
       },
       "ingredients": null
+    },
+    "0a4d245f-a4c8-4fd4-bc62-44283daef144": {
+      "name": "Hot Honey Zapperoni",
+      "isVegetarian": false,
+      "nutritionReady": true,
+      "servingSize": "1/2 Pizza",
+      "calories": 797.2014,
+      "protein": 23.4018,
+      "carbs": 123.1323,
+      "fat": 22.7499,
+      "saturatedFat": 10.3474,
+      "sodium": 1298.5465,
+      "fiber": 3.2875,
+      "sugar": 32.4176,
+      "addedSugar": 0,
+      "cholesterol": 54.7851,
+      "calcium": 341.8167,
+      "iron": 5.4572,
+      "allergens": {
+        "Coconut": false,
+        "Eggs": false,
+        "Fish": false,
+        "Gluten": true,
+        "Milk": true,
+        "Peanuts": false,
+        "Sesame": false,
+        "Shellfish": false,
+        "Soy": true,
+        "Tree Nuts": false,
+        "Vegetarian": false,
+        "Vegan": false,
+        "Wheat": true
+      },
+      "ingredients": "Dough Pizza Sheeted 10\" (Enriched Flour (Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Soybean Oil, Yeast, Dry Malt (Malted Barley Flour, Wheat Flour, Dextrose), Salt, Sugar, Baking Powder (Corn Starch, Sodium Bicarbonate, Sodium Acid Pyrophosphate, Sodium Aluminum Phosphate), Dough Improver (Wheat Flour, Monocalcium Phosphate, Corn Starch, Salt, Mono- And- Diglycerides, Contains 2% Or Less Of: Ascorbic Acid, Potassium Iodate & Enzyme).), Pizza Sauce (Vine Ripened Fresh Tomatoes, Blend of Extra Virgin Olive Oil And Sunflower Oil, Salt, Oregano, Granulated Garlic, Black Pepper, And Naturally Derived Citric Acid.), Shredded 3 Cheese Blend (Paseurized Milk, Cheese Cultures, Salt, Enzymes.), Mike's Hot Honey (Honey, Chilies, Vinegar.), Pepperoni Chopped (Pork, Beef, Salt, Spices, Sugar, Dextrose, Water, Extractive Of Paprika, Natural Smoke Flavor, Lactic Acid Starter Culture, Garlic Powder, Sodium Nitrite, Ascorbic Acid, BHA, BHT, Citric Acid And Maltodextrin.), Mike's Hot Honey (Honey, Chilies, Vinegar.), Spice Crushed Red Pepper 3.75# (Red Pepper.), Spice Crushed Red Pepper 3.75# (Red Pepper.)"
     },
     "0a66644f-c556-4a61-9ea5-f40150c00152": {
       "name": "Cherry Pie",
@@ -21791,6 +21825,40 @@
       "allergens": null,
       "ingredients": null
     },
+    "51643c18-4541-46ec-b9b8-c5ce60b4288b": {
+      "name": "Peas",
+      "isVegetarian": true,
+      "nutritionReady": true,
+      "servingSize": "Tablespoon",
+      "calories": 6.1931,
+      "protein": 0.4424,
+      "carbs": 1.0617,
+      "fat": 0,
+      "saturatedFat": 0,
+      "sodium": 0,
+      "fiber": 0.3539,
+      "sugar": 0.3539,
+      "addedSugar": 0,
+      "cholesterol": 0,
+      "calcium": 1.7695,
+      "iron": 0.0885,
+      "allergens": {
+        "Coconut": false,
+        "Eggs": false,
+        "Fish": false,
+        "Gluten": false,
+        "Milk": false,
+        "Peanuts": false,
+        "Sesame": false,
+        "Shellfish": false,
+        "Soy": false,
+        "Tree Nuts": false,
+        "Vegetarian": true,
+        "Vegan": true,
+        "Wheat": false
+      },
+      "ingredients": "Green Peas."
+    },
     "516d0862-3cb8-487d-877f-2192d1d09686": {
       "name": "Baked Potato Bar",
       "isVegetarian": false,
@@ -37532,6 +37600,26 @@
         "Wheat": false
       },
       "ingredients": "Gluten Free Whole Oat Flour, Cane Sugar, Chocolate Chips (Cane Sugar, Unsweetened Chocolate, Non-Dairy Cocoa Butter), High Oleic Safflower Oil, Pear Juice Concentrate, Non-Alkalized Cocoa Powder, Tapioca Syrup, Demerara Sugar, Organic Tapioca Starch, Pure Vanilla Extract, Salt, Xanthan Gum, Baking Soda (Sodium Bicarbonate), Sunflower Lecithin [An Emulsifier], Rosemary Extract."
+    },
+    "8de836ec-7762-4a69-b07a-f7db6c913260": {
+      "name": "Salad Bar",
+      "isVegetarian": false,
+      "nutritionReady": false,
+      "servingSize": null,
+      "calories": null,
+      "protein": null,
+      "carbs": null,
+      "fat": null,
+      "saturatedFat": null,
+      "sodium": null,
+      "fiber": null,
+      "sugar": null,
+      "addedSugar": null,
+      "cholesterol": null,
+      "calcium": null,
+      "iron": null,
+      "allergens": null,
+      "ingredients": null
     },
     "8deae1d0-8ba3-4180-bdd1-2ddef362d2e0": {
       "name": "M & M Brownie",
@@ -66490,6 +66578,40 @@
         "Wheat": false
       },
       "ingredients": "Japanese Daikon Radish (Fresh Radish.)"
+    },
+    "fb7c819f-58fb-4292-87d0-4838a04c859a": {
+      "name": "Minestrone Soup",
+      "isVegetarian": true,
+      "nutritionReady": true,
+      "servingSize": "6 oz Ladle",
+      "calories": 72.898,
+      "protein": 2.7051,
+      "carbs": 14.6955,
+      "fat": 0.4027,
+      "saturatedFat": 0.0125,
+      "sodium": 499.2258,
+      "fiber": 1.6636,
+      "sugar": 3.0459,
+      "addedSugar": 0.7087,
+      "cholesterol": 0,
+      "calcium": 15.0548,
+      "iron": 0.7294,
+      "allergens": {
+        "Coconut": false,
+        "Eggs": false,
+        "Fish": false,
+        "Gluten": true,
+        "Milk": false,
+        "Peanuts": false,
+        "Sesame": false,
+        "Shellfish": false,
+        "Soy": false,
+        "Tree Nuts": false,
+        "Vegetarian": true,
+        "Vegan": false,
+        "Wheat": true
+      },
+      "ingredients": "Tomato Diced 6 x #10 (Tomatoes, Tomato Juice, Less Than 2% Of: Salt, Calcium Chloride, Citric Acid.), Pasta Shell Small 20# (Durum Wheat Semolina, Niacin, Iron (Ferrous Sulfate) Thiamin Mononitrate, Riboflavin, Folic Acid.), Garbanzo Beans (Prepared Chick Peas, Water, Salt, Mustard Calcium Chloride, Disodium EDTA.), Celery, Tomato Puree 6 x #10 (Tomato Puree (Water, Tomato Paste), Citric Acid.), Yellow Onion (Onion.), Beans Veri-Green Cut 6 x #10 (Green Beans, Water, Salt, Zinc Chloride (For Color Stabilization).), Zucchini (Zucchini.), Cabbage Green 2 Ct (Green Cabbage), Base Vegetable Mirepoix Sauteed 6 x 1# (Sauteed Vegetable Puree Mix (Carrots, Onions, Celery), Salt, Sugar, Maltodextrin, Vegetable Oil (Corn And/Or Canola Oil), Less Than 2% Of Yeast Extract, Water, Potato Starch, Xanthan Gum, Natural Flavors, Carrot Juice Concentrate.), Carrots Bulk Jumbo 50# (Carrots), Peas (Green Peas.), Ground Black Pepper (Black Pepper.), Sweet Basil (Basil Leaves.), Garlic Seasoning (Granulated Garlic.), Spice Oregano Dry Leaf 24 oz (Oregano Leaves.)"
     },
     "fbefc763-b8a9-4c06-80b1-d773f9245cdd": {
       "name": "Beef Lo Mein",
